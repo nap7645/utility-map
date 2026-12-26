@@ -517,3 +517,13 @@ Then: merge_region.py --tag SE (programs/ic), alias fixes, --apply, verify live,
 - Compare view (button in panel): sortable table, filters, side by side up to 4, CSV. Solar value = s x retail + (1-s) x export, s adjustable (default 40%). Battery value = max(retail - export, widest standard TOU gap), before losses.
 - New map layers: DG billing, Solar value.
 - TOU gap: computed per month; same-name/same-date URDB pairs are delivery-only vs bundled, the bundled (wider) one is used.
+
+## 2026-12-26 (c) — 15 missing state rules added (step 4)
+- interconnection_state.csv now covers all 50 states + DC (AK AZ CO HI ID KS MT NE NM NV OK OR UT WA WY added). Net metering terms only; interconnection process fields left blank for these 15. AZ, HI, ID, NV, UT, WY rest partly on secondary sources (confidence Medium).
+- WA: WSU dashboard shows only Franklin PUD, Kittitas PUD, Orcas P&L and PacifiCorp have left the statutory rule. dg_structure.csv accepts EIA IDs as keys for cases like this.
+- After editing interconnection_state.csv: build_map_payload.py -> build_pane_payload.py.
+
+## 2026-12-26 (d) — rebate layer, first pass (step 5)
+- data/processed/rebates.csv: 72 rows, 50 utilities (mostly heat pump / HPWH). 39 rows cite the utility, a regulator or the program itself; 33 are third-party ("Secondary"). valid_through drives open/closed in the pane; many rows lapse 2026-12-31 and need a January refresh.
+- Source to pursue: ENERGY STAR DIME (energystar.gov/dime), a public national rebate database. robots.txt blocks ClaudeBot from the whole site, so Claude did not collect it. Ask EPA for an export or permission. No rebate dataset on data.energystar.gov.
+- NEXT: January rebate refresh; EV charger and thermostat rebates; Consumers Energy outflow credit, CPS/SPS/Avista/PSNH export values; replace Secondary export values (CA averages come from an installer site).

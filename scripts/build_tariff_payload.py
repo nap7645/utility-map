@@ -11,6 +11,9 @@ eia, zm, ls = rd("data/processed/eia861_rates.csv"), rd("data/processed/lmp_zone
 rid = pd.concat([rd(os.path.relpath(f, ROOT)) for f in sorted(glob.glob(P("data/raw/tariffs/riders_*.csv")))], ignore_index=True)
 num = lambda x: float(x) if x not in ("", None) else None
 out = {}
+# URDB tags these per-day customer charges as $/month (checked 2026-12-26: 0.4603, 0.79343, 1.1783 are daily)
+DAY = t.eia_id.isin(["7140", "16609", "20860"]) & (t.fixed_units == "$/month") & (pd.to_numeric(t.fixed_monthly_usd, errors="coerce") < 2)
+t.loc[DAY, "fixed_units"] = "$/day"
 t = t[t.get("scope", "core").replace("", "core") == "core"] if "scope" in t else t
 import re as _re
 per["_key"] = per.urdb_label.where(per.urdb_label != "", per.eia_id + "|" + per.rate_schedule)

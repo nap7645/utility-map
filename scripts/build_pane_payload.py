@@ -23,12 +23,18 @@ ST = {"MN": ("Net metering", "retail rate"), "WI": ("Set by utility", ""), "IA":
  "GA": ("Net billing", "avoided cost, instantaneous netting"), "FL": ("Net metering", "retail rate; annual excess at avoided cost"), "AL": ("Set by utility", "avoided cost"),
  "TN": ("Set by utility", "avoided cost (TVA)"), "MA": ("Net metering", "most of retail rate"), "RI": ("Net metering", "retail rate"),
  "CT": ("Net billing", "retail netting or buy-all tariff"), "NH": ("Net billing", "supply + transmission + 25% of distribution"), "VT": ("Net billing", "blended residential rate"),
- "ME": ("Net metering", "retail rate")}
+ "ME": ("Net metering", "retail rate"),
+ "AK": ("Net metering", "monthly netting; excess at non-firm power rate"), "AZ": ("Net billing", "export rate set per utility"), "CO": ("Net metering", "retail rate; annual settlement"),
+ "HI": ("Net billing", "time-varying export rate"), "ID": ("Set by utility", ""), "KS": ("Net metering", "monthly netting; excess at average energy cost"), "MT": ("Net metering", "retail rate; annual excess forfeited"),
+ "NE": ("Net metering", "retail rate; excess at avoided cost"), "NM": ("Net metering", "retail rate; excess at avoided cost or kWh credit"), "NV": ("Net metering", "monthly netting; excess at 75% of retail"),
+ "OK": ("Net metering", "retail rate; excess at avoided cost"), "OR": ("Net metering", "retail rate; annual excess forfeited"), "UT": ("Net billing", "export rate, avoided cost based"),
+ "WA": ("Net metering", "retail rate; annual reset"), "WY": ("Net metering", "retail rate; annual excess at avoided cost")}
 
 def main():
     d = json.load(open(P("docs/data/programs.json")))
     dg = {}
     for r in rd("data/processed/dg_structure.csv"):
+        if r["utility_key"].isdigit(): dg[r["utility_key"]] = {"c": r["structure"], "b": r["credit_basis"]}; continue   # keyed by EIA ID
         if r["utility_key"] not in d["utilities"]: print("WARN no programs.json key:", r["utility_key"]); continue
         dg[r["utility_key"]] = {"c": r["structure"], "b": r["credit_basis"]}
     st = {s: [{"c": ST[s][0], "b": ST[s][1]} for _ in (v if isinstance(v, list) else [v])] for s, v in d["icStates"].items() if s in ST}
@@ -76,7 +82,7 @@ def main():
     fx = {}
     for t in rd("data/processed/tariffs_merged.csv"):
         if t["sector"] == "Residential" and t["fixed_monthly_usd"] and (t["is_default"] == "Yes" or t["eia_id"] not in fx):
-            v = float(t["fixed_monthly_usd"]) * (30.4 if t["fixed_units"] == "$/day" else 1)
+            v = float(t["fixed_monthly_usd"]) * (30.4 if t["fixed_units"] == "$/day" or (t["eia_id"] in ("7140", "16609", "20860") and float(t["fixed_monthly_usd"]) < 2) else 1)
             if 0 < v < 80 and (t["is_default"] == "Yes" or t["eia_id"] not in fx): fx[t["eia_id"]] = v
     med = sorted(fx.values())[len(fx) // 2]
     agg = {}
@@ -92,7 +98,11 @@ def main():
     for k in ("12390", "14711", "14716", "20387"):          # merged 2024 into FirstEnergy Pennsylvania Electric (66101)
         if "66101" in rv: rv[k] = [rv["66101"][0], 0]
     print("export values", len(ev), "volumetric prices", len(rv), "median fixed", med)
-    json.dump({"ev": ev, "rv": rv, "dg": dg, "st": st, "hc": hc, "dr": dr, "tou": sp}, open(P("docs/data/pane.json"), "w"), separators=(",", ":"))
+    rb = {}
+    for r in rd("data/processed/rebates.csv"):
+        rb.setdefault(r["eia_id"], []).append({"n": r["program_name"], "cat": "Rebate", "struct": "upfront rebate", "val": r["incentive_value"], "seg": r["customer_segment"],
+                                               "status": r["program_status"], "end": r["valid_through"], "url": r["source_url"], "tier": r["tier"], "tech": [r["technology"]]})
+    json.dump({"rb": rb, "ev": ev, "rv": rv, "dg": dg, "st": st, "hc": hc, "dr": dr, "tou": sp}, open(P("docs/data/pane.json"), "w"), separators=(",", ":"))
     print("dg", len(dg), "states", len(st), "hc", len(hc), "dr", len(dr), "tou", len(sp), "KB", os.path.getsize(P("docs/data/pane.json")) // 1024)
 if __name__ == "__main__":
     main()

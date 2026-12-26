@@ -517,7 +517,7 @@ const okUrl = u => { const m=/https?:\/\/[^\s"<>]+/.exec(String(u||'')); return 
 const lnk = (u, t) => u ? `<a href="${esc(u)}" ${EXT}>${esc(t)} ↗</a>` : '';
 const clip = (s, n) => { s=String(s||''); return s.length>n ? s.slice(0,n-1).replace(/\s+\S*$/,'')+'…' : s; };
 const segRe = () => paneSeg==='res' ? /Residential|\bAll\b/ : /C&I|\bAll\b/;
-const isClosed = x => /closed|terminated/i.test(x.status||'');
+const isClosed = x => /closed|terminated/i.test(x.status||'') || !!(x.end && x.end < new Date().toISOString().slice(0,10));
 
 /* HIFLD STATE is the HQ state (Ameren Illinois = MO, JCP&L = OH). Prefer the researched state. */
 const STATE_PICK = {'9324':'IN'};   // I&M: our program row is the Michigan side; most customers are in Indiana
@@ -540,7 +540,7 @@ function stateRule(p, u){
 }
 /* Export structure: utility's own terms first; the state rule only where it binds. */
 function dgOf(p, u, rule){
-  const own = u && PANE.dg[norm(p.NAME)];
+  const own = PANE.dg[String(p.ID)] || (u && PANE.dg[norm(p.NAME)]);
   if(own) return {...own, src:'utility program page or tariff'};
   if(rule && rule.binds && rule.dg) return {...rule.dg, src:`${rule.s} state rule`};
   return null;
@@ -554,7 +554,7 @@ function snapshotHTML(p, u, t, dg){
   const def=((t&&t.t)||[]).find(x=>x.s===(res?'R':'C') && x.fx!=null);
   const sp=res?PANE.tou[id]:null, d=PANE.dr[id];
   const n=d?(res?d.rc:d.c-d.rc):0, k=d?(res?d.ri:d.i-d.ri):0;
-  const paid=u?u.programs.filter(x=>segRe().test(x.seg||'') && !isClosed(x) && x.val && /\$|¢|\dc\b/.test(x.val) && techsOf(x).length && x.cat!=='Export-Comp').length:0;
+  const paid=progsOf(p,u).length?progsOf(p,u).filter(x=>segRe().test(x.seg||'') && !isClosed(x) && x.val && /\$|¢|\dc\b/.test(x.val) && techsOf(x).length && x.cat!=='Export-Comp').length:0;
   return `<div class="sec"><h3>Economic snapshot</h3><div class="tiles">`+
     tile('Average price', avg!=null?avg.toFixed(1)+'¢/kWh':(del!=null?del.toFixed(1)+'¢/kWh':''), avg!=null?'All-in, 2025':(del!=null?'Delivery only, 2025':''))+
     tile('Export credit', ex?(ex.kind==='retail'?'~':'')+ex.v.toFixed(1)+'¢/kWh':dg?esc(dg.c):'', ex?esc(ex.n):dg?esc(dg.b):'Not researched')+
@@ -618,7 +618,9 @@ function pricingHTML(p, u, t){
 
 /* ---- technology ---- */
 const TECH=[['solar','Solar'],['storage','Storage'],['ev','EV'],['heat','Heat pump & water heater'],['tstat','Smart thermostat & AC']];
+const progsOf = (p,u) => (u?u.programs:[]).concat((PANE.rb||{})[String(p.ID)]||[]);
 function techsOf(x){
+  if(x.tech) return x.tech;
   const n=(x.n||'').toLowerCase(), a=(x.assets||'').toLowerCase(), ctl=/^(DR-|VPP)/.test(x.cat), out=[];
   const generic=/generalload|\bany\b/.test(a);
   if(x.cat==='Wholesale-Market') return out;
@@ -638,7 +640,7 @@ function kindOf(x){
   return 'Ongoing';
 }
 function techHTML(p, u){
-  const ps=u?u.programs.filter(x=>segRe().test(x.seg||'') && !/terminated/i.test(x.status||'')):[];
+  const ps=progsOf(p,u).filter(x=>segRe().test(x.seg||'') && (x.cat==='Rebate'||!/terminated/i.test(x.status||'')));
   let h=`<div class="sec"><h3>Technology programs</h3>`;
   TECH.forEach(([k,label])=>{
     const m=ps.filter(x=>techsOf(x).includes(k)).sort((a,b)=>isClosed(a)-isClosed(b) || ['Upfront','Ongoing','Rate','Export'].indexOf(kindOf(a))-['Upfront','Ongoing','Rate','Export'].indexOf(kindOf(b)));
@@ -647,9 +649,9 @@ function techHTML(p, u){
     h+=`<details class="pg tech"><summary><b>${esc(label)}</b> <span class="ct">${open} open${m.length>open?`, ${m.length-open} closed`:''}</span></summary><div class="kv">`+
       m.map(x=>`<div class="tp${isClosed(x)?' closed':''}"><span class="kd ${kindOf(x)}">${kindOf(x)}</span> ${okUrl(x.url)?lnk(okUrl(x.url),x.n):esc(x.n)}`+
         `${isClosed(x)?' <i>(closed)</i>':/proposed|pending|pilot/i.test(x.status||'')?` <i>(${esc(x.status.toLowerCase())})</i>`:''}`+
-        `<div class="pc-names">${esc(clip(x.val||x.export||x.struct,170))}</div></div>`).join('')+`</div></details>`;
+        `<div class="pc-names">${esc(clip(x.val||x.export||x.struct,170))}${x.end?` <span class="na">Listed through ${esc(x.end)}.</span>`:''}${x.tier==='Secondary'&&x.cat==='Rebate'?' <span class="na">Third-party source.</span>':''}</div></div>`).join('')+`</div></details>`;
   });
-  return h+`<div class="pc-foot">“Nothing on file” does not mean none exists. Purchase rebates, especially for heat pumps and water heaters, have not been researched systematically.</div></div>`;
+  return h+`<div class="pc-foot">“Nothing on file” does not mean none exists. Purchase rebates are researched for the largest utilities only and change every program year; check the link.</div></div>`;
 }
 
 /* ---- export value + comparison metrics (residential) ----
@@ -670,7 +672,7 @@ function metricsOf(p){
   const solar = ex==null?null : all ? ex.v : ret==null?null : selfUse*ret+(1-selfUse)*ex.v;
   const gapNem = ex!=null && ret!=null && !all ? Math.max(0, ret-ex.v) : null;
   const batt = tou==null && !gapNem ? null : Math.max(gapNem||0, tou||0);   // 1:1 netting with no TOU rate on file = unknown, not zero
-  const tech={}; TECH.forEach(([k])=>tech[k]=u?u.programs.filter(x=>/Residential|\bAll\b/.test(x.seg||'')&&!isClosed(x)&&x.cat!=='Export-Comp'&&techsOf(x).includes(k)).length:0);
+  const tech={}; TECH.forEach(([k])=>tech[k]=progsOf(p,u).length?progsOf(p,u).filter(x=>/Residential|\bAll\b/.test(x.seg||'')&&!isClosed(x)&&x.cat!=='Export-Comp'&&techsOf(x).includes(k)).length:0);
   return {id, p, name:p.NAME||'', st:stateOf(p,u)||'', own:ownerOf(p), cust:Number(custOf(p))>0?Number(custOf(p)):null,
     avg:t&&t.eia&&t.eia.r!=null?t.eia.r:null, ret, dg:dg?dg.c:'', dgb:dg?dg.b:'', ex:ex?ex.v:null, exo:ex, pct:ex&&ret?Math.round(100*ex.v/ret):null,
     tou, solar, batt, dr:d&&d.rc>0&&d.ri>0?d.ri*1000/d.rc:null, hc:PANE.hc[id]?1:0, tech, ntech:Object.values(tech).filter(Boolean).length};

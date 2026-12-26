@@ -159,3 +159,5 @@ KNOXVILLE UTILITIES BOARD,Knoxville Utilities Board,TN,No utility credit,exports
 NEW HAMPSHIRE ELECTRIC COOPERATIVE,New Hampshire Electric Cooperative,NH,Net billing,co-op export rate,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
 BURLINGTON ELECTRIC,Burlington Electric Department,VT,Net billing,blended residential rate less adjustments,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
 CHICOPEE,Chicopee Electric Light,MA,Net metering,"retail rate, on all output",hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
+6716,PUD No 1 of Franklin County,WA,Varies,own tariff since passing the 4% cap,"WSU net metering dashboard, RCW 80.60.030 deviation = Yes",2026-12-26
+14170,Orcas Power & Light Coop,WA,Varies,own tariff since passing the 4% cap,"WSU net metering dashboard, RCW 80.60.030 deviation = Yes",2026-12-26
