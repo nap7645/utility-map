@@ -1,0 +1,72 @@
+eia_id_or_key,cents_per_kwh,low,high,note,confidence,source_url,last_verified
+1458,3.632,3.632,3.632,"Avoided cost, 2026",High,https://www.lpsc.louisiana.gov/docs/utilities/Avoided-Cost-Rates-2026.docx,2026-12-26
+3641,3.632,3.632,3.632,"Avoided cost, 2026",High,https://www.lpsc.louisiana.gov/docs/utilities/Avoided-Cost-Rates-2026.docx,2026-12-26
+3265,3.854,3.854,3.854,"Avoided cost, 2026",High,https://www.lpsc.louisiana.gov/docs/utilities/Avoided-Cost-Rates-2026.docx,2026-12-26
+4153,3.646,3.646,3.646,"Avoided cost, 2026",High,https://www.lpsc.louisiana.gov/docs/utilities/Avoided-Cost-Rates-2026.docx,2026-12-26
+5202,3.847,3.847,3.847,"Avoided cost, 2026",High,https://www.lpsc.louisiana.gov/docs/utilities/Avoided-Cost-Rates-2026.docx,2026-12-26
+11241,3.864,3.864,3.864,"Avoided cost, 2026",High,https://www.lpsc.louisiana.gov/docs/utilities/Avoided-Cost-Rates-2026.docx,2026-12-26
+9682,3.732,3.732,3.732,"Avoided cost, 2026",High,https://www.lpsc.louisiana.gov/docs/utilities/Avoided-Cost-Rates-2026.docx,2026-12-26
+13783,3.583,3.583,3.583,"Avoided cost, 2026",High,https://www.lpsc.louisiana.gov/docs/utilities/Avoided-Cost-Rates-2026.docx,2026-12-26
+15175,3.99,3.99,3.99,"Avoided cost, 2026",High,https://www.lpsc.louisiana.gov/docs/utilities/Avoided-Cost-Rates-2026.docx,2026-12-26
+17565,3.632,3.632,3.632,"Avoided cost, 2026",High,https://www.lpsc.louisiana.gov/docs/utilities/Avoided-Cost-Rates-2026.docx,2026-12-26
+17684,3.93,3.93,3.93,"Avoided cost, 2026",High,https://www.lpsc.louisiana.gov/docs/utilities/Avoided-Cost-Rates-2026.docx,2026-12-26
+21567,3.632,3.632,3.632,"Avoided cost, 2026",High,https://www.lpsc.louisiana.gov/docs/utilities/Avoided-Cost-Rates-2026.docx,2026-12-26
+814,3.34,3.34,3.34,"Avoided cost, Mar 2026-Feb 2027",High,https://www.entergyarkansas.com/wp-content/uploads/2025/06/eal_nln-m.pdf,2026-12-26
+17698,3.656,3.656,3.656,"Arkansas avoided cost, Mar 2026-Feb 2027",High,https://www.swepco.com/lib/docs/ratesandtariffs/Arkansas/Arkansas_Rae_Book_08-11-26.pdf,2026-12-26
+9273,5.4325,5.4325,5.4325,"125% of wholesale, Jul 2026",High,https://www.aesindiana.com/sites/aesvault.com/files/2026-07/Rider-16-EDG-46258-Effective-07-27-26.pdf,2026-12-26
+13756,4.9685,4.9685,4.9685,"125% of wholesale, latest posted",Medium,https://solarunitedneighbors.org/?p=7219,2026-12-26
+9324,5.466,5.466,5.466,"125% of wholesale, latest posted",Medium,https://solarunitedneighbors.org/?p=7219,2026-12-26
+15470,5.5143,5.5143,5.5143,"125% of wholesale, latest posted",Medium,https://solarunitedneighbors.org/?p=7219,2026-12-26
+17633,5.561,5.561,5.561,"125% of wholesale, latest posted",Medium,https://solarunitedneighbors.org/?p=7219,2026-12-26
+4110,10.103,8.4,10.4,"Price to compare, Oct 2026-May 2027; transmission part may not be credited",Medium,https://plugin.illinois.gov/understanding-the-price-to-compare/price-to-compare-comed.html,2026-12-26
+56697,10.441,8.262,10.441,"Price to compare, Oct 2026-May 2027; transmission part may not be credited",Medium,https://fedratecalc.com/illinois-electric-rates/,2026-12-26
+5109,8.782,8.709,14.407,"Rider 18 outflow, D1 first 17 kWh/day (range: standard TOU), plus fuel factor",High,https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/consumer/rate-books/electric/dte/dtee1cur.pdf,2026-12-26
+14328,3.9,3.9,3.9,"Average over the year, 2026 applicants, before 9-year adder",Medium,https://nrgcleanpower.com/learning-center/nem-3-0-is-final/,2026-12-26
+17609,4.6,4.6,4.6,"Average over the year, 2026 applicants, before 9-year adder",Medium,https://nrgcleanpower.com/learning-center/nem-3-0-is-final/,2026-12-26
+16609,3.7,3.7,3.7,"Average over the year, 2026 applicants",Medium,https://nrgcleanpower.com/learning-center/nem-3-0-is-final/,2026-12-26
+AMES,3.191,3.191,3.191,"3-year wholesale average, 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+GREAT LAKES ENERGY COOPERATIVE,5.6,5.6,6.5,Fixed export rate,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+HOLLAND,6.25,5.24,7.25,Seasonal value of energy,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+LANSING,7.5,7.5,7.5,Fixed outflow credit,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+ENTERGY MISSISSIPPI,6.1,6.1,6.1,"Avoided cost plus DG adder, Feb 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+MISSISSIPPI POWER,6.0,5.33,6.76,Avoided cost plus DG adder,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+ENTERGY TEXAS,3.7,3.587,3.866,"Avoided cost, 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+DUKE ENERGY KENTUCKY,6.292,6.292,6.292,"Rider NM II, 2025",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+KENTUCKY POWER,9.746,9.746,9.746,"NMS II, Jan 2025",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+KENTUCKY UTILITIES,7.366,7.366,7.366,"NMS-2, 2021 rate, may be updated",Low,see DG tariff row in programs.csv / interconnection_utility.csv,
+LOUISVILLE GAS AND ELECTRIC,6.924,6.924,6.924,"NMS-2, 2021 rate, may be updated",Low,see DG tariff row in programs.csv / interconnection_utility.csv,
+MONONGAHELA POWER,9.34,9.34,9.34,New customers since 2025,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+WHEELING POWER,12.4,12.4,12.4,"New customers, approximate",Low,see DG tariff row in programs.csv / interconnection_utility.csv,
+SACRAMENTO MUNICIPAL UTILITIES DIST,9.6,9.6,9.6,"Flat rate, Jun 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+ANAHEIM,4.5,3.75,9.38,Hourly; most solar hours are off-peak,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+GEORGIA POWER,6.7,6.7,6.7,Avoided cost plus 4¢ adder,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+ALABAMA POWER,3.0,3.0,7.44,Avoided cost; time-of-day option higher,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+SOUTH CAROLINA PUBLIC SERVICE AUTHORITY,4.15,4.15,4.15,DG Rider,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+JACKSON ELECTRIC MEMBER,4.32,4.32,4.32,"Avoided cost, 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+COBB ELECTRIC MEMBERSHIP,4.554,4.554,4.554,"DG-1, 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+GREYSTONE POWER,2.855,2.855,2.855,"DG-2, 2021 rate, may be updated",Low,see DG tariff row in programs.csv / interconnection_utility.csv,
+WALTON ELECTRIC MEMBER,4.247,4.247,4.247,Rate through 2025; 2026 not published,Low,see DG tariff row in programs.csv / interconnection_utility.csv,
+BERKELEY ELECTRIC COOPERATIVE,6.03,6.03,6.03,2026,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+GREEN MOUNTAIN POWER,15.71,15.71,15.71,Blended rate less 5¢ siting adjustment,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+VERMONT ELECTRIC COOPERATIVE,15.71,15.71,15.71,Blended rate less 5¢ siting adjustment,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+BURLINGTON ELECTRIC,11.75,11.75,11.75,Blended rate less 4¢ siting adjustment,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+NEW HAMPSHIRE ELECTRIC COOPERATIVE,14.662,11.765,20.115,"First 2,000 kWh, Aug 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+HOLYOKE,6.3,6.3,6.3,"Credit on all output, approximate",Low,see DG tariff row in programs.csv / interconnection_utility.csv,
+AUSTIN ENERGY,9.91,9.91,9.91,"Value of solar, on all output",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+PEDERNALES ELECTRIC COOPERATIVE,7.192,4.348,16.184,Flat credit; time-of-use option in range,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+DENTON COUNTY ELECTRIC COOPERATIVE,8.5,8.5,8.5,Varies monthly,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+ARIZONA PUBLIC SERVICE,5.554,5.554,5.554,Sep 2026-Aug 2027 applicants,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+SALT RIVER PROJECT,3.45,3.45,3.45,E-13 export plan,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+TUCSON ELECTRIC POWER,5.13,5.13,5.13,"Oct 2025, secondary source",Low,see DG tariff row in programs.csv / interconnection_utility.csv,
+UNS ELECTRIC,6.8,6.8,6.8,Oct 2024-Sep 2025 rate,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+SULPHUR SPRINGS VALLEY E C,7.117,7.117,7.117,"Proposed first-year rate, not confirmed final",Low,see DG tariff row in programs.csv / interconnection_utility.csv,
+PACIFICORP,4.44,4.033,4.855,"Utah Schedule 137, Mar 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+IDAHO POWER,3.1,2.9,15.68,Most solar hours are off-peak,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+HAWAIIAN ELECTRIC,13.5,13.5,32.9,Daytime; evening is higher,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+HAWAII ELECTRIC LIGHT,10.6,10.6,23.1,Daytime; evening is higher,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+MAUI ELECTRIC,6.6,6.6,18.2,Maui daytime; evening is higher,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+KAUAI ISLAND UTILITIES COOPERATIVE,18.8,18.8,18.8,"2025 average, oil-indexed",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+LONGMONT,9.05,9.05,9.05,Generation credit,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+NASHVILLE ELECTRIC SERVICE,3.2,3.069,3.244,Plus monthly TVA fuel charge,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+GAINESVILLE REGIONAL UTILITIES,3.5,3.5,3.5,"Fuel adjustment rate, 2024, varies monthly",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+EUGENE,3.99,3.99,3.99,"Monthly excess, 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,

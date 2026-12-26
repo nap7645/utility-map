@@ -1,0 +1,68 @@
+eia_id,state,utility,use,url,note
+6957,UT,Garkane Energy,Asset map,https://garkaneenergy.com/garkane-service-area-map,Service-area map; not a capacity analysis
+11208,CA,Los Angeles Department of Water & Power,Load,https://www.ladwp.com/residential-services/programs-and-rebates-residential/electric-vehicles-evs/charger-installation#230548828-2035642686,
+14328,CA,Pacific Gas & Electric,DG and load,https://www.pge.com/en/about/doing-business-with-pge/interconnections/distributed-resource-planning-data-and-maps.html,
+16609,CA,San Diego Gas & Electric,DER,https://www.sdge.com/more-information/customer-generation/enhanced-integration-capacity-analysis-ica,
+17609,CA,Southern California Edison,DG and load,https://ltmdrpep.sce.com/drpep/,
+15466,CO,Xcel Energy Colorado,DG,https://co.my.xcelenergy.com/s/renewable/developers/interconnection/hosting-capacity-map,
+4176,CT,Eversource CT,DG,https://www.eversource.com/content/residential/about/doing-business-with-us/interconnections/connecticut/connecticut-hosting-capacity-map,DOE also lists an EV map
+19497,CT,United Illuminating,DG,https://www.uinet.com/smartenergy/innovation/distributed_generation/hostingcapacity,
+19497,CT,United Illuminating,EV,https://www.uinet.com/electric-vehicles,
+5027,DE,Delmarva Power,DG,https://www.delmarva.com/smart-energy/my-green-power-connection/developers-contractors/technical-consideration/hosting-capacity-map,
+5027,DE,Delmarva Power,EV,https://www.delmarva.com/smart-energy/innovation-technology/ev-load-capacity-map,
+15270,DC,Pepco,DG,https://www.pepco.com/smart-energy/my-green-power-connection/developers-contractors/technical-consideration/hosting-capacity-map,
+15270,DC,Pepco,EV,https://www.pepco.com/smart-energy/innovation-technology/electric-vehicles/ev-load-capacity-map,
+7140,GA,Georgia Power,DG,https://www.georgiapower.com/business/products-programs/business-solutions/commercial-solar-solutions/distributed-generation/hosting-capacity-tool.html,
+19547,HI,Hawaiian Electric,DG,https://www.hawaiianelectric.com/clean-energy-hawaii/integration-tools-and-resources/locational-value-maps,
+19547,HI,Hawaiian Electric,EV,https://www.hawaiianelectric.com/products-and-services/electric-vehicles/electric-vehicle-(ev)-charger-siting-tool,
+8287,HI,Hawaii Electric Light,DG,https://www.hawaiianelectric.com/clean-energy-hawaii/integration-tools-and-resources/locational-value-maps,Listed under Hawaiian Electric
+11843,HI,Maui Electric,DG,https://www.hawaiianelectric.com/clean-energy-hawaii/integration-tools-and-resources/locational-value-maps,Listed under Hawaiian Electric
+20169,WA,Avista,DER,https://www.myavista.com/about-us/integrated-resource-planning/distribution-planning-advisory-group,
+56697,IL,Ameren Illinois,DG,https://www.ameren.com/illinois/residential/supply-choice/renewables/hosting-capacity-map,
+56697,IL,Ameren Illinois,EV,https://www.arcgis.com/apps/webappviewer/index.html?id=c1be35bccc1f4ae9a8af5a1e2a69c268,
+4110,IL,ComEd,DG,https://www.comed.com/smart-energy/my-green-power-connection/developers-contractors/smaller-generators,
+4110,IL,ComEd,EV,https://comed.chooseev.com/commercial/about/,
+3266,ME,Central Maine Power,DG,https://www.cmpco.com/suppliersandpartners/servicesandresources/interconnection,
+3266,ME,Central Maine Power,Load,https://www.cmpco.com/suppliersandpartners/servicesandresources/transmissionanddistributionmaps,
+1179,ME,Versant Power,DG,https://vpcapmap.cliffhanger-solutions.com/,
+1167,MD,Baltimore Gas & Electric,DG,https://www.bge.com/smart-energy/my-green-power-connection/developers-contractors/restricted-circuits-map,Restricted-circuits map
+3503,MD,Choptank Electric Cooperative,DG,https://choptankelectric.coop/green-energy,
+15263,MD,Potomac Edison,DG,https://www.firstenergycorp.com/feconnect.html,
+17637,MD,Southern Maryland Electric Cooperative,DG,https://www.smeco.coop/services/solar-net-metering/,
+54913,MA,Eversource MA,DG,https://www.eversource.com/content/residential/about/doing-business-with-us/interconnections/massachusetts/hosting-capacity-map,
+11804,MA,National Grid MA,DER and EV,https://www.nationalgridus.com/Business-Partners/MA-System-Portal,
+13206,MA,Nantucket Electric (National Grid),DER and EV,https://www.nationalgridus.com/Business-Partners/MA-System-Portal,Listed under National Grid MA
+6374,MA,Unitil (Fitchburg),DER,https://unitil.com/ways-to-save/solar-private-generation/ma-interconnection-hosting-capacity-map,
+4254,MI,Consumers Energy,DG,https://www.consumersenergy.com/residential/renewable-energy/generation-interconnection-information,
+5109,MI,DTE,DER and EV,https://solutions.dteenergy.com/dte/en/Services/CleanVision-Service/Rooftop-Solar-and-Private-Generation/p/ROOFTOP_SOLAR#interconnection,
+13781,MN,Xcel Energy Minnesota,DG,https://mn.my.xcelenergy.com/s/renewable/developers/interconnection/hosting-capacity-map,
+13781,MN,Xcel Energy Minnesota,EV / load (table),https://mn.my.xcelenergy.com/s/renewable/developers/interconnection,
+13407,NV,NV Energy (Nevada Power),Generation and load,https://drp.nvenergy.com/drp-external/,
+17166,NV,NV Energy (Sierra Pacific),Generation and load,https://drp.nvenergy.com/drp-external/,
+15472,NH,Eversource NH,DG,https://www.eversource.com/content/residential/about/doing-business-with-us/interconnections/new-hampshire/new-hampshire-hosting-capacity-map,
+26510,NH,Liberty Utilities NH,DG,https://new-hampshire.libertyutilities.com/bath/residential/my-account/my-bill/rates-tariffs/net-metering.html,
+13441,NH,New Hampshire Electric Co-op,DG,https://www.nhec.com/sustainability/,
+963,NJ,Atlantic City Electric,DG,https://www.atlanticcityelectric.com/smart-energy/my-green-power-connection/developers-contractors/technical-consideration/hosting-capacity-map,
+963,NJ,Atlantic City Electric,EV,https://www.atlanticcityelectric.com/smart-energy/innovation-technology/ev-load-capacity-map,
+9726,NJ,Jersey Central Power & Light,DG,https://www.firstenergycorp.com/feconnect/newjersey/solar-accommodation-map.html,
+9726,NJ,Jersey Central Power & Light,EV,https://www.firstenergycorp.com/help/electric-vehicles/nj-ev/new-jersey-ev/load-capacity-map.html,
+15477,NJ,PSE&G,DG,https://nj.pseg.com/saveenergyandmoney/solarandrenewableenergy/solarpowersustanibility,
+15477,NJ,PSE&G,EV,https://nj.myaccount.pseg.com/myservicepublic/ev_hosting_capacity_map,
+3249,NY,Central Hudson,DG / storage / EV,https://www.cenhud.com/en/my-energy/distributed-generation/hosting-capacity-maps/,
+4226,NY,Con Edison,DG / storage / EV,https://www.coned.com/en/business-partners/hosting-capacity,
+13573,NY,National Grid NY,DG / storage / EV,https://www.nationalgridus.com/Business-Partners/NY-System-Portal,
+13511,NY,NYSEG,DG / storage / EV,https://jointutilitiesofny.org/utility-specific-pages/hosting-capacity/,
+16183,NY,RG&E,DG / storage / EV,https://jointutilitiesofny.org/utility-specific-pages/hosting-capacity/,
+14154,NY,Orange & Rockland,DG / storage / EV,https://www.oru.com/en/business-partners/hosting-capacity,
+11171,NY,PSEG Long Island / LIPA,DG,https://www.psegliny.com/aboutpseglongisland/ratesandtariffs/sgip/maps,
+19876,VA,Dominion Energy Virginia,DG,https://www.dominionenergy.com/projects-and-facilities/electric-projects/energy-grid-transformation/hosting-capacity-tool,
+19876,VA,Dominion Energy Virginia,EV,https://www.dominionenergy.com/projects-and-facilities/electric-projects/ev-capacity-map,
+5416,NC,Duke Energy Carolinas,DG,https://www.duke-energy.com/business/products/renewables/generate-your-own/disis-process,DOE lists Duke Energy in NC and SC without naming the subsidiary
+3046,NC,Duke Energy Progress,DG,https://www.duke-energy.com/business/products/renewables/generate-your-own/disis-process,DOE lists Duke Energy in NC and SC without naming the subsidiary
+9191,ID,Idaho Power,DG (Oregon),https://www.idahopower.com/energy-environment/energy/planning-and-electrical-projects/oregon-distribution-system-plan/generation-limited-circuits/,Oregon circuits only
+14354,OR,Pacific Power,DG (Oregon),https://www.energy.gov/cmei/vehicles/us-atlas-electric-distribution-system-hosting-capacity-maps,Oregon only; the utility link DOE lists is dead (404 on 2026-12-26) so this opens the DOE atlas
+15248,OR,Portland General Electric,DG,https://portlandgeneral.com/about/who-we-are/resource-planning/distribution-system-planning,
+13214,RI,Rhode Island Energy,DER and EV,https://www.rienergy.com/,DOE links the utility home page
+2548,VT,Burlington Electric,DG,https://www.burlingtonelectric.com/distributed-generation,
+7601,VT,Green Mountain Power,DG,https://greenmountainpower.com/maps/,
+15500,WA,Puget Sound Energy,DER and load,https://www.pse.com/en/pages/grid-modernization/hosting-capacity-analysis,Map available by emailing the utility

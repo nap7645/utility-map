@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Load EIA-861 2024 average prices and dynamic-pricing flags for every target territory.
+"""Load EIA-861 2025 average prices and dynamic-pricing flags for every target territory.
     python3 scripts/eia861_load.py
-Inputs: data/raw/eia861/Sales_Ult_Cust_2024.xlsx, Dynamic_Pricing_2024.xlsx (from eia.gov f8612024.zip), data/raw/hifld_over10k.csv
+Inputs: data/raw/eia861/Sales_Ult_Cust_2025.xlsx, Dynamic_Pricing_2025.xlsx (from eia.gov f8612025.zip), data/raw/hifld_over10k.csv
 Output: data/processed/eia861_rates.csv. Average price = revenue / sales (cents/kWh), by Part/Service Type:
   bundled_* = Part A Bundled (utility sells energy + delivery); delivery_* = Part C Delivery (wires only, retail choice).
 Rows for the territory's own state are used when present, else all states for that utility number."""
@@ -14,13 +14,13 @@ def sheet(fn, skip):
     return rows
 num = lambda x: float(x) if isinstance(x, (int, float)) else 0.0
 S = []
-for r in sheet("Sales_Ult_Cust_2024.xlsx", 3):
+for r in sheet("Sales_Ult_Cust_2025.xlsx", 3):
     if not r or r[1] is None: continue
     S.append({"eia_id": str(r[1]), "state": r[6], "part": r[3], "stype": r[4], "res_rev": num(r[9]), "res_mwh": num(r[10]), "res_cust": num(r[11]),
               "com_rev": num(r[12]), "com_mwh": num(r[13]), "com_cust": num(r[14])})
 S = pd.DataFrame(S)
 D = {}
-for r in sheet("Dynamic_Pricing_2024.xlsx", 3):
+for r in sheet("Dynamic_Pricing_2025.xlsx", 3):
     if not r or r[1] is None: continue
     k = (str(r[1]), r[4]); f = lambda i: "Y" if str(r[i]).strip().upper() == "Y" else ""
     D[k] = {"dyn_res_enrolled": num(r[6]), "dyn_com_enrolled": num(r[7]), "res_tou": f(11), "com_tou": f(12), "res_rtp": f(15), "com_rtp": f(16),

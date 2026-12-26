@@ -501,3 +501,19 @@ Then: merge_region.py --tag SE (programs/ic), alias fixes, --apply, verify live,
 - Map: scripts/build_tariff_payload.py -> docs/data/tariffs.json; drawer sections "Bill structure" (EIA-861 averages, up to 8 schedules, riders) and "Wholesale price shape" (2025 hourly sparkline). Verified headless audit/verify_drawer_tariffs_2026-10-19.md (all checks pass after fixes).
 - Open: PJM LMP (free Data Miner API key needed, Nathan to register), MISO/SPP zonal prices, adjacent peak-window merge, peak from tier 0 only.
 - Rebuild order after tariff edits: merge_tariffs.py -> build_tariff_payload.py.
+
+## 2026-12-26 — info pane rebuilt around economics (step 1 of 5)
+- Direction (Nathan): consolidated US comparison platform, economics first. Filings and ratebooks are LINKED, never reproduced in the pane.
+- Pane order: header, res/C&I toggle, Economic snapshot, Ratebook & DG billing, Pricing & public data, Technology programs, More. All in docs/index.html.
+- New data: data/processed/dg_structure.csv (export structure hand-read from our own Export-Comp text, NOT re-checked against tariffs), data/processed/hosting_capacity.csv (DOE atlas, table updated Jul 2025), EIA-861 2025 final (sales, dynamic pricing, demand response). scripts/build_pane_payload.py -> docs/data/pane.json.
+- Fixed: "IOU only" state rules no longer shown as applying to co-ops/munis; rules use the researched state, not HIFLD HQ state (Ameren Illinois was getting MO, JCP&L OH); EIA variable peak pricing no longer labeled "VPP".
+- Known limits: multi-state utilities show one state's rule; peak/off-peak gap is base rate and residential only; state labels in ST (build_pane_payload.py) are hand-read from interconnection_state.csv.
+- Rebuild order: build_map_payload.py -> merge_tariffs.py -> build_tariff_payload.py -> build_pane_payload.py.
+- NEXT: (2) numeric export credit in cents/kWh, (3) comparison table + side-by-side, (4) 15 missing state rules AK AZ CO HI ID KS MT NE NM NV OK OR UT WA WY, (5) rebates for top 50 utilities.
+
+## 2026-12-26 (b) — export credits in cents/kWh + comparison view (steps 2-3)
+- data/processed/export_value.csv: 71 published export rates (LPSC 2026 table, Entergy AR, SWEPCO AR, Indiana EDG 2026, ComEd/Ameren price to compare, DTE Rider 18, CA averages from an installer site, rest from our own rows). DTE is now a filed per-kWh power-supply rate, NOT monthly LMP as interconnection_utility.csv says.
+- 1:1 net metering utilities: export value = volumetric retail price = (EIA-861 2025 residential revenue - 12 x fixed charge x customers) / kWh. Median fixed charge used where ours is missing (confidence Low). FirstEnergy PA companies share one EIA ID (66101).
+- Compare view (button in panel): sortable table, filters, side by side up to 4, CSV. Solar value = s x retail + (1-s) x export, s adjustable (default 40%). Battery value = max(retail - export, widest standard TOU gap), before losses.
+- New map layers: DG billing, Solar value.
+- TOU gap: computed per month; same-name/same-date URDB pairs are delivery-only vs bundled, the bundled (wider) one is used.

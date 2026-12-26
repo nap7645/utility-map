@@ -55,11 +55,11 @@
   #status{font-size:10.5px;color:#888;margin-top:10px;white-space:pre-line}
   .devlink{display:block;font-size:10.5px;color:#999;margin-top:4px}
   hr.div{margin:8px 0;border:none;border-top:1px solid #ddd}
-  #locInput{width:100%;box-sizing:border-box;margin:4px 0;padding:4px;
+  #locInput{width:auto;box-sizing:border-box;margin:4px 0;padding:4px;
     font-size:12px;border:1px solid #ccc;border-radius:3px}
   button{padding:4px 6px;font-size:12px;cursor:pointer;border:1px solid #bbb;
     background:#f6f6f6;border-radius:3px}
-  #locBtn{width:100%;margin-bottom:2px}
+  #locBtn{flex:none}
   #locResult{font-size:11px;color:#333;margin-top:4px;white-space:pre-line}
 
   /* detail drawer */
@@ -104,6 +104,46 @@
   .warn{font-size:11px;background:#fff8e1;border:1px solid #ffe082;border-radius:4px;
     padding:6px 8px;margin-bottom:10px;color:#6d4c00}
   a{color:#1462b3}
+  .cmpbtn{width:100%;margin-top:8px;padding:7px;background:#1f4a7a;border-color:#1f4a7a;color:#fff;font-weight:600}
+  #cmpv{position:fixed;inset:0;z-index:1300;background:#fff;display:flex;flex-direction:column}
+  #cmpv[hidden]{display:none}
+  .ch{display:flex;justify-content:space-between;align-items:center;padding:10px 16px 4px}
+  .ch h2{margin:0;font-size:17px}#cx{border:none;background:none;font-size:22px}
+  .cf2{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:4px 16px 10px;border-bottom:1px solid #ddd}
+  .cf2 input,.cf2 select{padding:5px 6px;font-size:12.5px;border:1px solid #bbb;border-radius:4px}#csu{width:52px}#cn{color:#555;font-size:12px}
+  .cw{flex:1;overflow:auto;min-height:160px}
+  .ctb{border-collapse:separate;border-spacing:0;font-size:12px;font-variant-numeric:tabular-nums;min-width:100%}
+  .ctb th{position:sticky;top:0;background:#f3f5f8;border-bottom:1px solid #ccc;padding:0;z-index:1;vertical-align:bottom}
+  .ctb th button{border:none;background:none;font-weight:600;font-size:11.5px;padding:7px 8px;text-align:left;width:100%}
+  .ctb td{padding:4px 8px;border-bottom:1px solid #eee;text-align:right;white-space:nowrap}.ctb td.l{text-align:left}
+  .ctb tr:hover td{background:#f7f9fc}.nm{border:none;background:none;color:#1462b3;padding:0;font-size:12px;text-align:left}
+  #cside{overflow:auto;max-height:46vh;border-bottom:2px solid #1f4a7a;padding:8px 16px;flex:none}
+  .ct2{border-collapse:collapse;font-size:12px}.ct2 th,.ct2 td{text-align:left;vertical-align:top;padding:4px 14px 4px 0;border-bottom:1px solid #eee;min-width:120px;max-width:250px}
+  .ct2 td.mx .pc-names{font-weight:400;color:#444}
+  .ct2 td.mx{font-weight:700;color:#1e5c28}.ct2 th button{border:none;background:none;font-size:14px}
+  .cfoot{padding:8px 16px;font-size:11.5px;color:#555;border-top:1px solid #ddd}
+  @media (max-width:600px){.cf2{gap:6px}.cw{min-height:45vh}#cmpv{overflow:auto}}
+  .pseg{margin:0 0 12px}
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .tile{border:1px solid #e3e3e3;border-radius:4px;padding:7px 9px;min-width:0}
+  .tk{font-size:11px;color:#555}.tv{font-size:16px;font-weight:600;margin:1px 0;overflow-wrap:anywhere}
+  .tv.na{font-size:12.5px;font-weight:400;color:#767676}.tn{font-size:10.5px;color:#666;line-height:1.35}
+  .na{color:#767676}
+  .dgl{font-size:13px}
+  table.lk{width:100%;border-collapse:collapse;font-size:11.5px;margin-top:6px}
+  table.lk th{text-align:left;font-weight:600;color:#444;width:104px;vertical-align:top;padding:4px 8px 4px 0;border-top:1px solid #eee}
+  table.lk td{padding:4px 0;border-top:1px solid #eee;overflow-wrap:anywhere}
+  .subh{font-size:12px;font-weight:600;margin-top:10px}
+  .pzs{display:flex;flex-wrap:wrap;gap:4px}
+  .pz{font-size:11px;padding:2px 7px;border-radius:3px;border:1px solid #ddd;color:#666}
+  .pz.y{background:#e8f4ea;border-color:#b5d9bb;color:#1e5c28}
+  .pzs+.pc-foot{margin-bottom:6px}
+  .ct{font-size:11px;color:#666;font-weight:400}
+  .in{padding:6px}
+  .tp{padding:4px 0;border-bottom:1px solid #eee}.tp:last-child{border:0}.tp.closed{opacity:.65}
+  .kd{display:inline-block;font-size:9.5px;font-weight:600;padding:1px 5px;border-radius:3px;background:#eceff3;color:#444}
+  .kd.Upfront{background:#e0f0e3;color:#1e5c28}.kd.Ongoing{background:#dbe6f2;color:#1f4a7a}
+  .tnone{display:flex;justify-content:space-between;font-size:12px;padding:6px 8px;border:1px solid #eee;border-radius:4px;margin-bottom:5px;color:#767676}
 </style>
 </head>
 <body>
@@ -129,12 +169,15 @@
   </div>
   <div id="locResult"></div>
 
+  <button id="cmpBtn" class="cmpbtn">Compare utilities</button>
   <div class="grp">Color by</div>
   <div class="seg" role="radiogroup" aria-label="Color by">
     <label><input type="radio" name="view" value="util" checked><span>Utility</span></label>
     <label><input type="radio" name="view" value="rto"><span>RTO / ISO</span></label>
     <label><input type="radio" name="view" value="count"><span>Program count</span></label>
     <label><input type="radio" name="view" value="type"><span>Program type</span></label>
+    <label><input type="radio" name="view" value="dg"><span>DG billing</span></label>
+    <label><input type="radio" name="view" value="sv"><span>Solar value</span></label>
   </div>
 
   <div id="progOpts" class="progopts" aria-disabled="true">
@@ -159,6 +202,19 @@
   <div id="status">Loading…</div>
   <a href="#" id="exportBtn" class="devlink">Export EIA-ID crosswalk (CSV)</a>
   </div>
+</div>
+<div id="cmpv" role="dialog" aria-modal="true" aria-label="Compare utilities" hidden>
+  <div class="ch"><h2>Compare utilities</h2><button id="cx" aria-label="Close">&times;</button></div>
+  <div class="cf2">
+    <input id="cq" type="search" placeholder="Utility name" aria-label="Search utilities">
+    <select id="cst" aria-label="State"></select><select id="cow" aria-label="Ownership"></select><select id="cdg" aria-label="DG billing"></select>
+    <select id="cmin" aria-label="Minimum size"><option value="0">Any size</option><option value="100000" selected>100,000+ customers</option><option value="500000">500,000+ customers</option></select>
+    <label>Solar used on site <input id="csu" type="number" min="0" max="100" step="5" value="40">%</label>
+    <button id="ccsv">Download CSV</button><span id="cn" role="status"></span>
+  </div>
+  <div id="cside" hidden></div>
+  <div class="cw"><table class="ctb"><thead><tr id="chead"></tr></thead><tbody id="cbody"></tbody></table></div>
+  <div class="cfoot">Residential, new systems. <b>Solar value</b> = on-site share × retail price + the rest × export credit. <b>Battery value</b> = the larger of retail minus export credit, or the widest standard time-of-use gap, before losses. ~ marks an estimate from EIA-861 2025 revenue with fixed charges removed. A dash means no data, not zero. Tick up to 4 utilities to see them side by side.</div>
 </div>
 <div class="legend" id="legendBox">
   <div class="boxhd" data-toggle="legendBox"><span>Legend</span><button class="tgl" aria-label="Collapse legend">▾</button></div>
@@ -369,6 +425,8 @@ function utilColor(p){
 function colorFor(p){
   if (currentView==='util')  return utilColor(p);
   if (currentView==='rto')   return RTO_COLORS[rtoOf(p)] || '#bdbdbd';
+  if (currentView==='dg')    return dgColor(p);
+  if (currentView==='sv')    return svColor(p);
   if (currentView==='type')  return V[typeState(p)];
   if (currentView==='count') return V[countState(p)];
   return '#ccc';
@@ -449,194 +507,272 @@ function programHTML(p){
     </div></details>`;
 }
 
-/* ---- interconnection rendering ----
-   State rules are the floor; utility rows carry only deltas. A utility with no delta row
-   inherits the state rule, which is meaningful information, not missing data. */
-const IC_HEADLINE = [
-  ['nem_status','Export regime'], ['export_credit_basis','Credit basis'],
-  ['export_credit_value','Credit value'], ['grid_charging_allowed','Grid charging'],
-  ['non_export_option','Non-export path'], ['standby_charge','Standby charge'],
-  ['standby_threshold_kw','Standby threshold (kW)'],
-  ['nem_cap_res_kw','Residential cap (kW)'], ['nem_cap_nonres_kw','Non-res cap (kW)'],
-  ['nem_aggregate_cap','Aggregate cap'], ['nem_sizing_rule','Sizing rule'],
-];
-const IC_REST = [
-  ['jurisdiction_body','Regulator'], ['rule_citation','Citation'], ['applies_to','Applies to'],
-  ['nem_successor','Successor regime'], ['credit_rollover','Rollover'], ['annual_true_up','True-up'],
-  ['ic_standard','Inverter standard'], ['ic_fast_track_kw','Fast track (kW)'],
-  ['ic_simplified_kw','Simplified (kW)'], ['ic_application_fee','Application fee'],
-  ['ic_study_trigger_kw','Study trigger (kW)'], ['external_disconnect','External disconnect'],
-  ['insurance_required','Insurance'], ['ic_timeline_days','Timeline (days)'],
-  ['storage_allowed','Storage allowed'], ['storage_counts_toward_cap','Storage counts to cap'],
-];
+/* ---- detail pane: snapshot / ratebook & DG billing / pricing & public data / technology ----
+   Filings and ratebooks are linked, never reproduced. Extra facts come from data/pane.json
+   (scripts/build_pane_payload.py). */
+let PANE = {dg:{}, st:{}, hc:{}, dr:{}, tou:{}};
+let paneSeg = 'res', paneProps = null;
+const EXT = 'target="_blank" rel="noopener"';
+const okUrl = u => { const m=/https?:\/\/[^\s"<>]+/.exec(String(u||'')); return m && !/openei\.org/.test(m[0]) ? m[0] : ''; };
+const lnk = (u, t) => u ? `<a href="${esc(u)}" ${EXT}>${esc(t)} ↗</a>` : '';
+const clip = (s, n) => { s=String(s||''); return s.length>n ? s.slice(0,n-1).replace(/\s+\S*$/,'')+'…' : s; };
+const segRe = () => paneSeg==='res' ? /Residential|\bAll\b/ : /C&I|\bAll\b/;
+const isClosed = x => /closed|terminated/i.test(x.status||'');
 
-function icRows(obj, spec){
-  return spec.map(([k,label])=>kvRow(label, obj[k])).join('');
-}
+/* HIFLD STATE is the HQ state (Ameren Illinois = MO, JCP&L = OH). Prefer the researched state. */
+const STATE_PICK = {'9324':'IN'};   // I&M: our program row is the Michigan side; most customers are in Indiana
+const stateOf = (p,u) => STATE_PICK[p.ID] || ((u && u.state && /^[A-Z]{2}$/.test(u.state)) ? u.state : p.STATE);
 
-function interconnectionHTML(p, u){
-  /* A state may carry several rule sets (NY: PSC-regulated IOUs vs LIPA; CA: CPUC IOUs vs public
-     power). Pick the one whose applies_to names this utility; otherwise the first. Show the rest
-     collapsed so nothing is hidden. */
-  let stList = DATA.icStates && DATA.icStates[p.STATE];
-  if(stList && !Array.isArray(stList)) stList=[stList];
-  stList = stList || [];
+/* Which state rule set applies, and does it legally bind this ownership type? */
+function stateRule(p, u){
+  const s = stateOf(p,u);
+  let list = DATA.icStates && DATA.icStates[s]; if(!list) return null;
+  if(!Array.isArray(list)) list=[list];
   const words = ((u&&u.name)||p.NAME||'').toUpperCase().replace(/[^A-Z ]/g,' ').split(/\s+/)
     .filter(w=>w.length>=4 && !['COMPANY','ELECTRIC','POWER','UTILITIES','UTILITY','CORP','ENERGY','CITY','DISTRICT','PUBLIC'].includes(w));
-  // score each rule set by how many of the utility's name words appear at the START of applies_to
-  // (descriptions often mention other utilities further in, e.g. "IOUs only ... not LIPA")
-  let hit=null, best=0;
-  stList.forEach(r=>{ const a=(r.applies_to||'').toUpperCase().slice(0,60);
-    const sc=words.filter(w=>a.includes(w)).length; if(sc>best){best=sc;hit=r;} });
-  const st = hit || stList[0] || null;
-  const otherSt = stList.filter(r=>r!==st);
-  const deltas = (u && u.ic) || [];
-  let h = `<div class="sec"><h3>Interconnection &amp; export rules</h3>`;
-
-  if(!st && !deltas.length){
-    h += `<div class="placeholder">No interconnection data on file for ${esc(p.STATE)}.</div></div>`;
-    return h;
-  }
-
-  if(deltas.length){
-    deltas.forEach(d=>{
-      h += `<details class="pg" open><summary><span class="cat">UTILITY RULE</span>Deviates from state default
-        ${tierBadge(d.tier)}</summary><div class="kv">
-        ${kvRow('Deviates on', d.deviates_on)}${kvRow('Summary', d.rule_summary)}
-        ${icRows(d, IC_HEADLINE)}${kvRow('Aggregate cap status', d.aggregate_cap_status)}
-        ${kvRow('Application fee', d.ic_application_fee)}${kvRow('Study trigger (kW)', d.ic_study_trigger_kw)}
-        ${kvRow('External disconnect', d.external_disconnect)}
-        ${kvRow('Storage notes', d.storage_specific_notes)}
-        ${d.source_url?`<div style="margin-top:5px"><a href="${esc(d.source_url)}" target="_blank" rel="noopener">source ↗</a></div>`:''}
-        </div></details>`;
-    });
-  } else if(st){
-    h += `<div class="warn" style="background:#eef7ee;border-color:#bcdcbc;color:#2c5c2c">
-      No utility-specific deviations on file — state rules below apply as written.</div>`;
-  }
-
-  if(st){
-    h += `<details class="pg" ${deltas.length?'':'open'}><summary><span class="cat">STATE RULE</span>${esc(p.STATE)} default${stList.length>1?` — ${esc((st.applies_to||'').slice(0,50))}`:''}
-      ${tierBadge(st.tier)}</summary><div class="kv">
-      ${icRows(st, IC_HEADLINE)}
-      <div style="margin:6px 0 3px;font-weight:600;color:#666">Process</div>
-      ${icRows(st, IC_REST)}
-      <div style="margin-top:5px"><a href="${esc(st.source_url)}" target="_blank" rel="noopener">source ↗</a></div>
-      </div></details>`;
-  }
-  otherSt.forEach(r=>{
-    h += `<details class="pg"><summary><span class="cat">OTHER ${esc(p.STATE)} RULE SET</span>${esc((r.applies_to||'').slice(0,70))}
-      ${tierBadge(r.tier)}</summary><div class="kv">${icRows(r, IC_HEADLINE)}
-      <div style="margin-top:5px"><a href="${esc(r.source_url)}" target="_blank" rel="noopener">source ↗</a></div></div></details>`;
-  });
-  return h + `</div>`;
+  let i=0, best=0;
+  list.forEach((r,j)=>{ const a=(r.applies_to||'').toUpperCase().slice(0,60);
+    const sc=words.filter(w=>a.includes(w)).length; if(sc>best){best=sc;i=j;} });
+  const r=list[i], head=(r.applies_to||'').split(/[(:;.,]/)[0].toLowerCase(), own=ownerOf(p);
+  const binds = best>0 || /^all\b/.test(head) || (own==='IOU' && /iou/.test(head)) ||
+    (own==='Cooperative' && /co-op/.test(head)) || (own==='Municipal' && /muni/.test(head));
+  return {r, s, binds, dg:(PANE.st[s]||[])[i]||null, who:(r.applies_to||'').split(/[(:;.,]/)[0].trim()};
+}
+/* Export structure: utility's own terms first; the state rule only where it binds. */
+function dgOf(p, u, rule){
+  const own = u && PANE.dg[norm(p.NAME)];
+  if(own) return {...own, src:'utility program page or tariff'};
+  if(rule && rule.binds && rule.dg) return {...rule.dg, src:`${rule.s} state rule`};
+  return null;
 }
 
+function snapshotHTML(p, u, t, dg){
+  const ex=paneSeg==='res'?exportOf(p,u,dg):null, m=paneSeg==='res'?metricsOf(p):null;
+  const e=(t&&t.eia)||{}, res=paneSeg==='res', id=String(p.ID);
+  const tile=(k,v,n)=>`<div class="tile"><div class="tk">${k}</div><div class="tv${v?'':' na'}">${v||'No data'}</div><div class="tn">${n||''}</div></div>`;
+  const avg=res?e.r:e.c, del=res?e.rd:e.cd;
+  const def=((t&&t.t)||[]).find(x=>x.s===(res?'R':'C') && x.fx!=null);
+  const sp=res?PANE.tou[id]:null, d=PANE.dr[id];
+  const n=d?(res?d.rc:d.c-d.rc):0, k=d?(res?d.ri:d.i-d.ri):0;
+  const paid=u?u.programs.filter(x=>segRe().test(x.seg||'') && !isClosed(x) && x.val && /\$|¢|\dc\b/.test(x.val) && techsOf(x).length && x.cat!=='Export-Comp').length:0;
+  return `<div class="sec"><h3>Economic snapshot</h3><div class="tiles">`+
+    tile('Average price', avg!=null?avg.toFixed(1)+'¢/kWh':(del!=null?del.toFixed(1)+'¢/kWh':''), avg!=null?'All-in, 2025':(del!=null?'Delivery only, 2025':''))+
+    tile('Export credit', ex?(ex.kind==='retail'?'~':'')+ex.v.toFixed(1)+'¢/kWh':dg?esc(dg.c):'', ex?esc(ex.n):dg?esc(dg.b):'Not researched')+
+    (m&&(m.solar!=null||m.batt!=null)?tile('Solar value', m.solar!=null?m.solar.toFixed(1)+'¢/kWh':'', `With ${Math.round(selfUse*100)}% used on site`)+tile('Battery value', m.batt!=null?m.batt.toFixed(1)+'¢/kWh':'', 'Best gain per kWh shifted, before losses'):'')+
+    tile('Peak vs off-peak gap', sp?(sp.s*100).toFixed(1)+'¢/kWh':'', sp?`Widest standard TOU rate, ${esc(sp.m)}`:(res?'':'Residential only for now'))+
+    tile('Fixed charge', def?'$'+def.fx+(def.fu==='$/day'?'/day':'/mo'):'', def?esc(clip(def.n,46)):'')+
+    tile('Demand response pay', n>0&&k>0?'$'+(k*1000/n).toLocaleString(undefined,{maximumFractionDigits:0})+'/yr':'', n>0?`Average per enrolled ${res?'home':'business'}, 2025 (${n.toLocaleString()} enrolled)`:'None reported to EIA')+
+    tile('Paid device programs', paid?String(paid):'', paid?'With dollar values, listed under Technology':'None on file')+
+    `</div></div>`;
+}
+
+function ratebookHTML(p, u, t, rule, dg){
+  const res=paneSeg==='res', d=((u&&u.ic)||[])[0], s=stateOf(p,u);
+  let h=`<div class="sec"><h3>Ratebook &amp; DG billing</h3>`;
+  h += dg ? `<div class="dgl"><b>${esc(dg.c)}</b>${dg.b?` · ${esc(dg.b)}`:''}</div><div class="pc-foot">For new ${res?'residential ':''}systems. From the ${esc(dg.src)}.${(()=>{const x=res&&exportOf(p,u,dg);return x&&x.u?' Export rate: '+lnk(x.u,'source')+'.':''})()}</div>`
+    : `<div class="placeholder">Export billing not researched for this utility.${rule&&!rule.binds?` The ${esc(rule.s)} rule covers ${esc(rule.who)}, so it does not apply here.`:''}</div>`;
+  const cap = (d && d[res?'nem_cap_res_kw':'nem_cap_nonres_kw']) || (rule && rule.binds && rule.r[res?'nem_cap_res_kw':'nem_cap_nonres_kw']) || '';
+  const rows=[]; const add=(k,v)=>{ if(v) rows.push(`<tr><th>${k}</th><td>${v}</td></tr>`); };
+  if(cap && cap.length<=60) add('Size cap', esc(cap)+(/^[\d.,]+$/.test(cap)?' kW':''));
+  const urls=[]; ((t&&t.t)||[]).forEach(x=>{ const v=okUrl(x.u); if(v && !urls.some(y=>y[0]===v)) urls.push([v,x.s]); });
+  urls.sort((a,b)=>(a[1]===(res?'R':'C')?0:1)-(b[1]===(res?'R':'C')?0:1));
+  add('Ratebook', urls.length?urls.slice(0,3).map((x,i)=>lnk(x[0], i?`Rate document ${i+1}`:'Rate document')).join('<br>'):'<span class="na">No link on file</span>');
+  const ex=u?u.programs.filter(x=>x.cat==='Export-Comp' && !isClosed(x) && segRe().test(x.seg||'')):[];
+  add('DG tariff', ex.slice(0,4).map(x=>{ const v=okUrl(x.url); return v?lnk(v, clip(x.n,60)):esc(clip(x.n,60)); }).join('<br>') || (d&&okUrl(d.source_url)?lnk(okUrl(d.source_url),'Utility DG rule'):'<span class="na">No link on file</span>'));
+  if(rule && rule.binds){ add('State rule', okUrl(rule.r.source_url)?lnk(okUrl(rule.r.source_url), clip(rule.r.rule_citation,80)||'Commission rule'):''); add('Regulator', esc(clip(rule.r.jurisdiction_body,70))); }
+  add('Incentive list', lnk('https://programs.dsireusa.org/system/program/'+String(s||'').toLowerCase(), `DSIRE: ${s}`));
+  return h+`<table class="lk">${rows.join('')}</table></div>`;
+}
+
+function pricingHTML(p, u, t){
+  const id=String(p.ID), pr=presenceOf(p), res=paneSeg==='res', dyn=(res&&t&&t.eia&&t.eia.dyn)||[];
+  const ps=u?u.programs.filter(x=>segRe().test(x.seg||'') && !isClosed(x)):[], sc=((t&&t.t)||[]).filter(x=>x.s===(res?'R':'C'));
+  const has=c=>ps.some(x=>c.includes(x.cat)), st=re=>sc.some(x=>re.test(x.ty||''));
+  const habit=pr?(res?pr.rh:pr.ch):'Unknown';
+  const row=(name,yes)=>`<span class="pz ${yes?'y':habit==='No'?'n':'u'}">${yes?'✓':habit==='No'?'✕':'?'} ${name}</span>`;
+  let h=`<div class="sec"><h3>Pricing &amp; public data</h3><div class="pzs">`+
+    row('Time of use', has(['TOU-Rate'])||st(/TOU/)||dyn.includes('TOU'))+
+    row('Seasonal', st(/Seasonal/)||sc.some(x=>/TOU/.test(x.ty||'') && /[A-Z][a-z]{2}-[A-Z][a-z]{2}/.test(x.pk||'') && !/^Jan-Dec/.test(x.pk)))+
+    row('Real-time', has(['RTP-Rate'])||dyn.includes('RTP'))+
+    row('Critical peak / rebate', has(['CPP-PTR'])||dyn.includes('CPP')||dyn.includes('PTR'))+
+    row('Demand charge', has(['Demand-Charge'])||st(/Demand/)||sc.some(x=>x.dm))+
+    row('EV rate', ps.some(x=>x.cat==='EV-Rate' && kindOf(x)==='Rate')||st(/EV/))+
+    `</div><div class="pc-foot">✓ on file · ✕ rate pages checked, none found · ? not confirmed</div>`;
+  if(sc.length) h+=`<details class="pg"><summary>Rate schedules <span class="ct">${sc.length}</span></summary><div class="kv">`+
+    sc.map(x=>`<div>${okUrl(x.u)?lnk(okUrl(x.u),x.n):esc(x.n)}<div class="pc-names">${esc(x.ty)}${x.d?' · default':''}${x.pk?` · peak ${esc(x.pk)}`:''}</div></div>`).join('')+
+    `<div class="pc-foot">Prices are in the linked documents.</div></div></details>`;
+  const pg=ps.filter(x=>['TOU-Rate','RTP-Rate','CPP-PTR','Demand-Charge'].includes(x.cat));
+  if(pg.length) h+=`<details class="pg"><summary>Time-varying rates &amp; peak events <span class="ct">${pg.length}</span></summary><div class="in">${pg.map(programHTML).join('')}</div></details>`;
+  const dr=ps.filter(x=>/^(DR-|VPP)/.test(x.cat) && !techsOf(x).length);
+  if(dr.length) h+=`<details class="pg"><summary>Other demand response <span class="ct">${dr.length}</span></summary><div class="in">${dr.map(programHTML).join('')}</div></details>`;
+  const hc=PANE.hc[id], d=PANE.dr[id], l=t&&t.lmp;
+  const r2=(k,v,c)=>`<tr><th>${k}</th><td class="${c||''}">${v}</td></tr>`;
+  h+=`<div class="subh">What this utility publishes</div><table class="lk">`+
+    r2('Rate documents', ((t&&t.t)||[]).some(x=>okUrl(x.u))?'Yes, linked above':'Not confirmed', ((t&&t.t)||[]).some(x=>okUrl(x.u))?'':'na')+
+    r2('Hosting capacity', hc?hc.map(x=>lnk(x.u, x.k)+(x.nt?` <span class="na">${esc(x.nt)}</span>`:'')).join('<br>'):'Not on the DOE list (July 2025)', hc?'':'na')+
+    r2('DR results', d?`${d.c.toLocaleString()} customers, ${d.mw.toLocaleString()} MW potential (${lnk('https://www.eia.gov/electricity/data/eia861/','EIA-861')})`:'None reported to EIA for 2025', d?'':'na')+
+    (l?r2('Wholesale prices',`Hourly, via ${esc(l.mk)} ${esc(l.z)}`):'')+`</table>`;
+  if(l) h+=lmpHTML(p);
+  return h+`</div>`;
+}
+
+/* ---- technology ---- */
+const TECH=[['solar','Solar'],['storage','Storage'],['ev','EV'],['heat','Heat pump & water heater'],['tstat','Smart thermostat & AC']];
+function techsOf(x){
+  const n=(x.n||'').toLowerCase(), a=(x.assets||'').toLowerCase(), ctl=/^(DR-|VPP)/.test(x.cat), out=[];
+  const generic=/generalload|\bany\b/.test(a);
+  if(x.cat==='Wholesale-Market') return out;
+  if(x.cat==='Export-Comp' || /solar|photovolt|\bpv\b/.test(n) || (x.cat==='Storage-Incentive' && /solar\+storage/.test(a) && /solar|\bdg\b|distributed/.test(n))) out.push('solar');
+  if(x.cat!=='Export-Comp' && (['Storage-Incentive','DR-BYOD'].includes(x.cat) || /batter|storage|powerwall/.test(n) || (ctl && !generic && /battery|solar\+storage/.test(a)))) out.push('storage');
+  if(x.cat==='EV-Rate' || /\bevs?\b|vehicle|evse/.test(n) || (ctl && !generic && /\bev\b|v2g/.test(a))) out.push('ev');
+  if(/heat ?pump|water ?heat|hpwh|electric heat/.test(n) || (ctl && !generic && /heatpump|electricwaterheater|spaceheat/.test(a))) out.push('heat');
+  if(x.cat==='DR-BYOT' || /thermostat/.test(n) || (ctl && !generic && /thermostat/.test(a))) out.push('tstat');
+  return out;
+}
+function kindOf(x){
+  const s=((x.n||'')+' '+(x.struct||'')).toLowerCase();
+  if(x.cat==='Export-Comp') return 'Export';
+  if(/rebate|upfront|up-front|one-time/.test(s) && !/peak[- ]time rebate|critical/.test(s)) return 'Upfront';
+  if(/^(TOU|RTP|CPP|Demand)/.test(x.cat)) return 'Rate';
+  if(x.cat==='EV-Rate') return /managed|enrollment|participation|reward|per event/.test(s) ? 'Ongoing' : 'Rate';
+  return 'Ongoing';
+}
+function techHTML(p, u){
+  const ps=u?u.programs.filter(x=>segRe().test(x.seg||'') && !/terminated/i.test(x.status||'')):[];
+  let h=`<div class="sec"><h3>Technology programs</h3>`;
+  TECH.forEach(([k,label])=>{
+    const m=ps.filter(x=>techsOf(x).includes(k)).sort((a,b)=>isClosed(a)-isClosed(b) || ['Upfront','Ongoing','Rate','Export'].indexOf(kindOf(a))-['Upfront','Ongoing','Rate','Export'].indexOf(kindOf(b)));
+    const open=m.filter(x=>!isClosed(x)).length;
+    if(!m.length){ h+=`<div class="tnone"><b>${esc(label)}</b><span>Nothing on file</span></div>`; return; }
+    h+=`<details class="pg tech"><summary><b>${esc(label)}</b> <span class="ct">${open} open${m.length>open?`, ${m.length-open} closed`:''}</span></summary><div class="kv">`+
+      m.map(x=>`<div class="tp${isClosed(x)?' closed':''}"><span class="kd ${kindOf(x)}">${kindOf(x)}</span> ${okUrl(x.url)?lnk(okUrl(x.url),x.n):esc(x.n)}`+
+        `${isClosed(x)?' <i>(closed)</i>':/proposed|pending|pilot/i.test(x.status||'')?` <i>(${esc(x.status.toLowerCase())})</i>`:''}`+
+        `<div class="pc-names">${esc(clip(x.val||x.export||x.struct,170))}</div></div>`).join('')+`</div></details>`;
+  });
+  return h+`<div class="pc-foot">“Nothing on file” does not mean none exists. Purchase rebates, especially for heat pumps and water heaters, have not been researched systematically.</div></div>`;
+}
+
+/* ---- export value + comparison metrics (residential) ----
+   exportOf: published export rate where we have one; for 1:1 net metering, the utility's volumetric
+   retail price (EIA-861 revenue minus fixed charges, per kWh). Otherwise null, never guessed. */
+function exportOf(p, u, dg){
+  const id=String(p.ID), e=(PANE.ev||{})[id] || (u && (PANE.ev||{})[norm(p.NAME)]), rv=(PANE.rv||{})[id];
+  if(e) return {v:e.v, lo:e.lo, hi:e.hi, n:e.n, cf:e.cf, u:e.u, kind:'published'};
+  if(dg && rv && (dg.c==='Net metering' || /^retail/.test(dg.b||'')) && !/not published|varies|negotiated/.test(dg.b||''))
+    return {v:rv[0], lo:rv[0], hi:rv[0], n:'Estimated retail price per kWh, fixed charges removed', cf:rv[1]?'Medium':'Low', kind:'retail'};
+  return null;
+}
+let selfUse = 0.4;
+function metricsOf(p){
+  const id=String(p.ID), u=progsFor(p), rule=stateRule(p,u), dg=dgOf(p,u,rule), t=TAR[id], ex=exportOf(p,u,dg);
+  const rv=(PANE.rv||{})[id], ret=rv?rv[0]:null, tou=PANE.tou[id]?PANE.tou[id].s*100:null, d=PANE.dr[id];
+  const all=dg && /Buy-all|Value-based/.test(dg.c);          // credit is paid on all output, not just exports
+  const solar = ex==null?null : all ? ex.v : ret==null?null : selfUse*ret+(1-selfUse)*ex.v;
+  const gapNem = ex!=null && ret!=null && !all ? Math.max(0, ret-ex.v) : null;
+  const batt = tou==null && !gapNem ? null : Math.max(gapNem||0, tou||0);   // 1:1 netting with no TOU rate on file = unknown, not zero
+  const tech={}; TECH.forEach(([k])=>tech[k]=u?u.programs.filter(x=>/Residential|\bAll\b/.test(x.seg||'')&&!isClosed(x)&&x.cat!=='Export-Comp'&&techsOf(x).includes(k)).length:0);
+  return {id, p, name:p.NAME||'', st:stateOf(p,u)||'', own:ownerOf(p), cust:Number(custOf(p))>0?Number(custOf(p)):null,
+    avg:t&&t.eia&&t.eia.r!=null?t.eia.r:null, ret, dg:dg?dg.c:'', dgb:dg?dg.b:'', ex:ex?ex.v:null, exo:ex, pct:ex&&ret?Math.round(100*ex.v/ret):null,
+    tou, solar, batt, dr:d&&d.rc>0&&d.ri>0?d.ri*1000/d.rc:null, hc:PANE.hc[id]?1:0, tech, ntech:Object.values(tech).filter(Boolean).length};
+}
+
+/* ---- comparison table ---- */
+const COLS=[['name','Utility'],['st','State'],['own','Type'],['cust','Customers'],['ret','Retail ¢/kWh'],['dg','DG billing'],['ex','Export ¢/kWh'],['pct','Export % of retail'],
+  ['tou','Peak gap ¢/kWh'],['solar','Solar value ¢/kWh'],['batt','Battery value ¢/kWh'],['dr','DR pay $/yr'],['hc','Hosting map'],['ntech','Device programs']];
+let cmp={rows:null, sort:'cust', dir:-1, pick:new Set()};
+const f1=v=>v==null?'<span class="na">–</span>':v.toFixed(1);
+const fc=v=>v==null?f1(v):f1(v)+' ¢';
+function cmpRows(){
+  const seen=new Set();
+  cmp.rows=allFeatures.map(f=>f.properties).filter(p=>PRES[String(p.ID)]&&!seen.has(p.ID)&&seen.add(p.ID)).map(metricsOf);
+}
+function cmpFiltered(){
+  const q=document.getElementById('cq').value.trim().toLowerCase(), st=document.getElementById('cst').value, ow=document.getElementById('cow').value,
+    dg=document.getElementById('cdg').value, mn=Number(document.getElementById('cmin').value);
+  const k=cmp.sort, d=cmp.dir;
+  return cmp.rows.filter(r=>(!q||r.name.toLowerCase().includes(q)||r.id===q)&&(!st||r.st===st)&&(!ow||r.own===ow)&&(!dg||r.dg===dg||(dg==='?'&&!r.dg))&&(!mn||(r.cust||0)>=mn))
+    .sort((a,b)=>{ const x=a[k],y=b[k], nx=x==null||x==='', ny=y==null||y===''; if(nx||ny) return nx-ny; return (typeof x==='string'?x.localeCompare(y):x-y)*d; });
+}
+function cmpRender(){
+  const rows=cmpFiltered();
+  document.getElementById('cn').textContent=`${rows.length} of ${cmp.rows.length} utilities`;
+  document.getElementById('chead').innerHTML='<th></th>'+COLS.map(([k,l])=>`<th aria-sort="${cmp.sort===k?(cmp.dir>0?'ascending':'descending'):'none'}"><button data-k="${k}">${l}${cmp.sort===k?(cmp.dir>0?' ▲':' ▼'):''}</button></th>`).join('');
+  document.getElementById('cbody').innerHTML=rows.map(r=>`<tr><td><input type="checkbox" data-id="${esc(r.id)}" aria-label="Compare ${esc(r.name)}"${cmp.pick.has(r.id)?' checked':''}></td>`+
+    `<td class="l"><button class="nm" data-open="${esc(r.id)}">${esc(r.name)}</button></td><td class="l">${esc(r.st)}</td><td class="l">${esc(r.own)}</td><td>${r.cust?r.cust.toLocaleString():'<span class="na">–</span>'}</td>`+
+    `<td>${f1(r.ret)}</td><td class="l">${esc(r.dg)||'<span class="na">Not researched</span>'}</td><td title="${esc(r.exo?r.exo.n:'')}">${r.exo&&r.exo.kind==='retail'?'~':''}${f1(r.ex)}</td><td>${r.pct==null?f1(null):r.pct+'%'}</td><td>${f1(r.tou)}</td>`+
+    `<td><b>${f1(r.solar)}</b></td><td><b>${f1(r.batt)}</b></td><td>${r.dr==null?f1(null):'$'+Math.round(r.dr)}</td><td>${r.hc?'Yes':'<span class="na">–</span>'}</td><td>${r.ntech||'<span class="na">–</span>'}</td></tr>`).join('');
+  sideRender();
+}
+function sideRender(){
+  const b=document.getElementById('cside'), rs=[...cmp.pick].map(i=>cmp.rows.find(r=>r.id===i)).filter(Boolean);
+  b.hidden=!rs.length; if(!rs.length){ b.innerHTML=''; return; }
+  const num={ret:1,ex:1,pct:1,tou:1,solar:1,batt:1,dr:1};
+  const L=[['State',r=>esc(r.st)],['Type',r=>esc(r.own)],['Customers',r=>r.cust?r.cust.toLocaleString():''],['Retail price',r=>fc(r.ret),'ret'],
+    ['DG billing',r=>r.dg?`${esc(r.dg)}<div class="pc-names">${esc(r.dgb)}</div>`:'<span class="na">Not researched</span>'],
+    ['Export credit',r=>fc(r.ex)+(r.exo?`<div class="pc-names">${esc(r.exo.n)}</div>`:''),'ex'],['Export vs retail',r=>r.pct==null?f1(null):r.pct+'%','pct'],['Peak gap',r=>fc(r.tou),'tou'],
+    ['Solar value',r=>fc(r.solar),'solar'],['Battery value',r=>fc(r.batt),'batt'],['DR pay per home',r=>r.dr==null?f1(null):'$'+Math.round(r.dr)+'/yr','dr'],
+    ['Hosting capacity',r=>(PANE.hc[r.id]||[]).map(x=>lnk(x.u,x.k)).join('<br>')||'<span class="na">Not on DOE list</span>'],
+    ...TECH.map(([k,l])=>[l+' programs',r=>r.tech[k]||'<span class="na">None on file</span>'])];
+  b.innerHTML=`<table class="ct2"><tr><th></th>${rs.map(r=>`<th>${esc(r.name)} <button data-rm="${esc(r.id)}" aria-label="Remove ${esc(r.name)}">&times;</button></th>`).join('')}</tr>`+
+    L.map(([l,f,k])=>{ const mx=k&&k!=='ret'&&rs.length>1?Math.max(...rs.map(r=>r[k]==null?-1:r[k])):null;
+      return `<tr><th>${l}</th>${rs.map(r=>`<td${mx!=null&&r[k]===mx?' class="mx"':''}>${f(r)}</td>`).join('')}</tr>`; }).join('')+`</table>`;
+}
+function cmpOpen(){
+  cmpRows();
+  const fill=(id,vals,first)=>{ const s=document.getElementById(id), v=s.value; s.innerHTML=`<option value="">${first}</option>`+vals.map(x=>`<option>${esc(x)}</option>`).join('')+(id==='cdg'?'<option value="?">Not researched</option>':''); s.value=v; };
+  const uq=k=>[...new Set(cmp.rows.map(r=>r[k]).filter(Boolean))].sort();
+  fill('cst',uq('st'),'All states'); fill('cow',uq('own'),'All types'); fill('cdg',uq('dg'),'All DG billing');
+  document.getElementById('cmpv').hidden=false; cmpRender(); document.getElementById('cq').focus();
+}
+function cmpInit(){
+  const v=document.getElementById('cmpv');
+  document.getElementById('cmpBtn').onclick=()=>{ if(allFeatures.length) cmpOpen(); };
+  const close=()=>{ v.hidden=true; document.getElementById('cmpBtn').focus(); };
+  document.getElementById('cx').onclick=close;
+  document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&!v.hidden) close(); });
+  ['cq','cst','cow','cdg','cmin'].forEach(i=>document.getElementById(i).addEventListener('input',cmpRender));
+  document.getElementById('csu').addEventListener('input',e=>{ const n=Number(e.target.value); if(n>=0&&n<=100){ selfUse=n/100; cmpRows(); cmpRender(); restyle(); } });
+  v.addEventListener('click',e=>{ const t=e.target.closest('button,input'); if(!t) return;
+    if(t.dataset.k){ const k=t.dataset.k; if(cmp.sort===k) cmp.dir*=-1; else { cmp.sort=k; cmp.dir=['name','st','own','dg'].includes(k)?1:-1; } cmpRender(); }
+    else if(t.dataset.open){ v.hidden=true; const l=[]; layer.eachLayer(x=>{ if(String(x.feature.properties.ID)===t.dataset.open) l.push(x); }); if(l[0]){ map.fitBounds(l[0].getBounds(),{maxZoom:9}); paneSeg='res'; openDrawer(l[0].feature.properties); } }
+    else if(t.dataset.rm){ cmp.pick.delete(t.dataset.rm); cmpRender(); }
+    else if(t.dataset.id){ if(t.checked&&cmp.pick.size>=4){ t.checked=false; document.getElementById('cn').textContent='Compare up to 4 at a time'; return; } t.checked?cmp.pick.add(t.dataset.id):cmp.pick.delete(t.dataset.id); sideRender(); }
+  });
+  document.getElementById('ccsv').onclick=()=>{ const q=s=>{ s=String(s??''); return /[",\n]/.test(s)?'"'+s.split('"').join('""')+'"':s; };
+    const H=['eia_id','utility','state','type','customers','retail_c_per_kwh','avg_all_in_c_per_kwh','dg_billing','credit_basis','export_c_per_kwh','export_low','export_high','export_note','export_confidence','export_pct_of_retail','peak_gap_c_per_kwh','solar_value_c_per_kwh','battery_value_c_per_kwh','dr_usd_per_home_yr','hosting_map',...TECH.map(x=>x[0]+'_programs')];
+    const out=[H,...cmpFiltered().map(r=>[r.id,r.name,r.st,r.own,r.cust,r.ret,r.avg,r.dg,r.dgb,r.ex,r.exo&&r.exo.lo,r.exo&&r.exo.hi,r.exo&&r.exo.n,r.exo&&r.exo.cf,r.pct,r.tou&&r.tou.toFixed(2),r.solar&&r.solar.toFixed(2),r.batt&&r.batt.toFixed(2),r.dr&&r.dr.toFixed(0),r.hc,...TECH.map(x=>r.tech[x[0]])])];
+    const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([out.map(r=>r.map(q).join(',')).join('\n')],{type:'text/csv'})); a.download='utility_comparison.csv'; a.click(); };
+}
+/* map layers for the same metrics */
+const DG_COLORS={'Net metering':'#2166ac','Net billing':'#f4a582','Buy-all / sell-all':'#b2182b','Value-based credit':'#8073ac','No utility credit':'#4d4d4d','Avoided-cost purchase':'#d6604d','Varies':'#c2a45c','Set by utility':'#c2a45c'};
+const SV_BINS=[[8,'#deebf7','Under 8¢'],[12,'#9ecae1','8–12¢'],[16,'#4292c6','12–16¢'],[20,'#2171b5','16–20¢'],[1e9,'#08306b','20¢ and up']], NODATA='#e3e3e3';
+function dgColor(p){ const u=progsFor(p), d=dgOf(p,u,stateRule(p,u)); return d?(DG_COLORS[d.c]||NODATA):NODATA; }
+function svColor(p){ const m=metricsOf(p); return m.solar==null?NODATA:SV_BINS.find(b=>m.solar<b[0])[1]; }
+
 function openDrawer(p){
-  const u = progsFor(p);
-  const fmt = n => (n==null||n===''||Number(n)<=0?'n/a':Number(n).toLocaleString());
+  paneProps=p;
+  const u=progsFor(p), t=TAR[String(p.ID)], rule=stateRule(p,u), dg=dgOf(p,u,rule), pr=presenceOf(p);
+  const fmt=n=>(n==null||n===''||Number(n)<=0?'n/a':Number(n).toLocaleString());
   document.getElementById('dTitle').textContent = p.NAME||'(unnamed)';
   document.getElementById('dSub').innerHTML =
-    `EIA ID <code>${esc(p.ID)}</code> · ${esc(p.STATE)} · ${fmt(custOf(p))} customers · ${esc(rtoOf(p))} · ${esc(ownerOf(p))}`;
-
-  let h = '';
-  const pr = presenceOf(p);
-  if(pr){
-    const FAM = {habit:['TOU-Rate','RTP-Rate','CPP-PTR','Demand-Charge','EV-Rate'],
-                 dispatch:['DR-DLC','DR-BYOT','DR-BYOD','VPP','DR-Curtailment']};
-    const segRe = {res:/Residential|\bAll\b/, ci:/C&I|\bAll\b/};
-    const TIER_TXT = {Primary:'utility’s own page', Secondary:'third-party report', Unverified:'unverified'};
-    const cell = (v, tier, src, seg, fam) => {
-      const names = u ? [...new Set(u.programs.filter(x=>FAM[fam].includes(x.cat) && segRe[seg].test(x.seg||''))
-                          .map(x=>x.n))] : [];
-      const st = v==='Yes' ? ['✔ Offered','#2e8b57'] : v==='No' ? ['✘ None found','#c0392b'] : ['? Not yet checked','#888'];
-      let body = '';
-      if(names.length) body = esc(names.slice(0,3).join(' · ')) + (names.length>3?` <i>+${names.length-3} more below</i>`:'');
-      else if(v==='Yes' && src) body = `<a href="${esc(src)}" target="_blank" rel="noopener">source ↗</a> <i>(${esc(TIER_TXT[tier]||tier)})</i>`;
-      else if(v==='No') body = '<i>rates &amp; program pages checked</i>';
-      return `<td><b style="color:${st[1]}">${st[0]}</b><div class="pc-names">${body}</div></td>`;
-    };
-    const oof = !IN_FOOTPRINT(pr.rto);
-    h += `<div class="sec"><h3>Ways customers here can lower their bill</h3>
-      ${oof?`<div class="warn">Outside the researched area (${esc(pr.rto)}) — data may be incomplete.</div>`:''}
-      <table class="pc"><tr><th></th>
-        <th>Time-based pricing<div>pay less for using power off-peak: time-of-use, peak-time rebates, demand charges, EV rates</div></th>
-        <th>Paid device control<div>credits for letting the utility or an aggregator adjust equipment: AC / water-heater switches, smart thermostats, batteries, curtailment</div></th></tr>
-      <tr><th>Homes</th>${cell(pr.rh,pr.rht,pr.rhs,'res','habit')}${cell(pr.rd,pr.rdt,pr.rds,'res','dispatch')}</tr>
-      <tr><th>Businesses</th>${cell(pr.ch,pr.cht,pr.chs,'ci','habit')}${cell(pr.cd,pr.cdt,pr.cds,'ci','dispatch')}</tr>
-      </table>
-      ${pr.nt?`<div class="pc-foot"><b>Note:</b> ${esc(pr.nt)}</div>`:''}<div class="pc-foot">“None found” = the utility’s own rate and program pages were checked. Program details, dollar values and sources are listed below.</div></div>`;
-  }
-  if(!u){
-    h += `<div class="warn">No program data matched to this utility. Either we have not researched
-      it, or the name did not match our crosswalk. HIFLD name normalizes to
-      <code>${esc(norm(p.NAME))}</code>.</div>`;
-  } else {
-    const byCat = {};
-    u.programs.forEach(x=>(byCat[x.cat] ||= []).push(x));
-    const cats = CAT_ORDER.filter(c=>byCat[c]).concat(Object.keys(byCat).filter(c=>!CAT_ORDER.includes(c)));
-    const nStor = u.programs.filter(x=>x.stor==='Yes'||x.stor==='Yes-restricted').length;
-    h += `<div class="sec"><h3>Summary</h3><div class="chips">
-      <span>${u.programs.length} programs</span><span>${nStor} storage-eligible</span>
-      <span>matched as: ${esc(u.name)}</span>${u.scope!=='utility'?`<span>scope: ${esc(u.scope)}</span>`:''}
-      </div></div>`;
-    h += `<div class="sec"><h3>Programs &amp; rates</h3>${tierKey()}`;
-    cats.forEach(c=>{ h += byCat[c].map(programHTML).join(''); });
-    h += `</div>`;
-  }
-
-  h += interconnectionHTML(p, u);
-
-  h += billHTML(p) + lmpHTML(p);
-
-  h += `<div class="sec"><h3>Aggregators / CSPs</h3>
-    <div class="placeholder">Phase 4 — not yet built. Most residential BTM assets reach DR and
-    ancillary markets through a third-party aggregator rather than a utility tariff, so an empty
-    Programs list above does not mean zero revenue opportunity.</div></div>`;
-
-  h += `<div class="sec"><h3>Hosting capacity</h3>
-    <div class="placeholder">Phase 6 — not yet built. Note that published hosting capacity is
-    almost always <i>generation</i> hosting capacity; load headroom for electrification is rarely
-    published.</div></div>`;
-
-  const mkt = DATA.market.filter(m=>m.rto.startsWith(rtoOf(p).split('/')[0]));
-  if(mkt.length){
-    h += `<div class="sec"><h3>Wholesale market products (${esc(rtoOf(p))})</h3>
-      ${mkt.map(programHTML).join('')}</div>`;
-  }
-
-  h += `<div class="sec"><h3>Source tiers</h3>${tierKeyHTML()}
-    <div class="placeholder" style="margin-top:6px">Tiers are derived from the linked URL's domain
-    (utility / regulator / RTO / statute = Primary) plus the researcher's note, and err toward the
-    lower tier. No row has been independently audited. Re-check the source before quoting anything
-    to a customer.</div></div>`;
-
-  document.getElementById('dBody').innerHTML = h;
+    `EIA ID <code>${esc(p.ID)}</code> · ${esc(stateOf(p,u))} · ${fmt(custOf(p))} customers · ${esc(rtoOf(p))} · ${esc(ownerOf(p))}`;
+  let h=`<div class="seg small pseg" role="radiogroup" aria-label="Customer type for this pane">`+
+    [['res','Residential'],['ci','C&I']].map(([v,l])=>`<label><input type="radio" name="pseg" value="${v}"${paneSeg===v?' checked':''}><span>${esc(l)}</span></label>`).join('')+`</div>`;
+  if(pr && !IN_FOOTPRINT(pr.rto)) h+=`<div class="warn">Outside the researched area (${esc(pr.rto)}). Data may be incomplete.</div>`;
+  h += snapshotHTML(p,u,t,dg)+ratebookHTML(p,u,t,rule,dg)+pricingHTML(p,u,t)+techHTML(p,u);
+  const mkt=DATA.market.filter(m=>m.rto.startsWith(rtoOf(p).split('/')[0]));
+  h+=`<div class="sec"><h3>More</h3>`;
+  if(mkt.length) h+=`<details class="pg"><summary>Wholesale market products, ${esc(rtoOf(p))} <span class="ct">${mkt.length}</span></summary><div class="in">${mkt.map(programHTML).join('')}</div></details>`;
+  if(pr && pr.nt) h+=`<details class="pg"><summary>Research notes</summary><div class="kv">${esc(pr.nt)}</div></details>`;
+  h+=`<details class="pg"><summary>About the sources</summary><div class="kv">${tierKeyHTML()}<div>Average prices and demand response results are EIA-861 for 2025. Hosting capacity links are from the DOE atlas. Export billing labels are short summaries of the linked documents; check the document before quoting a customer.</div></div></details></div>`;
+  document.getElementById('dBody').innerHTML=h;
+  document.querySelectorAll('input[name=pseg]').forEach(r=>r.onchange=()=>{ paneSeg=r.value; const y=drawer.scrollTop; openDrawer(paneProps); drawer.scrollTop=y; });
   drawer.classList.add('open');
 }
 document.getElementById('closeDrawer').onclick = ()=>drawer.classList.remove('open');
 
-/* ---- bill structure + wholesale price shape (data/tariffs.json) ---- */
+/* ---- wholesale price shape (data/tariffs.json) ---- */
 let TAR = {};
-function billHTML(p){
-  const t = TAR[String(p.ID)]; const c = v => v==null ? '' : (v*100).toFixed(1)+'¢';
-  if(!t) return `<div class="sec"><h3>Bill structure</h3><div class="placeholder">No rate data yet.</div></div>`;
-  let h = `<div class="sec"><h3>Bill structure</h3>`;
-  if(t.eia && (t.eia.r!=null||t.eia.c!=null||t.eia.rd!=null)){ const e=t.eia;
-    h += `<div class="chips">${e.r!=null?`<span>avg residential ${e.r.toFixed(1)}¢/kWh</span>`:''}${e.c!=null?`<span>avg commercial ${e.c.toFixed(1)}¢/kWh</span>`:''}`+
-         `${e.rd!=null?`<span>delivery-only res ${e.rd.toFixed(1)}¢</span>`:''}${e.dyn?`<span>EIA reports: ${esc(e.dyn.join(', '))}</span>`:''}</div>`+
-         `<div class="pc-foot">Averages = revenue ÷ sales, EIA-861 2024 (all-in, includes riders).</div>`; }
-  if(t.t && t.t.length){
-    h += `<table class="pc"><tr><th>Schedule</th><th>Fixed</th><th>Energy (all tiers/periods)</th><th>Peak (weekday)</th></tr>` +
-      t.t.map(r=>`<tr><td>${r.s==='R'?'🏠':'🏢'} ${esc(r.n)}${r.d?' <b>(default)</b>':''}<div class="pc-names">${esc(r.ty)}${r.dm?` · demand $${r.dm}/kW`:''}${r.ef?` · eff. ${esc(r.ef)}`:''} · <a href="${esc(r.u)}" target="_blank" rel="noopener">src ↗</a> <i>${r.m==='URDB'?'(URDB)':'(tariff)'}</i></div></td>`+
-        `<td>${r.fx!=null?'$'+r.fx+(r.fu==='$/day'?'/day':'/mo'):''}</td><td>${r.lo==null?'':r.lo===r.hi?c(r.lo):c(r.lo)+'–'+c(r.hi)}</td><td>${esc(r.pk||'')}</td></tr>`).join('') + `</table>`;
-    h += `<div class="pc-foot">Energy = base per-kWh charges from the tariff; riders/fuel adjustments listed below are extra unless noted.</div>`;
-  }
-  if(t.rd && t.rd.length){
-    h += `<div class="pc-foot"><b>Riders (residential):</b> ` + t.rd.map(r=>`${esc(r.n)} ${r.k!=null?(r.k*100).toFixed(3)+'¢/kWh':''}${r.mo!=null?' $'+r.mo+'/mo':''}${r.kw!=null?' $'+r.kw+'/kW':''}${r.a?'':' <i>(not additive)</i>'}`).join(' · ') + `</div>`;
-  }
-  return h + `</div>`;
-}
 function spark(a, b){
   const all=a.concat(b).filter(v=>v!=null); if(!all.length) return '';
   const lo=Math.min(...all), hi=Math.max(...all), W=240, H=60, x=i=>4+i*(W-8)/23, y=v=>H-4-(v-lo)*(H-12)/((hi-lo)||1);
@@ -647,9 +783,9 @@ function spark(a, b){
 }
 function lmpHTML(p){
   const l = (TAR[String(p.ID)]||{}).lmp; if(!l) return '';
-  return `<div class="sec"><h3>Wholesale price shape (${esc(l.mk)} ${esc(l.z)}, 2025 day-ahead)</h3>
-    <div class="chips"><span>mean $${l.mean}/MWh</span><span>typical daily spread $${l.sp}/MWh</span><span>p90 spread $${l.p90}</span><span>${l.neg} negative hours</span></div>
-    ${spark(l.su,l.wi)}<div class="pc-foot">Average price by hour of day: <span style="color:#d35400">summer (Jun–Sep)</span>, <span style="color:#2c7fb8">winter (Dec–Feb)</span>. Zone match confidence: ${esc(l.cf||'n/a')}. Hubs only for MISO/SPP.</div></div>`;
+  return `<details class="pg"><summary>Wholesale price shape, 2025 day-ahead</summary><div class="kv">
+    <div class="chips"><span>mean $${l.mean}/MWh</span><span>typical daily spread $${l.sp}/MWh</span><span>${l.neg} negative hours</span></div>
+    ${spark(l.su,l.wi)}<div class="pc-foot">Average by hour: <span style="color:#d35400">summer</span>, <span style="color:#2c7fb8">winter</span>. Zone match: ${esc(l.cf||'n/a')}.</div></div></details>`;
 }
 
 function popup(p){
@@ -664,6 +800,8 @@ function renderLegend(){
   let title, m;
   if(currentView==='util'){ title='Utility service territories'; m={'Each color is one utility. Click for details.':UTIL_PALETTE[0]}; }
   else if(currentView==='rto'){ title='RTO / ISO or balancing authority'; m=RTO_COLORS; }
+  else if(currentView==='dg'){ title='DG billing, new home solar'; m={}; Object.entries(DG_COLORS).forEach(([k,c])=>{ if(k!=='Varies') m[k==='Set by utility'?'Varies or set by utility':k]=c; }); m['Not researched']=NODATA; }
+  else if(currentView==='sv'){ title=`Solar value per kWh, ${Math.round(selfUse*100)}% used on site`; m=Object.fromEntries(SV_BINS.map(b=>[b[2],b[1]])); m['No data']=NODATA; }
   else if(currentView==='type'){
     title=`${PROGRAM_TYPES[currentType].label} (${seg})`;
     m={'2 or more':V.c3,'1':V.c2,'Has a related program, type not itemized':V.related,
@@ -701,6 +839,7 @@ async function load(){
       else statusEl.textContent = 'programs.json not found — map will render without program data.';
     }catch(e){ console.warn('programs.json load failed', e); }
     try{
+      try{ const pn = await fetch('data/pane.json',{cache:'no-cache'}); if(pn.ok) PANE = await pn.json(); }catch(e){ console.warn('pane.json load failed', e); }
       try{ const tr = await fetch('data/tariffs.json',{cache:'no-cache'}); if(tr.ok) TAR = await tr.json(); }catch(e){}
       const pp = await fetch('data/presence.json',{cache:'no-cache'});
       if(pp.ok) PRES = await pp.json();
@@ -895,6 +1034,8 @@ function restyle(){
 document.querySelectorAll('input[name=view]').forEach(el=>el.addEventListener('change',e=>{ currentView=e.target.value; restyle(); }));
 document.querySelectorAll('input[name=seg]').forEach(el=>el.addEventListener('change',e=>{ currentSeg=e.target.value; restyle(); }));
 document.getElementById('typeSel').addEventListener('change',e=>{ currentType=e.target.value; restyle(); });
+
+cmpInit();
 
 /* ---- collapsible panel + legend ---- */
 (function(){

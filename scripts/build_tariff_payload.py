@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build docs/data/tariffs.json for the map drawer: per eia_id, core tariff schedules (residential default first),
-EIA-861 2024 averages, riders and the LMP zone summary.
+EIA-861 2025 averages, riders and the LMP zone summary.
     python3 scripts/build_tariff_payload.py"""
 import glob, json, os
 import pandas as pd
@@ -50,7 +50,7 @@ for eid, g in t.groupby("eia_id"):
 for _, e in eia.iterrows():
     o = out.setdefault(e.eia_id, {})
     o["eia"] = {k: num(e[c]) for k, c in (("r", "bundled_res_cents_kwh"), ("c", "bundled_com_cents_kwh"), ("rd", "delivery_res_cents_kwh"), ("cd", "delivery_com_cents_kwh")) if e[c]}
-    dyn = [lab for lab, c in (("TOU", "res_tou"), ("RTP", "res_rtp"), ("CPP", "res_cpp"), ("PTR", "res_cpr"), ("VPP", "res_vpp")) if e[c] == "Y"]
+    dyn = [lab for lab, c in (("TOU", "res_tou"), ("RTP", "res_rtp"), ("CPP", "res_cpp"), ("PTR", "res_cpr"), ("Variable peak", "res_vpp")) if e[c] == "Y"]
     if dyn: o["eia"]["dyn"] = dyn
 for eid, g in rid.groupby("eia_id"):
     res_def = next((x["n"] for x in out.get(eid, {}).get("t", []) if x["s"] == "R"), None)
