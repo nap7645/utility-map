@@ -20,7 +20,6 @@ Open the link in your browser, save as the name shown, put it in this folder. La
 - [ ] **SOUTHWESTERN PUBLIC SERVICE CO**, TX (223,685 homes): Solar buyback (avoided cost) rate. [Link](https://www.xcelenergy.com/staticfiles/xe-responsive/Company/Rates%20&%20Regulations/Rate%201,%20Rev.%2016%20-%20Residential%20Service%20(Oct%2019,%202023).pdf) · save as `17718.pdf`
 - [ ] **IMPERIAL IRRIGATION DISTRICT**, CA (142,916 homes): Residential rate sheet. [Link](https://www.iid.com/power/rates-regulations/rate-update) · save as `9216.pdf`
 - [ ] **City of Anaheim (Anaheim Public Utilities)**, CA (107,148 homes): Peak and off-peak prices: TOU-2 - Domestic Time-of-Use; Residential rate sheet. [Link](https://www.anaheim.gov/DocumentCenter/View/25947/Developmental-Schedule-D-TOU-2-050119) · save as `590.pdf`
-- [ ] **GUADALUPE VALLEY ELEC COOP INC**, TX (95,358 homes): Solar buyback (avoided cost) rate. [Link](https://www.gvec.org/wp-content/uploads/2025/05/GVECTariffEffective1112025.pdf) · save as `7752.pdf`
 - [ ] **JONES-ONSLOW ELEC MEMBER CORP**, NC (81,070 homes): Residential rate sheet. [Link](https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=869ebcf9-53c0-4161-8aaa-89a53e63bbe7) · save as `9837.pdf`
 - [ ] **CITY OF GLENDALE - (CA)**, CA (78,071 homes): Residential rate sheet. [Link](http://www.glendalewaterandpower.com/rates/electric_residential.aspx) · save as `7294.pdf`
 - [ ] **CITY OF FORT COLLINS - (CO)**, CO (71,804 homes): Residential rate sheet. [Link](https://www.fortcollins.gov/Services/Utilities/Pay-My-Bill/Rates) · save as `6604.pdf`
@@ -34,7 +33,6 @@ Open the link in your browser, save as the name shown, put it in this folder. La
 - [ ] **CITY OF SANTA CLARA - (CA)**, CA (54,000 homes): Residential rate sheet. [Link](http://www.siliconvalleypower.com/for-residents/rates||http://santaclaraca.gov/government/departments/finance/my-utilities-account/help-paying-my-bill) · save as `16655.pdf`
 - [ ] **CARROLL ELECTRIC MEMBER CORP - (GA)**, GA (53,707 homes): Residential rate sheet. [Link](http://www.cemc.com/mainNav/myHome/pricing.aspx) · save as `3081.pdf`
 - [ ] **NUECES ELECTRIC COOPERATIVE**, TX (49,903 homes): Solar buyback (avoided cost) rate. [Link](https://nueceselectric.org/rates-fees) · save as `13830.pdf`
-- [ ] **BROWNSVILLE PUBLIC UTILITIES BOARD**, TX (48,500 homes): Solar buyback (avoided cost) rate. [Link](https://www.brownsville-pub.com) · save as `2409.pdf`
 - [ ] **CITY OF COLLEGE STATION - (TX)**, TX (42,531 homes): Residential rate sheet. [Link](http://library.municode.com/HTML/15047/level2/CD_ORD_CH11UT.html#CD_ORD_CH11UT_S11-4ELSE) · save as `3940.pdf`
 - [ ] **MOHAVE ELECTRIC COOPERATIVE, INC.**, AZ (41,741 homes): Residential rate sheet. [Link](https://www.mohaveelectric.com/wp-content/uploads/Revised-Standard-OfferTariffs-06-16-23.pdf) · save as `21538.pdf`
 - [ ] **DEEP EAST TEXAS ELEC COOP INC**, TX (40,593 homes): Solar buyback (avoided cost) rate. [Link](https://www.deepeast.com) · save as `4975.pdf`

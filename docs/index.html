@@ -569,7 +569,7 @@ function stateRule(p, u){
 /* Export structure: utility's own terms first; the state rule only where it binds. */
 function dgOf(p, u, rule){
   const own = PANE.dg[String(p.ID)] || (u && PANE.dg[norm(p.NAME)]);
-  if(own && !own.skip) return {...own, src:/survey/.test(own.b||own.basis||JSON.stringify(own))?'third-party survey (not checked with the utility)':'utility program page or tariff'};
+  if(own && !own.skip) return {...own, src:/survey/.test(own.b||own.basis||JSON.stringify(own))?'third-party survey (not checked with the utility)':own.g?'third-party guide (not confirmed with the utility)':'utility program page or tariff'};
   if(rule && rule.binds && rule.dg) return {...rule.dg, src:`${rule.s} state rule`};
   return null;
 }
@@ -597,7 +597,7 @@ function snapshotHTML(p, u, t, dg){
 function ratebookHTML(p, u, t, rule, dg){
   const res=paneSeg==='res', s=stateOf(p,u), ics=(u&&u.ic)||[], d=(PANE.ms||{})[p.ID]?ics.find(r=>r.state===s):ics[0];
   let h=`<div class="sec"><h3>Ratebook &amp; DG billing</h3>`;
-  h += dg ? `<div class="dgl"><b>${esc(dg.c)}</b>${dg.b?` · ${esc(dg.b)}`:''}</div><div class="pc-foot">For new ${res?'residential ':''}systems. From the ${esc(dg.src)}.${(()=>{const x=res&&exportOf(p,u,dg);return x&&x.u?' Export rate: '+lnk(x.u,'source')+'.':''})()}</div>`
+  h += dg ? `<div class="dgl"><b>${esc(dg.c)}</b>${dg.b?` · ${esc(dg.b)}`:''}</div><div class="pc-foot">For new ${res?'residential ':''}systems. From the ${okUrl(dg.u)?lnk(okUrl(dg.u),dg.src):esc(dg.src)}.${(()=>{const x=res&&exportOf(p,u,dg);return x&&x.u?' Export rate: '+lnk(x.u,'source')+'.':''})()}</div>`
     : `<div class="placeholder">Export billing not researched for this utility.${rule&&!rule.binds?` The ${esc(rule.s)} rule covers ${esc(rule.who)}, so it does not apply here.`:''}</div>`;
   const nmc=(PANE.nm||{})[String(p.ID)];
   const cap = (d && d[res?'nem_cap_res_kw':'nem_cap_nonres_kw']) || (rule && rule.binds && rule.r[res?'nem_cap_res_kw':'nem_cap_nonres_kw']) || '';

@@ -629,6 +629,7 @@ Not confirmed
 
 - Peak gaps (`tou_check.csv`, 113 utilities plus 7 second-state rows): all but 2 utilities confirmed (Central Hudson, Lorain-Medina). 8 rest only on an independent rate database (DEP NC, Xcel MN, Duke Indiana, OG&E, Appalachian VA, Evergy Kansas Central, Anaheim, Randolph). The pane shows which. Duke Energy Carolinas SC matches only the November 2025 sheet.
 - CORE Electric (CO) uses its January 1, 2027 prices; San Miguel (CO) its December 15, 2026 prices.
-- Export credits: every row has a link. 12 values changed. 25 co-op values still come from the February 2024 Texas survey.
-- `data/raw/pulled/README.md`: 132 blocked documents to save by hand, as `<eia_id>.pdf`.
+- Export credits: every row has a link. 12 values changed. 23 Texas values still come from the February 2024 survey.
+- `data/raw/pulled/README.md`: 130 blocked documents to save by hand, as `<eia_id>.pdf`.
 - Rebates: 2027 terms found for Consumers Energy, Focus on Energy solar (5 Wisconsin utilities, new), Georgia Power (through 2028), Mountain View, SRP (to April 30), Mass Save. The other rebates ending in December 2026 say "2027 not posted yet"; from January 1 the page shows "2026 terms ended; ask about 2027" and stops counting them. Recheck late January: MD (commission decision), VA Dominion and Appalachian, NHSaves, Xcel MN, PSE, Iowa, Efficiency Vermont.
+- Solar rules (`dg_structure.csv`, new `source_url` column shown in the pane): 32 more utilities filled, 13 with a published credit. 56 utilities with over 100 solar homes still have no rule. Seven of the new rows rest on a third-party guide and say so. ED3 (AZ) publishes no credit rate online; Valley Electric (NV) sources conflict. GVEC (TX) moved from the 2024 survey to retail-equivalent credit after its December 2025 change.

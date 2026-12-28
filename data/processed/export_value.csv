@@ -174,10 +174,8 @@ EUGENE,3.99,2.67,3.99,2026; falls to 2.67 in February 2027,High,https://www.eweb
 9612,2.854,2.51,3.401,"TVA standard price, December 2026; changes monthly",Medium,https://energyright.com/wp-content/uploads/2026/12/December-2026-DPP-Guidelines-for-Publish.pdf,2026-12-28
 9777,2.854,2.51,3.401,"TVA standard price, December 2026; changes monthly",Medium,https://energyright.com/wp-content/uploads/2026/12/December-2026-DPP-Guidelines-for-Publish.pdf,2026-12-28
 1892,6.6962,6.6962,6.6962,"Member production credit, updated yearly",High,https://bluebonnet.coop/renewable-rate-information,2026-12-28
-7752,8.5,8.5,8.5,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
 6182,6.0,6.0,6.0,"About 6 cents, from the co-op",Medium,https://farmerselectric.coop/energy-solutions/renewable-generation/,2026-12-28
 18976,5.1889,5.1889,5.1889,"Avoided cost, prior-year average",High,https://www.tvec.net/der/,2026-12-28
-2409,5.66,5.66,5.66,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
 13830,6.25,6.25,6.25,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
 3940,5.49,5.49,5.49,"Avoided cost, re-read December 2026 by a third party",Medium,https://theday.company/tx/solar-buyback-plans,2026-12-28
 4975,4.39,4.39,4.39,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
@@ -236,3 +234,16 @@ EUGENE,3.99,2.67,3.99,2026; falls to 2.67 in February 2027,High,https://www.eweb
 15472,20.0,20.0,20.0,Supply + transmission + 25% of distribution at December 2026 rates; supply resets February 1. Retail shown is the 2025 average,High,https://www.eversource.com/docs/default-source/rates-tariffs/nh-summary-rates.pdf,2026-12-28
 14610,4.567,3.867,4.567,"TruNet Solar, first five years; fuel rate after. Full retail was paid during a grace period to fall 2026",High,https://www.ouc.com/?p=5854,2026-12-28
 11292,5.0,3.0,7.0,Midpoint of typical retailer buyback plans; Lubbock opened to retail choice in 2024 and the retailer pays,Low,https://theday.company/tx/solar-buyback-plans,2026-12-28
+12312,4.95,4.95,4.95,Excess credit from July 2026,High,https://mercedid.org/wp-content/uploads/2026/07/NEM-2.0-07-01-26.pdf,2026-12-28
+15783,6.08,6.08,6.08,"Value of solar credit, in the January 2025 rate book",High,https://files.cityofredding.gov/Document%20Center/Departments/Utilities/Rates/REU%20Solar%20Rates.pdf,2026-12-28
+2507,8,6.66,11.56,"Avoided cost, about 8¢ on average; 6.66¢ to 11.56¢ by time of day",Medium,https://burbank.granicus.com/MetaViewer.php?view_id=42&clip_id=10730&meta_id=438976,2026-12-28
+14401,9.9,9.9,9.9,Export rate from July 2026,High,https://www.paloalto.gov/files/assets/public/v/7/utilities/rates-schedules-for-utilities/residential-utility-rates/e-eec-1_effective_2026-07-01.pdf,2026-12-28
+15444,6.742,6.742,6.742,"Credit for new systems, September 2026",High,https://www.provo.gov/DocumentCenter/View/4687/2027-Rate-Summary-Billing-Codes-Energy-PDF,2026-12-28
+207,13.08,13.08,13.08,Credit set July 2025; the July 2026 reset was not found,Medium,https://alamedamp.com/DocumentCenter/View/1486/Rider-ERG-Effective-2025-7-1?bidId=,2026-12-28
+11135,8.74,8.74,8.74,Buyback rate from July 2026,High,https://www.loganutah.gov/government/departments/light_and_power/solar/solar_buyback_rates.php,2026-12-28
+24889,3.99,3.99,8.07,"Avoided cost: 3.99¢ off-peak, 8.07¢ on-peak",High,https://www.bemc.org/wp-content/uploads/2025/11/BrunsRates_11012025_ncuc_approved-Final.pdf,2026-12-28
+9750,4.597,3.951,4.597,Avoided cost set October 2026; 3.95¢ in the Geneseo area,High,https://jcecoop.com/solar-pv,2026-12-28
+19981,4,4,12,Export credit; 12¢ on-peak for time-of-use customers,High,https://wemc.com/residential-solar-rate/,2026-12-28
+19435,4.25,4.25,4.25,"Avoided-cost credit, 2026",High,https://www.union-power.com/member-resources/answers/solar-billing/,2026-12-28
+11124,8.31,8.31,8.31,Rate for July 2025 to June 2026; the newer rate could not be opened,Medium,https://www.lodi.gov/1293/Solar-Rates-and-Incentives,2026-12-28
+2409,3.862,3.862,3.862,Fuel and purchased energy charge in the utility’s bill estimator; changes monthly,Medium,https://www.brownsville-pub.com/residential-bill-estimator/,2026-12-28

@@ -1,391 +1,423 @@
-utility_key,utility_name,state,structure,credit_basis,method,last_verified
-ARKANSAS ELECTRIC COOPERATIVE MEMBER COOPERATIVES,Arkansas Electric Cooperative Corp (AECC) / member co-ops,AR,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-CONWAY,Conway Corp,AR,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-NORTH LITTLE ROCK,North Little Rock Electric Department,AR,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-OZARKS ELECTRIC COOPERATIVE,Ozarks Electric Cooperative,AR,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-AMES,Ames Electric Services (City of Ames),IA,Net billing,rolling wholesale average,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-CEDAR FALLS UTILITIES,Cedar Falls Utilities,IA,Net metering,kWh netting,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-LINN COUNTY REC,Linn County Rural Electric Cooperative,IA,Net metering,kWh netting,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-MUSCATINE POWER AND WATER,Muscatine Power and Water,IA,Net metering,kWh netting,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-WAVERLY MUNICIPAL ELECTRIC UTILITIES,Waverly Light and Power,IA,Net metering,kWh netting,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-SPRINGFIELD,City Water Light and Power (Springfield),IL,Net billing,supply rate only,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-PRAIRIE POWER,Prairie Power Inc.,IL,Net metering,varies by member co-op,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-SOUTHERN ILLINOIS POWER COOPERATIVE,Southern Illinois Power Cooperative,IL,Net metering,"1:1 until 5/31/2027, then avoided cost",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-RICHMOND,Richmond Power & Light,IN,Net metering,retail rate to 10 kW; excess about half retail,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-BIG RIVERS ELECTRIC,Big Rivers Electric,KY,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-OWENSBORO,Owensboro Municipal Utilities,KY,Net metering,excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-DIXIE ELECTRIC MEMBERSHIP,Dixie Electric Membership Corp (DEMCO),LA,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-LAFAYETTE,Lafayette Utilities System,LA,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-LOUISIANA ENERGY AND POWER AUTHORITY MEMBER MUNICIPALITIES,Louisiana Energy & Power Authority (LEPA) member municipalities,LA,Varies,varies by member city,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-SOUTH LOUISIANA ELECTRIC COOPERATIVE ASSOCIATION,South Louisiana Electric Cooperative Assn (SLECA),LA,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-CLOVERLAND ELECTRIC COOPERATIVE,Cloverland Electric Cooperative,MI,Net billing,retail energy rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-GREAT LAKES ENERGY COOPERATIVE,Great Lakes Energy Cooperative,MI,Net billing,fixed export rate; buy-all option,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-HOLLAND,Holland Board of Public Works,MI,Net billing,utility-set value of energy,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-LANSING,Lansing Board of Water & Light,MI,Net billing,fixed export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-TRAVERSE CITY,Traverse City Light & Power,MI,Net billing,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-AUSTIN,Austin Utilities,MN,Net metering,average retail rate (under 40 kW),hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-MOORHEAD,Moorhead Public Service,MN,Net metering,average retail rate (under 40 kW),hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-OWATONNA,Owatonna Public Utilities,MN,Net metering,average retail rate (under 40 kW),hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-ROCHESTER PUBLIC UTILITIES,Rochester Public Utilities,MN,Net metering,retail rate (under 40 kW),hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-WILLMAR MUNICIPAL UTILITIES,Willmar Municipal Utilities,MN,Net metering,average retail rate (under 40 kW),hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-CITY UTILITIES OF SPRINGFIELD,City Utilities of Springfield,MO,Net metering,excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-COLUMBIA,Columbia Water and Light,MO,Net metering,"retail rate, 12-month roll",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-INDEPENDENCE,Independence Power and Light Department,MO,Net metering,excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-COAST ELECTRIC POWER ASSOCIATION,Coast Electric Power Association,MS,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-EAST MISSISSIPPI ELECTRIC POWER ASSOCIATION,East Mississippi Electric Power Association,MS,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-ENTERGY TEXAS,Entergy Texas Inc,TX,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-MADISON GAS AND ELECTRIC,Madison Gas and Electric Co (MGE),WI,Net metering,retail rate; annual excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-NORTHERN STATES POWER,Northern States Power Co - Wisconsin (Xcel Energy),WI,Net metering,retail rate; annual excess at wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-WISCONSIN ELECTRIC POWER,Wisconsin Electric Power Co (We Energies),WI,Net metering,excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-WISCONSIN POWER AND LIGHT,Wisconsin Power & Light Co (Alliant Energy),WI,Net metering,retail rate; annual excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-WISCONSIN PUBLIC SERVICE,Wisconsin Public Service Corp (WPS),WI,Net metering,"retail up to the month's use, 20 kW or less; surplus at buyback rate",utility tariff list (PG-4) and secondary summaries,2026-12-28
-DELAWARE ELECTRIC COOPERATIVE,Delaware Electric Cooperative,DE,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-DELAWARE MUNICIPAL ELECTRIC MEMBER MUNICIPAL UTILITIES,Delaware Municipal Electric Corp (DEMEC) - member municipal utilities,DE,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-EAST KENTUCKY POWER COOPERATIVE,East Kentucky Power Cooperative,KY,Net billing,avoided cost; varies by member co-op,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-CHOPTANK ELECTRIC COOPERATIVE,Choptank Electric Cooperative,MD,Net metering,retail rate; annual excess at supply rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-EASTON UTILITIES COMMISSION,Easton Utilities Commission,MD,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-SOUTHERN MARYLAND ELECTRIC COOPERATIVE,Southern Maryland Electric Cooperative (SMECO),MD,Net metering,retail rate; annual excess at supply rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-BOWLING GREEN,Bowling Green Municipal Utilities,OH,Net metering,excess negotiated,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-BUCKEYE POWER,Buckeye Power Inc. (G&T for Ohio's Electric Cooperatives),OH,Net billing,avoided cost; varies by member co-op,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-CLEVELAND,Cleveland Public Power,OH,Net metering,kWh credit,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-SOUTH CENTRAL POWER,South Central Power Company,OH,Net billing,"hourly netting, avoided-cost-like rate",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-BARC ELECTRIC COOPERATIVE,BARC Electric Cooperative,VA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-CENTRAL VIRGINIA ELECTRIC COOPERATIVE,Central Virginia Electric Cooperative,VA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-DANVILLE,Danville Utilities (City of Danville - Division of Power & Light),VA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-HARRISONBURG,Harrisonburg Electric Commission,VA,Net metering,"retail rate to 100% of usage, then avoided cost",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-MANASSAS,Manassas City Electric (City of Manassas Utilities),VA,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-NORTHERN VIRGINIA ELECTRIC COOPERATIVE,Northern Virginia Electric Cooperative (NOVEC),VA,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-RAPPAHANNOCK ELECTRIC COOPERATIVE,Rappahannock Electric Cooperative,VA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-SHENANDOAH VALLEY ELECTRIC COOPERATIVE,Shenandoah Valley Electric Cooperative,VA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-LONG ISLAND POWER AUTHORITY,Long Island Power Authority / PSEG Long Island,NY,Net metering,"retail rate, plus monthly $/kW charge",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-LOS ANGELES DEPARTMENT OF WATER AND POWER,Los Angeles Department of Water and Power (LADWP),CA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-SACRAMENTO MUNICIPAL UTILITIES DIST,Sacramento Municipal Utility District (SMUD),CA,Net billing,flat export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-MODESTO IRRIGATION DISTRICT,Modesto Irrigation District (MID),CA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-TURLOCK IRRIGATION DISTRICT,Turlock Irrigation District (TID),CA,Net metering,netting by period; annual excess at marginal cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-IMPERIAL IRRIGATION DISTRICT,Imperial Irrigation District (IID),CA,Net metering,monthly netting; excess at wholesale solar rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-ANAHEIM,City of Anaheim Public Utilities,CA,Net billing,wholesale-based rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-RIVERSIDE,Riverside Public Utilities,CA,Net billing,avoided cost by time of delivery,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-SANTA CLARA,Silicon Valley Power (City of Santa Clara),CA,Net metering,annual excess at utility buy-back rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-GLENDALE,Glendale Water & Power,CA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-ALABAMA POWER,Alabama Power Company,AL,Net billing,"avoided cost, plus capacity charge",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-SOUTH CAROLINA PUBLIC SERVICE AUTHORITY,Santee Cooper (South Carolina Public Service Authority),SC,Net billing,fixed export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-SAWNEE ELECTRIC MEMBERSHIP,Sawnee EMC,GA,Net metering,"monthly excess at rider rate, below retail",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-WALTON ELECTRIC MEMBER,Walton EMC,GA,Net billing,"fixed export rate, below retail",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-BERKELEY ELECTRIC COOPERATIVE,Berkeley Electric Cooperative,SC,Net billing,"fixed export rate, below retail",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-JEA,JEA,FL,Net metering,monthly netting; annual excess at fuel-type charges,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-ORLANDO UTILITIES COMMISSION,Orlando Utilities Commission,FL,Net billing,"community solar rate for 5 years, then fuel rate",utility filing with the Florida PSC,2026-12-28
-LAKELAND,Lakeland Electric,FL,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-GAINESVILLE REGIONAL UTILITIES,Gainesville Regional Utilities,FL,Net billing,fuel adjustment rate for new systems,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-TALLAHASSEE,City of Tallahassee Utilities,FL,Net metering,retail rate; annual excess forfeited,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-WITHLACOOCHEE RIVER ELECTRIC COOPERATIVE,Withlacoochee River Electric Cooperative,FL,Net metering,retail rate; annual excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-SUMTER ELECTRIC COOPERATIVE,SECO Energy,FL,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-CLAY ELECTRIC COOPERATIVE,"Clay Electric Cooperative, Inc.",FL,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-LEE COUNTY ELECTRIC COOPERATIVE,Lee County Electric Cooperative (LCEC),FL,Net metering,netting on a flat-rate rider,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-TENNESSEE VALLEY AUTHORITY,Tennessee Valley Authority,TN,Buy-all / sell-all,avoided cost; sell all or sell excess,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-VERMONT ELECTRIC COOPERATIVE,Vermont Electric Cooperative,VT,Net billing,blended residential rate less adjustments,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-TAUNTON,Taunton Municipal Lighting Plant,MA,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-READING,Reading Municipal Light Department,MA,Net billing,fuel charge only,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-HOLYOKE,Holyoke Gas & Electric,MA,Buy-all / sell-all,wholesale-based credit on all output,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-PEABODY,Peabody Municipal Light Plant,MA,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-AUSTIN ENERGY,Austin Energy,TX,Value-based credit,credit on solar production,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-PEDERNALES ELECTRIC COOPERATIVE,"Pedernales Electric Cooperative, Inc.",TX,Net billing,value-of-solar rate; time-of-use option,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-DENTON COUNTY ELECTRIC COOPERATIVE,"CoServ Electric (Denton County Electric Cooperative, Inc.)",TX,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-EL PASO ELECTRIC,El Paso Electric,TX,Net metering,excess at fuel and purchased-power rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-ONCOR ELECTRIC DELIVERY,Oncor Electric Delivery,TX,No utility credit,set by retail electric provider,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-CENTERPOINT ENERGY,CenterPoint Energy Houston Electric,TX,No utility credit,set by retail electric provider,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-AEP TEXAS CENTRAL,AEP Texas Central,TX,No utility credit,set by retail electric provider,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-AEP TEXAS NORTH,AEP Texas North,TX,No utility credit,set by retail electric provider,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-TEXAS NEW MEXICO POWER,Texas-New Mexico Power,TX,No utility credit,set by retail electric provider,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-OKLAHOMA GAS AND ELECTRIC,Oklahoma Gas & Electric (OG&E),OK,Net metering,retail rate; excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-PUBLIC SERVICE OF OKLAHOMA,Public Service Co of Oklahoma (PSO),OK,Net metering,retail rate; excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-OKLAHOMA ELECTRIC COOPERATIVE,Oklahoma Electric Cooperative,OK,Net metering,retail rate; excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-OMAHA PUBLIC POWER DISTRICT,Omaha Public Power District,NE,Net metering,retail rate; excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-NEBRASKA PUBLIC POWER DISTRICT,Nebraska Public Power District,NE,Net metering,excess at fixed seasonal rates,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-LINCOLN ELECTRIC SYSTEM,Lincoln Electric System,NE,Net metering,retail rate; excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-EVERGY KANSAS CENTRAL,Evergy Kansas Central,KS,Net metering,monthly netting; excess at average energy cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-EVERGY KANSAS SOUTH,Evergy Kansas South,KS,Net metering,monthly netting; excess at average energy cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-MIDWEST ENERGY,Midwest Energy,KS,Net metering,retail rate in month; excess not credited,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-KANSAS CITY BOARD OF PUBLIC UTILITIES,Kansas City Board of Public Utilities,KS,Net billing,energy-rate component only,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-PUBLIC SERVICE OF COLORADO,Xcel Energy Colorado (Public Service Co of Colorado),CO,Net metering,retail rate; annual payout option,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-ARIZONA PUBLIC SERVICE,Arizona Public Service Co,AZ,Net billing,export rate locked 10 years,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-SALT RIVER PROJECT,Salt River Project,AZ,Net billing,fixed or market export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-TUCSON ELECTRIC POWER,Tucson Electric Power (TEP),AZ,Net billing,export rate locked 10 years,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-UNS ELECTRIC,UniSource Energy Services / UNS Electric,AZ,Net billing,export rate locked up to 10 years,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-SULPHUR SPRINGS VALLEY E C,Sulphur Springs Valley Electric Cooperative (SSVEC),AZ,Net billing,avoided-cost export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-PORTLAND GENERAL ELECTRIC,Portland General Electric,OR,Net metering,retail rate; annual excess forfeited,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-PACIFICORP,PacifiCorp (Pacific Power OR / Rocky Mountain Power WY-ID-UT),UT,Varies,"varies by state: UT and ID net billing, OR and WY net metering",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-NEVADA POWER,Nevada Power Co (NV Energy - South),NV,Net metering,monthly netting; excess at 75% of retail,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-SIERRA PACIFIC POWER,Sierra Pacific Power Co (NV Energy - North),NV,Net metering,monthly netting; excess at 75% of retail,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-PUGET SOUND ENERGY,Puget Sound Energy,WA,Net metering,retail rate; annual reset,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-IDAHO POWER,Idaho Power,ID,Net billing,avoided cost by season and time,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-SEATTLE,Seattle City Light,WA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-AVISTA,Avista,WA,Net metering,retail rate in Washington; Idaho terms differ,WA Schedule 63 and WSU net metering status list,2026-12-28
-PUD 1 OF SNOHOMISH COUNTY,Snohomish County PUD,WA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-PUD NO 1 OF CLARK COUNTY,Clark Public Utilities,WA,Net metering,retail rate; annual reset,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-TACOMA,Tacoma Power,WA,Net metering,retail rate; annual reset,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-NORTHWESTERN ENERGY,NorthWestern Energy,MT,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-FLATHEAD ELECTRIC COOPERATIVE,Flathead Electric Cooperative,MT,Net metering,kWh credit,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-EUGENE,Eugene Water & Electric Board (EWEB),OR,Net metering,"monthly excess at fixed rate, below retail",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-PUD NO 1 OF BENTON COUNTY,Benton PUD,WA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-PUD NO 2 OF GRANT COUNTY,Grant County PUD,WA,Net metering,kWh banking within year,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-COLORADO SPRINGS,Colorado Springs Utilities,CO,Net metering,kWh credit; new fixed or demand charges coming,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-CORE ELECTRIC COOPERATIVE,CORE Electric Cooperative,CO,Net metering,retail rate (10 kW or less),hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-UNITED POWER,United Power,CO,Net metering,kWh rollover; annual excess at wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-BLACK HILLS COLORADO ELECTRIC,Black Hills Energy (Colorado Electric),CO,Net metering,excess purchased by utility,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-FORT COLLINS,Fort Collins Utilities,CO,Net metering,time-of-day credit rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-POUDRE VALLEY REA,Poudre Valley REA,CO,Net metering,monthly credit; annual excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-LONGMONT,Longmont Power & Communications,CO,Net billing,fixed export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-PUBLIC SERVICE OF NM,Public Service Co of New Mexico (PNM),NM,Net metering,kWh netting for small systems,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-HAWAIIAN ELECTRIC,Hawaiian Electric Co (Oahu),HI,Net billing,time-varying export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-HAWAII ELECTRIC LIGHT,Hawaii Electric Light Co (Hawaii Island),HI,Net billing,time-varying export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-MAUI ELECTRIC,Maui Electric Co (Maui County),HI,Net billing,time-varying export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-KAUAI ISLAND UTILITIES COOPERATIVE,Kauai Island Utility Cooperative,HI,Net billing,monthly avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-CHUGACH ELECTRIC ASSOCIATION,Chugach Electric Association,AK,Net metering,monthly netting; excess at buyback rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-MATANUSKA ELECTRIC ASSOCIATION,Matanuska Electric Association,AK,Net metering,monthly netting; excess at buyback rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-GOLDEN VALLEY ELECTRIC ASSOCIATION,Golden Valley Electric Association,AK,Net metering,monthly netting; excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-HOMER ELECTRIC ASSOCIATION,Homer Electric Association,AK,Net metering,monthly netting; excess at buyback rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-MIDAMERICAN ENERGY,MidAmerican Energy Company,IA,Net billing,"retail rate, measured every 15 minutes (Iowa inflow/outflow)",utility interconnection page,2026-12-28
-INTERSTATE POWER AND LIGHT,Interstate Power and Light Company (Alliant Energy),IA,Net billing,retail rate inflow/outflow; annual excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-ENTERGY NEW ORLEANS,Entergy New Orleans LLC,LA,Varies,set by New Orleans City Council; see tariff,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-CONNEXUS ENERGY,Connexus Energy,MN,Net metering,under 40 kW; credit rate not published,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
-DAKOTA ELECTRIC ASSOCIATION,Dakota Electric Association,MN,Net metering,under 40 kW; credit rate not published,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
-JACKSON ELECTRIC MEMBER,Jackson EMC,GA,Net billing,avoided cost,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
-COBB ELECTRIC MEMBERSHIP,Cobb EMC,GA,Net billing,avoided cost,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
-GREYSTONE POWER,GreyStone Power Corporation,GA,Net billing,avoided cost,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
-ENERGYUNITED ELECTRIC MEMBER,EnergyUnited,NC,Net metering,retail rate (Option A) or avoided cost,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
-NASHVILLE ELECTRIC SERVICE,Nashville Electric Service,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
-MEMPHIS,"Memphis Light, Gas and Water Division",TN,No utility credit,exports only through TVA at avoided cost,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
-KNOXVILLE UTILITIES BOARD,Knoxville Utilities Board,TN,No utility credit,exports only through TVA at avoided cost,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
-NEW HAMPSHIRE ELECTRIC COOPERATIVE,New Hampshire Electric Cooperative,NH,Net billing,co-op export rate,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
-BURLINGTON ELECTRIC,Burlington Electric Department,VT,Net billing,blended residential rate less adjustments,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
-CHICOPEE,Chicopee Electric Light,MA,Net metering,"retail rate, on all output",hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
-6716,PUD No 1 of Franklin County,WA,Varies,own tariff since passing the 4% cap,"WSU net metering dashboard, RCW 80.60.030 deviation = Yes",2026-12-26
-14170,Orcas Power & Light Coop,WA,Varies,own tariff since passing the 4% cap,"WSU net metering dashboard, RCW 80.60.030 deviation = Yes",2026-12-26
-2248,BRISTOL VIRGINIA UTILITIES,VA,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-14724,PENNYRILE RURAL ELECTRIC COOP,KY,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-20130,WARREN RURAL ELEC COOP CORP,KY,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-20377,WEST KENTUCKY RURAL E C C,KY,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-2056,CITY OF BOWLING GREEN - (KY),KY,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-8846,CITY OF HOPKINSVILLE,KY,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-13227,NATCHEZ TRACE ELEC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-13412,CITY OF NEW ALBANY - (MS),MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-13735,NORTHCENTRAL MISSISSIPPI E P A,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-14275,CITY OF OXFORD - (MS),MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-15211,PONTOTOC ELECTRIC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-15334,PRENTISS COUNTY ELEC PWR ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-18006,CITY OF STARKVILLE,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-18447,TALLAHATCHIE VALLEY E P A,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-18943,TIPPAH ELECTRIC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-18951,TISHOMINGO COUNTY E P A,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-19007,TOMBIGBEE ELECTRIC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-19273,CITY OF TUPELO - (MS),MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-276,ALCORN COUNTY ELEC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-2849,CENTRAL ELECTRIC POWER ASSN - (MS),MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-40302,NORTH EAST MISSISSIPPI EPA,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-40303,MONROE COUNTY ELEC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-4068,CITY OF COLUMBUS - (MS),MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-6641,4-COUNTY ELECTRIC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-8748,CITY OF HOLLY SPRINGS,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-13716,NORTH GEORGIA ELEC MEMBER CORP,GA,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-1891,BLUE RIDGE MOUNTAIN EMC - (GA),GA,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-19154,TRI-STATE ELECTRIC MEMBER CORP,GA,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-11714,MARSHALL-DE KALB ELECTRIC COOP,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-13669,NORTH ALABAMA ELECTRIC COOP,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-1640,CITY OF BESSEMER UTILITIES,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-16629,SAND MOUNTAIN ELECTRIC COOP,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-17033,SHEFFIELD UTILITIES,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-241,ALBERTVILLE MUNICIPAL UTILITIES BOARD,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-3426,CHEROKEE ELECTRIC COOP,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-4618,"CULLMAN ELECTRIC COOP, INC",AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-4958,DECATUR UTILITIES,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-6422,CITY OF FLORENCE - (AL),AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-750,ARAB ELECTRIC COOP INC,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-9094,CITY OF HUNTSVILLE - (AL),AL,Net billing,"Huntsville Solar Connect, reset yearly",public power trade press,2026-12-28
-944,CITY OF ATHENS - (AL),AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-9739,JOE WHEELER ELEC MEMBER CORP,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-10421,KNOXVILLE UTILITIES BOARD,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-10579,CITY OF LAFOLLETTE,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-10799,CITY OF LAWRENCEBURG,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-10906,CITY OF LENOIR - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-10968,CITY OF LEXINGTON - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-11222,LOUDON UTILITIES BOARD,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-11789,MARYVILLE UTILITIES,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-12293,CITY OF MEMPHIS - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-12330,MERIWETHER LEWIS ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-12470,MIDDLE TENNESSEE E M C,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-12988,CITY OF MORRISTOWN - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-13027,"MOUNTAIN ELECTRIC COOP, INC",TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-13550,CITY OF NEWPORT,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-13933,CITY OF OAK RIDGE,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-14455,CITY OF PARIS - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-15016,PICKWICK ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-15141,PLATEAU ELECTRIC COOPERATIVE,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-15293,POWELL VALLEY ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-15507,CITY OF PULASKI - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-1578,BENTON COUNTY,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-16223,CITY OF ROCKWOOD - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-16930,SEQUACHEE VALLEY ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-16949,SEVIER COUNTY ELECTRIC SYSTEM,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-17047,CITY OF SHELBYVILLE - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-17694,SOUTHWEST TENNESSEE E M C,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-18643,TENNESSEE VALLEY ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-19162,TRI-COUNTY ELEC MEMBER CORP (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-19266,TULLAHOMA BOARD-PUBLIC UTILS,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-1936,BOLIVAR ENERGY AUTHORITY,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-19574,UPPER CUMBERLAND E M C,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-19898,VOLUNTEER ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-20228,WEAKLEY COUNTY MUN ELEC SYS,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-2247,CITY OF BRISTOL - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-2960,"CANEY FORK ELECTRIC COOP, INC",TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-3075,CARROLL COUNTY - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-3408,CITY OF CHATTANOOGA - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-3704,CITY OF CLARKSVILLE - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-3758,CITY OF CLEVELAND - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-3812,CITY OF CLINTON - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-3855,COLUMBIA POWER SYSTEM,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-40166,"CHICKASAW ELECTRIC COOP, INC",TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-40236,"FORKED DEER ELECTRIC COOP, INC",TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-4294,CITY OF COOKEVILLE - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-4624,CUMBERLAND ELEC MEMBER CORP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-4920,CITY OF DAYTON - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-5148,CITY OF DICKSON,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-5399,DUCK RIVER ELEC MEMBER CORP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-5509,CITY OF DYERSBURG,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-5763,CITY OF ELIZABETHTON - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-577,CITY OF ALCOA UTILITIES,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-6234,CITY OF FAYETTEVILLE,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-6608,FORT LOUDOUN ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-6923,CITY OF GALLATIN - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-7174,GIBSON ELECTRIC MEMBERS CORP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-727,APPALACHIAN ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-7625,CITY OF GREENEVILLE - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-8147,CITY OF HARRIMAN - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-8764,"HOLSTON ELECTRIC COOP, INC",TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-947,ATHENS UTILITY BOARD,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-9612,CITY OF JACKSON - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-9777,JOHNSON CITY - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
-11501,MAGIC VALLEY ELECTRIC COOP INC,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-19159,"TRI-COUNTY ELECTRIC COOP, INC (TX)",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-1892,"BLUEBONNET ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-11292,CITY OF LUBBOCK - (TX),TX,No utility credit,set by retail electric provider,city utility rate page; retail choice since 2024,2026-12-28
-19490,UNITED ELECTRIC COOP SERVICE INC - (TX),TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-7752,GUADALUPE VALLEY ELEC COOP INC,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-6182,"FARMERS ELECTRIC COOP, INC - (TX)",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-18976,TRINITY VALLEY ELEC COOP INC,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-7559,"GRAYSON-COLLIN ELEC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-6958,CITY OF GARLAND - (TX),TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-17561,SOUTH PLAINS ELECTRIC COOP INC,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-5063,CITY OF DENTON - (TX),TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-2409,BROWNSVILLE PUBLIC UTILITIES BOARD,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-13418,CITY OF NEW BRAUNFELS - (TX),TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-19579,UPSHUR RURAL ELEC COOP CORP,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-13830,NUECES ELECTRIC COOPERATIVE,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-3282,"CENTRAL TEXAS ELEC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-3940,CITY OF COLLEGE STATION - (TX),TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-4975,DEEP EAST TEXAS ELEC COOP INC,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-1175,"BANDERA ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-20927,"WOOD COUNTY ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-2049,"BOWIE-CASS ELECTRIC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-12268,"MEDINA ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-8620,"HILCO ELECTRIC COOPERATIVE, INC.",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-16638,"SAN BERNARD ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-7129,CITY OF GEORGETOWN - (TX),TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-28978,CITY OF SAN MARCOS - (TX),TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-20948,WISE ELECTRIC COOP INC,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-19806,"VICTORIA ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-28604,KERRVILLE PUBLIC UTILITY BOARD,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-55982,HEART OF TEXAS ELECTRIC COOP,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-11364,"LYNTEGAR ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-9668,"JASPER-NEWTON ELEC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-16461,"RUSK COUNTY ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-3470,CHEROKEE COUNTY ELEC COOP ASSN,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-8898,HOUSTON COUNTY ELEC COOP INC,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-10009,KARNES ELECTRIC COOP INC,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-16146,"NAVASOTA VALLEY ELEC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-14424,"PANOLA-HARRISON ELEC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-27369,TAYLOR ELECTRIC COOP INC - (TX),TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-7979,HAMILTON COUNTY ELEC COOP ASSN,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-13332,"NAVARRO COUNTY ELEC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-4295,COMANCHE COUNTY ELEC COOP ASSN,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-4262,COOKE COUNTY ELEC COOP ASSN,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-6427,CITY OF FLORESVILLE,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-20230,WEATHERFORD MUN UTILITY SYSTEM,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-7634,CITY OF GREENVILLE - (TX),TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-4146,CONCHO VALLEY ELEC COOP INC,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-6183,"FAYETTE ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-16057,"RIO GRANDE ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-1273,"BARTLETT ELECTRIC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-1591,"BIG COUNTRY ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-10649,LAMAR COUNTY ELEC COOP ASSN,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-16627,SAN PATRICIO ELECTRIC COOP INC,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-10625,"LAMB COUNTY ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-6173,FANNIN COUNTY ELECTRIC COOP,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
-2442,CITY OF BRYAN - (TX),TX,Net billing,excess credited at the power cost recovery charge,utility website,2026-12-28
-16604,CITY OF SAN ANTONIO - (TX),TX,Net metering,retail within the month; surplus at 1.65 cents (Oct-May) or 2.02 cents (Jun-Sep),"utility solar billing guide, 2024",2026-12-28
-6235,FAYETTEVILLE PUBLIC WORKS COMMISSION,NC,Net billing,excess credited at PWC avoided cost (Rider REBB),utility tariff,2026-12-28
-7639,GREENVILLE UTILITIES COMM,NC,Net billing,"fixed credit, capped at the month's purchases (Rider RR-3; solar without batteries)",utility tariff,2026-12-28
-1889,BLUE RIDGE ELEC MEMBER CORP - (NC),NC,Net metering,retail kWh credits on a rate with a grid charge; net billing also offered,utility rate schedule R-NM (August 2024),2026-12-28
-8786,HORRY ELECTRIC COOP INC,SC,Net billing,"excess at avoided cost, on a demand rate (Rate 915)",utility tariff,2026-12-28
-10768,"LAURENS ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28
-11019,LITTLE RIVER ELECTRIC COOP INC,SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28
-11355,"LYNCHES RIVER ELEC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28
-12462,MID-CAROLINA ELECTRIC COOP INC,SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28
-13524,"NEWBERRY ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28
-14175,"TRI-COUNTY ELECTRIC COOP, INC (SC)",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28
-14398,PALMETTO ELECTRIC COOP INC,SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28
-14557,"PEE DEE ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28
-162,AIKEN ELECTRIC COOP INC,SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28
-16606,"SANTEE ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28
-1763,"BLACK RIVER ELECTRIC COOP, INC - (SC)",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28
-1890,BLUE RIDGE ELECTRIC COOP INC - (SC),SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28
-21002,YORK ELECTRIC COOP INC,SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28
-2212,"BROAD RIVER ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28
-3844,"COASTAL ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28
-5644,"EDISTO ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28
-5929,"FAIRFIELD ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28
-10226,"UTILITY BOARD OF THE CITY OF KEY WEST, F",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-10376,KISSIMMEE UTILITY AUTHORITY,FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-10620,CITY OF LAKE WORTH BEACH - (FL),FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-10868,CITY OF LEESBURG - (FL),FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-1300,CITY OF BARTOW - (FL),FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-13485,NEW SMYRNA BEACH CITY OF,FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-13955,CITY OF OCALA,FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-14606,"PEACE RIVER ELECTRIC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-18360,SUWANNEE VALLEY ELEC COOP INC,FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-18449,"TALQUIN ELECTRIC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-19161,"TRI-COUNTY ELECTRIC COOP, INC (FL)",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-20371,"WEST FLORIDA EL COOP ASSN, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-3245,"CENTRAL FLORIDA ELEC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-3502,"CHOCTAWHATCHE ELEC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-58124,CITY OF WINTER PARK - (FL),FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-5964,"ESCAMBIA RIVER ELEC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-6443,"FLORIDA KEYS EL COOP ASSN, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-6616,FORT PIERCE UTILITIES AUTHORITY,FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-7264,"GLADES ELECTRIC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-7785,"GULF COAST ELECTRIC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-8795,CITY OF HOMESTEAD - (FL),FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-9616,BEACHES ENERGY SERVICES,FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
-16295,CITY OF ROSEVILLE - (CA),CA,Net billing,flat rate for energy sent to the grid (Solar 2.0),utility website,2026-12-28
-1708,BIG SANDY RURAL ELEC COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-1886,BLUE GRASS ENERGY COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-3687,CLARK ENERGY COOP INC - (KY),KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-4622,"CUMBERLAND VALLEY ELECTRIC, INC.",KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-6194,FARMERS RURAL ELECTRIC COOP CORP - (KY),KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-6442,FLEMING-MASON ENERGY COOP INC,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-7558,GRAYSON RURAL ELECTRIC COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-9292,INTER COUNTY ENERGY COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-9575,JACKSON ENERGY COOP CORP - (KY),KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-11011,LICKING VALLEY RURAL E C C,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-13651,NOLIN RURAL ELECTRIC COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-14251,OWEN ELECTRIC COOP INC,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-16587,SALT RIVER ELECTRIC COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-17044,"SHELBY ENERGY CO-OP, INC",KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-17564,SOUTH KENTUCKY RURAL E C C,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-18498,TAYLOR COUNTY RURAL E C C,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-9605,JACKSON PURCHASE ENERGY CORPORATION,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-9964,KENERGY CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-12243,MEADE COUNTY RURAL E C C,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
-4432,COWETA-FAYETTE EL MEMBER CORP,GA,Net billing,excess at avoided cost (Schedule NEM-2),utility tariff,2026-12-28
-11646,CITY OF MARIETTA - (GA),GA,Net billing,excess at avoided energy cost,utility tariff,2026-12-28
-57483,LIBERTY UTILITIES (CALPECO),CA,Set by utility,own commission-approved solar tariff,CPUC rule covers only the three large utilities,2026-12-28
-10331,KINGSPORT POWER CO,TN,Set by utility,net metering rider in its own tariff; terms not read,TPUC docket 11-00111; revised in 16-00001,2026-12-28
+utility_key,utility_name,state,structure,credit_basis,method,last_verified,source_url
+ARKANSAS ELECTRIC COOPERATIVE MEMBER COOPERATIVES,Arkansas Electric Cooperative Corp (AECC) / member co-ops,AR,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+CONWAY,Conway Corp,AR,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+NORTH LITTLE ROCK,North Little Rock Electric Department,AR,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+OZARKS ELECTRIC COOPERATIVE,Ozarks Electric Cooperative,AR,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+AMES,Ames Electric Services (City of Ames),IA,Net billing,rolling wholesale average,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+CEDAR FALLS UTILITIES,Cedar Falls Utilities,IA,Net metering,kWh netting,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+LINN COUNTY REC,Linn County Rural Electric Cooperative,IA,Net metering,kWh netting,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+MUSCATINE POWER AND WATER,Muscatine Power and Water,IA,Net metering,kWh netting,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+WAVERLY MUNICIPAL ELECTRIC UTILITIES,Waverly Light and Power,IA,Net metering,kWh netting,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+SPRINGFIELD,City Water Light and Power (Springfield),IL,Net billing,supply rate only,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+PRAIRIE POWER,Prairie Power Inc.,IL,Net metering,varies by member co-op,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+SOUTHERN ILLINOIS POWER COOPERATIVE,Southern Illinois Power Cooperative,IL,Net metering,"1:1 until 5/31/2027, then avoided cost",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+RICHMOND,Richmond Power & Light,IN,Net metering,retail rate to 10 kW; excess about half retail,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+BIG RIVERS ELECTRIC,Big Rivers Electric,KY,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+OWENSBORO,Owensboro Municipal Utilities,KY,Net metering,excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+DIXIE ELECTRIC MEMBERSHIP,Dixie Electric Membership Corp (DEMCO),LA,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+LAFAYETTE,Lafayette Utilities System,LA,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+LOUISIANA ENERGY AND POWER AUTHORITY MEMBER MUNICIPALITIES,Louisiana Energy & Power Authority (LEPA) member municipalities,LA,Varies,varies by member city,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+SOUTH LOUISIANA ELECTRIC COOPERATIVE ASSOCIATION,South Louisiana Electric Cooperative Assn (SLECA),LA,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+CLOVERLAND ELECTRIC COOPERATIVE,Cloverland Electric Cooperative,MI,Net billing,retail energy rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+GREAT LAKES ENERGY COOPERATIVE,Great Lakes Energy Cooperative,MI,Net billing,fixed export rate; buy-all option,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+HOLLAND,Holland Board of Public Works,MI,Net billing,utility-set value of energy,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+LANSING,Lansing Board of Water & Light,MI,Net billing,fixed export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+TRAVERSE CITY,Traverse City Light & Power,MI,Net billing,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+AUSTIN,Austin Utilities,MN,Net metering,average retail rate (under 40 kW),hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+MOORHEAD,Moorhead Public Service,MN,Net metering,average retail rate (under 40 kW),hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+OWATONNA,Owatonna Public Utilities,MN,Net metering,average retail rate (under 40 kW),hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+ROCHESTER PUBLIC UTILITIES,Rochester Public Utilities,MN,Net metering,retail rate (under 40 kW),hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+WILLMAR MUNICIPAL UTILITIES,Willmar Municipal Utilities,MN,Net metering,average retail rate (under 40 kW),hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+CITY UTILITIES OF SPRINGFIELD,City Utilities of Springfield,MO,Net metering,excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+COLUMBIA,Columbia Water and Light,MO,Net metering,"retail rate, 12-month roll",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+INDEPENDENCE,Independence Power and Light Department,MO,Net metering,excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+COAST ELECTRIC POWER ASSOCIATION,Coast Electric Power Association,MS,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+EAST MISSISSIPPI ELECTRIC POWER ASSOCIATION,East Mississippi Electric Power Association,MS,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+ENTERGY TEXAS,Entergy Texas Inc,TX,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+MADISON GAS AND ELECTRIC,Madison Gas and Electric Co (MGE),WI,Net metering,retail rate; annual excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+NORTHERN STATES POWER,Northern States Power Co - Wisconsin (Xcel Energy),WI,Net metering,retail rate; annual excess at wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+WISCONSIN ELECTRIC POWER,Wisconsin Electric Power Co (We Energies),WI,Net metering,excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+WISCONSIN POWER AND LIGHT,Wisconsin Power & Light Co (Alliant Energy),WI,Net metering,retail rate; annual excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+WISCONSIN PUBLIC SERVICE,Wisconsin Public Service Corp (WPS),WI,Net metering,"retail up to the month's use, 20 kW or less; surplus at buyback rate",utility tariff list (PG-4) and secondary summaries,2026-12-28,
+DELAWARE ELECTRIC COOPERATIVE,Delaware Electric Cooperative,DE,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+DELAWARE MUNICIPAL ELECTRIC MEMBER MUNICIPAL UTILITIES,Delaware Municipal Electric Corp (DEMEC) - member municipal utilities,DE,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+EAST KENTUCKY POWER COOPERATIVE,East Kentucky Power Cooperative,KY,Net billing,avoided cost; varies by member co-op,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+CHOPTANK ELECTRIC COOPERATIVE,Choptank Electric Cooperative,MD,Net metering,retail rate; annual excess at supply rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+EASTON UTILITIES COMMISSION,Easton Utilities Commission,MD,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+SOUTHERN MARYLAND ELECTRIC COOPERATIVE,Southern Maryland Electric Cooperative (SMECO),MD,Net metering,retail rate; annual excess at supply rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+BOWLING GREEN,Bowling Green Municipal Utilities,OH,Net metering,excess negotiated,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+BUCKEYE POWER,Buckeye Power Inc. (G&T for Ohio's Electric Cooperatives),OH,Net billing,avoided cost; varies by member co-op,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+CLEVELAND,Cleveland Public Power,OH,Net metering,kWh credit,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+SOUTH CENTRAL POWER,South Central Power Company,OH,Net billing,"hourly netting, avoided-cost-like rate",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+BARC ELECTRIC COOPERATIVE,BARC Electric Cooperative,VA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+CENTRAL VIRGINIA ELECTRIC COOPERATIVE,Central Virginia Electric Cooperative,VA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+DANVILLE,Danville Utilities (City of Danville - Division of Power & Light),VA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+HARRISONBURG,Harrisonburg Electric Commission,VA,Net metering,"retail rate to 100% of usage, then avoided cost",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+MANASSAS,Manassas City Electric (City of Manassas Utilities),VA,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+NORTHERN VIRGINIA ELECTRIC COOPERATIVE,Northern Virginia Electric Cooperative (NOVEC),VA,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+RAPPAHANNOCK ELECTRIC COOPERATIVE,Rappahannock Electric Cooperative,VA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+SHENANDOAH VALLEY ELECTRIC COOPERATIVE,Shenandoah Valley Electric Cooperative,VA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+LONG ISLAND POWER AUTHORITY,Long Island Power Authority / PSEG Long Island,NY,Net metering,"retail rate, plus monthly $/kW charge",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+LOS ANGELES DEPARTMENT OF WATER AND POWER,Los Angeles Department of Water and Power (LADWP),CA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+SACRAMENTO MUNICIPAL UTILITIES DIST,Sacramento Municipal Utility District (SMUD),CA,Net billing,flat export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+MODESTO IRRIGATION DISTRICT,Modesto Irrigation District (MID),CA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+TURLOCK IRRIGATION DISTRICT,Turlock Irrigation District (TID),CA,Net metering,netting by period; annual excess at marginal cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+IMPERIAL IRRIGATION DISTRICT,Imperial Irrigation District (IID),CA,Net metering,monthly netting; excess at wholesale solar rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+ANAHEIM,City of Anaheim Public Utilities,CA,Net billing,wholesale-based rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+RIVERSIDE,Riverside Public Utilities,CA,Net billing,avoided cost by time of delivery,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+SANTA CLARA,Silicon Valley Power (City of Santa Clara),CA,Net metering,annual excess at utility buy-back rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+GLENDALE,Glendale Water & Power,CA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+ALABAMA POWER,Alabama Power Company,AL,Net billing,"avoided cost, plus capacity charge",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+SOUTH CAROLINA PUBLIC SERVICE AUTHORITY,Santee Cooper (South Carolina Public Service Authority),SC,Net billing,fixed export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+SAWNEE ELECTRIC MEMBERSHIP,Sawnee EMC,GA,Net metering,"monthly excess at rider rate, below retail",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+WALTON ELECTRIC MEMBER,Walton EMC,GA,Net billing,"fixed export rate, below retail",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+BERKELEY ELECTRIC COOPERATIVE,Berkeley Electric Cooperative,SC,Net billing,"fixed export rate, below retail",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+JEA,JEA,FL,Net metering,monthly netting; annual excess at fuel-type charges,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+ORLANDO UTILITIES COMMISSION,Orlando Utilities Commission,FL,Net billing,"community solar rate for 5 years, then fuel rate",utility filing with the Florida PSC,2026-12-28,
+LAKELAND,Lakeland Electric,FL,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+GAINESVILLE REGIONAL UTILITIES,Gainesville Regional Utilities,FL,Net billing,fuel adjustment rate for new systems,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+TALLAHASSEE,City of Tallahassee Utilities,FL,Net metering,retail rate; annual excess forfeited,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+WITHLACOOCHEE RIVER ELECTRIC COOPERATIVE,Withlacoochee River Electric Cooperative,FL,Net metering,retail rate; annual excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+SUMTER ELECTRIC COOPERATIVE,SECO Energy,FL,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+CLAY ELECTRIC COOPERATIVE,"Clay Electric Cooperative, Inc.",FL,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+LEE COUNTY ELECTRIC COOPERATIVE,Lee County Electric Cooperative (LCEC),FL,Net metering,netting on a flat-rate rider,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+TENNESSEE VALLEY AUTHORITY,Tennessee Valley Authority,TN,Buy-all / sell-all,avoided cost; sell all or sell excess,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+VERMONT ELECTRIC COOPERATIVE,Vermont Electric Cooperative,VT,Net billing,blended residential rate less adjustments,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+TAUNTON,Taunton Municipal Lighting Plant,MA,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+READING,Reading Municipal Light Department,MA,Net billing,fuel charge only,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+HOLYOKE,Holyoke Gas & Electric,MA,Buy-all / sell-all,wholesale-based credit on all output,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+PEABODY,Peabody Municipal Light Plant,MA,Net metering,credit rate not published,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+AUSTIN ENERGY,Austin Energy,TX,Value-based credit,credit on solar production,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+PEDERNALES ELECTRIC COOPERATIVE,"Pedernales Electric Cooperative, Inc.",TX,Net billing,value-of-solar rate; time-of-use option,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+DENTON COUNTY ELECTRIC COOPERATIVE,"CoServ Electric (Denton County Electric Cooperative, Inc.)",TX,Net billing,avoided cost / wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+EL PASO ELECTRIC,El Paso Electric,TX,Net metering,excess at fuel and purchased-power rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+ONCOR ELECTRIC DELIVERY,Oncor Electric Delivery,TX,No utility credit,set by retail electric provider,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+CENTERPOINT ENERGY,CenterPoint Energy Houston Electric,TX,No utility credit,set by retail electric provider,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+AEP TEXAS CENTRAL,AEP Texas Central,TX,No utility credit,set by retail electric provider,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+AEP TEXAS NORTH,AEP Texas North,TX,No utility credit,set by retail electric provider,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+TEXAS NEW MEXICO POWER,Texas-New Mexico Power,TX,No utility credit,set by retail electric provider,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+OKLAHOMA GAS AND ELECTRIC,Oklahoma Gas & Electric (OG&E),OK,Net metering,retail rate; excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+PUBLIC SERVICE OF OKLAHOMA,Public Service Co of Oklahoma (PSO),OK,Net metering,retail rate; excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+OKLAHOMA ELECTRIC COOPERATIVE,Oklahoma Electric Cooperative,OK,Net metering,retail rate; excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+OMAHA PUBLIC POWER DISTRICT,Omaha Public Power District,NE,Net metering,retail rate; excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+NEBRASKA PUBLIC POWER DISTRICT,Nebraska Public Power District,NE,Net metering,excess at fixed seasonal rates,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+LINCOLN ELECTRIC SYSTEM,Lincoln Electric System,NE,Net metering,retail rate; excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+EVERGY KANSAS CENTRAL,Evergy Kansas Central,KS,Net metering,monthly netting; excess at average energy cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+EVERGY KANSAS SOUTH,Evergy Kansas South,KS,Net metering,monthly netting; excess at average energy cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+MIDWEST ENERGY,Midwest Energy,KS,Net metering,retail rate in month; excess not credited,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+KANSAS CITY BOARD OF PUBLIC UTILITIES,Kansas City Board of Public Utilities,KS,Net billing,energy-rate component only,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+PUBLIC SERVICE OF COLORADO,Xcel Energy Colorado (Public Service Co of Colorado),CO,Net metering,retail rate; annual payout option,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+ARIZONA PUBLIC SERVICE,Arizona Public Service Co,AZ,Net billing,export rate locked 10 years,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+SALT RIVER PROJECT,Salt River Project,AZ,Net billing,fixed or market export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+TUCSON ELECTRIC POWER,Tucson Electric Power (TEP),AZ,Net billing,export rate locked 10 years,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+UNS ELECTRIC,UniSource Energy Services / UNS Electric,AZ,Net billing,export rate locked up to 10 years,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+SULPHUR SPRINGS VALLEY E C,Sulphur Springs Valley Electric Cooperative (SSVEC),AZ,Net billing,avoided-cost export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+PORTLAND GENERAL ELECTRIC,Portland General Electric,OR,Net metering,retail rate; annual excess forfeited,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+PACIFICORP,PacifiCorp (Pacific Power OR / Rocky Mountain Power WY-ID-UT),UT,Varies,"varies by state: UT and ID net billing, OR and WY net metering",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+NEVADA POWER,Nevada Power Co (NV Energy - South),NV,Net metering,monthly netting; excess at 75% of retail,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+SIERRA PACIFIC POWER,Sierra Pacific Power Co (NV Energy - North),NV,Net metering,monthly netting; excess at 75% of retail,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+PUGET SOUND ENERGY,Puget Sound Energy,WA,Net metering,retail rate; annual reset,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+IDAHO POWER,Idaho Power,ID,Net billing,avoided cost by season and time,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+SEATTLE,Seattle City Light,WA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+AVISTA,Avista,WA,Net metering,retail rate in Washington; Idaho terms differ,WA Schedule 63 and WSU net metering status list,2026-12-28,
+PUD 1 OF SNOHOMISH COUNTY,Snohomish County PUD,WA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+PUD NO 1 OF CLARK COUNTY,Clark Public Utilities,WA,Net metering,retail rate; annual reset,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+TACOMA,Tacoma Power,WA,Net metering,retail rate; annual reset,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+NORTHWESTERN ENERGY,NorthWestern Energy,MT,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+FLATHEAD ELECTRIC COOPERATIVE,Flathead Electric Cooperative,MT,Net metering,kWh credit,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+EUGENE,Eugene Water & Electric Board (EWEB),OR,Net metering,"monthly excess at fixed rate, below retail",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+PUD NO 1 OF BENTON COUNTY,Benton PUD,WA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+PUD NO 2 OF GRANT COUNTY,Grant County PUD,WA,Net metering,kWh banking within year,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+COLORADO SPRINGS,Colorado Springs Utilities,CO,Net metering,kWh credit; new fixed or demand charges coming,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+CORE ELECTRIC COOPERATIVE,CORE Electric Cooperative,CO,Net metering,retail rate (10 kW or less),hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+UNITED POWER,United Power,CO,Net metering,kWh rollover; annual excess at wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+BLACK HILLS COLORADO ELECTRIC,Black Hills Energy (Colorado Electric),CO,Net metering,excess purchased by utility,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+FORT COLLINS,Fort Collins Utilities,CO,Net metering,time-of-day credit rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+POUDRE VALLEY REA,Poudre Valley REA,CO,Net metering,monthly credit; annual excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+LONGMONT,Longmont Power & Communications,CO,Net billing,fixed export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+PUBLIC SERVICE OF NM,Public Service Co of New Mexico (PNM),NM,Net metering,kWh netting for small systems,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+HAWAIIAN ELECTRIC,Hawaiian Electric Co (Oahu),HI,Net billing,time-varying export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+HAWAII ELECTRIC LIGHT,Hawaii Electric Light Co (Hawaii Island),HI,Net billing,time-varying export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+MAUI ELECTRIC,Maui Electric Co (Maui County),HI,Net billing,time-varying export rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+KAUAI ISLAND UTILITIES COOPERATIVE,Kauai Island Utility Cooperative,HI,Net billing,monthly avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+CHUGACH ELECTRIC ASSOCIATION,Chugach Electric Association,AK,Net metering,monthly netting; excess at buyback rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+MATANUSKA ELECTRIC ASSOCIATION,Matanuska Electric Association,AK,Net metering,monthly netting; excess at buyback rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+GOLDEN VALLEY ELECTRIC ASSOCIATION,Golden Valley Electric Association,AK,Net metering,monthly netting; excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+HOMER ELECTRIC ASSOCIATION,Homer Electric Association,AK,Net metering,monthly netting; excess at buyback rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+MIDAMERICAN ENERGY,MidAmerican Energy Company,IA,Net billing,"retail rate, measured every 15 minutes (Iowa inflow/outflow)",utility interconnection page,2026-12-28,
+INTERSTATE POWER AND LIGHT,Interstate Power and Light Company (Alliant Energy),IA,Net billing,retail rate inflow/outflow; annual excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+ENTERGY NEW ORLEANS,Entergy New Orleans LLC,LA,Varies,set by New Orleans City Council; see tariff,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26,
+CONNEXUS ENERGY,Connexus Energy,MN,Net metering,under 40 kW; credit rate not published,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26,
+DAKOTA ELECTRIC ASSOCIATION,Dakota Electric Association,MN,Net metering,under 40 kW; credit rate not published,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26,
+JACKSON ELECTRIC MEMBER,Jackson EMC,GA,Net billing,avoided cost,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26,
+COBB ELECTRIC MEMBERSHIP,Cobb EMC,GA,Net billing,avoided cost,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26,
+GREYSTONE POWER,GreyStone Power Corporation,GA,Net billing,avoided cost,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26,
+ENERGYUNITED ELECTRIC MEMBER,EnergyUnited,NC,Net metering,retail rate (Option A) or avoided cost,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26,
+NASHVILLE ELECTRIC SERVICE,Nashville Electric Service,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26,
+MEMPHIS,"Memphis Light, Gas and Water Division",TN,No utility credit,exports only through TVA at avoided cost,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26,
+KNOXVILLE UTILITIES BOARD,Knoxville Utilities Board,TN,No utility credit,exports only through TVA at avoided cost,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26,
+NEW HAMPSHIRE ELECTRIC COOPERATIVE,New Hampshire Electric Cooperative,NH,Net billing,co-op export rate,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26,
+BURLINGTON ELECTRIC,Burlington Electric Department,VT,Net billing,blended residential rate less adjustments,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26,
+CHICOPEE,Chicopee Electric Light,MA,Net metering,"retail rate, on all output",hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26,
+6716,PUD No 1 of Franklin County,WA,Varies,own tariff since passing the 4% cap,"WSU net metering dashboard, RCW 80.60.030 deviation = Yes",2026-12-26,
+14170,Orcas Power & Light Coop,WA,Varies,own tariff since passing the 4% cap,"WSU net metering dashboard, RCW 80.60.030 deviation = Yes",2026-12-26,
+2248,BRISTOL VIRGINIA UTILITIES,VA,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+14724,PENNYRILE RURAL ELECTRIC COOP,KY,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+20130,WARREN RURAL ELEC COOP CORP,KY,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+20377,WEST KENTUCKY RURAL E C C,KY,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+2056,CITY OF BOWLING GREEN - (KY),KY,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+8846,CITY OF HOPKINSVILLE,KY,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+13227,NATCHEZ TRACE ELEC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+13412,CITY OF NEW ALBANY - (MS),MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+13735,NORTHCENTRAL MISSISSIPPI E P A,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+14275,CITY OF OXFORD - (MS),MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+15211,PONTOTOC ELECTRIC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+15334,PRENTISS COUNTY ELEC PWR ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+18006,CITY OF STARKVILLE,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+18447,TALLAHATCHIE VALLEY E P A,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+18943,TIPPAH ELECTRIC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+18951,TISHOMINGO COUNTY E P A,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+19007,TOMBIGBEE ELECTRIC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+19273,CITY OF TUPELO - (MS),MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+276,ALCORN COUNTY ELEC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+2849,CENTRAL ELECTRIC POWER ASSN - (MS),MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+40302,NORTH EAST MISSISSIPPI EPA,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+40303,MONROE COUNTY ELEC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+4068,CITY OF COLUMBUS - (MS),MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+6641,4-COUNTY ELECTRIC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+8748,CITY OF HOLLY SPRINGS,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+13716,NORTH GEORGIA ELEC MEMBER CORP,GA,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+1891,BLUE RIDGE MOUNTAIN EMC - (GA),GA,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+19154,TRI-STATE ELECTRIC MEMBER CORP,GA,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+11714,MARSHALL-DE KALB ELECTRIC COOP,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+13669,NORTH ALABAMA ELECTRIC COOP,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+1640,CITY OF BESSEMER UTILITIES,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+16629,SAND MOUNTAIN ELECTRIC COOP,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+17033,SHEFFIELD UTILITIES,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+241,ALBERTVILLE MUNICIPAL UTILITIES BOARD,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+3426,CHEROKEE ELECTRIC COOP,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+4618,"CULLMAN ELECTRIC COOP, INC",AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+4958,DECATUR UTILITIES,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+6422,CITY OF FLORENCE - (AL),AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+750,ARAB ELECTRIC COOP INC,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+9094,CITY OF HUNTSVILLE - (AL),AL,Net billing,"Huntsville Solar Connect, reset yearly",public power trade press,2026-12-28,
+944,CITY OF ATHENS - (AL),AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+9739,JOE WHEELER ELEC MEMBER CORP,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+10421,KNOXVILLE UTILITIES BOARD,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+10579,CITY OF LAFOLLETTE,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+10799,CITY OF LAWRENCEBURG,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+10906,CITY OF LENOIR - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+10968,CITY OF LEXINGTON - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+11222,LOUDON UTILITIES BOARD,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+11789,MARYVILLE UTILITIES,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+12293,CITY OF MEMPHIS - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+12330,MERIWETHER LEWIS ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+12470,MIDDLE TENNESSEE E M C,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+12988,CITY OF MORRISTOWN - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+13027,"MOUNTAIN ELECTRIC COOP, INC",TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+13550,CITY OF NEWPORT,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+13933,CITY OF OAK RIDGE,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+14455,CITY OF PARIS - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+15016,PICKWICK ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+15141,PLATEAU ELECTRIC COOPERATIVE,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+15293,POWELL VALLEY ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+15507,CITY OF PULASKI - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+1578,BENTON COUNTY,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+16223,CITY OF ROCKWOOD - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+16930,SEQUACHEE VALLEY ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+16949,SEVIER COUNTY ELECTRIC SYSTEM,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+17047,CITY OF SHELBYVILLE - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+17694,SOUTHWEST TENNESSEE E M C,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+18643,TENNESSEE VALLEY ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+19162,TRI-COUNTY ELEC MEMBER CORP (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+19266,TULLAHOMA BOARD-PUBLIC UTILS,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+1936,BOLIVAR ENERGY AUTHORITY,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+19574,UPPER CUMBERLAND E M C,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+19898,VOLUNTEER ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+20228,WEAKLEY COUNTY MUN ELEC SYS,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+2247,CITY OF BRISTOL - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+2960,"CANEY FORK ELECTRIC COOP, INC",TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+3075,CARROLL COUNTY - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+3408,CITY OF CHATTANOOGA - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+3704,CITY OF CLARKSVILLE - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+3758,CITY OF CLEVELAND - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+3812,CITY OF CLINTON - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+3855,COLUMBIA POWER SYSTEM,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+40166,"CHICKASAW ELECTRIC COOP, INC",TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+40236,"FORKED DEER ELECTRIC COOP, INC",TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+4294,CITY OF COOKEVILLE - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+4624,CUMBERLAND ELEC MEMBER CORP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+4920,CITY OF DAYTON - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+5148,CITY OF DICKSON,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+5399,DUCK RIVER ELEC MEMBER CORP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+5509,CITY OF DYERSBURG,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+5763,CITY OF ELIZABETHTON - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+577,CITY OF ALCOA UTILITIES,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+6234,CITY OF FAYETTEVILLE,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+6608,FORT LOUDOUN ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+6923,CITY OF GALLATIN - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+7174,GIBSON ELECTRIC MEMBERS CORP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+727,APPALACHIAN ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+7625,CITY OF GREENEVILLE - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+8147,CITY OF HARRIMAN - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+8764,"HOLSTON ELECTRIC COOP, INC",TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+947,ATHENS UTILITY BOARD,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+9612,CITY OF JACKSON - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+9777,JOHNSON CITY - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28,
+11501,MAGIC VALLEY ELECTRIC COOP INC,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+19159,"TRI-COUNTY ELECTRIC COOP, INC (TX)",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+1892,"BLUEBONNET ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+11292,CITY OF LUBBOCK - (TX),TX,No utility credit,set by retail electric provider,city utility rate page; retail choice since 2024,2026-12-28,
+19490,UNITED ELECTRIC COOP SERVICE INC - (TX),TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+6182,"FARMERS ELECTRIC COOP, INC - (TX)",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+18976,TRINITY VALLEY ELEC COOP INC,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+7559,"GRAYSON-COLLIN ELEC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+6958,CITY OF GARLAND - (TX),TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+17561,SOUTH PLAINS ELECTRIC COOP INC,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+5063,CITY OF DENTON - (TX),TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+13418,CITY OF NEW BRAUNFELS - (TX),TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+19579,UPSHUR RURAL ELEC COOP CORP,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+13830,NUECES ELECTRIC COOPERATIVE,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+3282,"CENTRAL TEXAS ELEC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+3940,CITY OF COLLEGE STATION - (TX),TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+4975,DEEP EAST TEXAS ELEC COOP INC,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+1175,"BANDERA ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+20927,"WOOD COUNTY ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+2049,"BOWIE-CASS ELECTRIC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+12268,"MEDINA ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+8620,"HILCO ELECTRIC COOPERATIVE, INC.",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+16638,"SAN BERNARD ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+7129,CITY OF GEORGETOWN - (TX),TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+28978,CITY OF SAN MARCOS - (TX),TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+20948,WISE ELECTRIC COOP INC,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+19806,"VICTORIA ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+28604,KERRVILLE PUBLIC UTILITY BOARD,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+55982,HEART OF TEXAS ELECTRIC COOP,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+11364,"LYNTEGAR ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+9668,"JASPER-NEWTON ELEC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+16461,"RUSK COUNTY ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+3470,CHEROKEE COUNTY ELEC COOP ASSN,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+8898,HOUSTON COUNTY ELEC COOP INC,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+10009,KARNES ELECTRIC COOP INC,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+16146,"NAVASOTA VALLEY ELEC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+14424,"PANOLA-HARRISON ELEC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+27369,TAYLOR ELECTRIC COOP INC - (TX),TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+7979,HAMILTON COUNTY ELEC COOP ASSN,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+13332,"NAVARRO COUNTY ELEC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+4295,COMANCHE COUNTY ELEC COOP ASSN,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+4262,COOKE COUNTY ELEC COOP ASSN,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+6427,CITY OF FLORESVILLE,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+20230,WEATHERFORD MUN UTILITY SYSTEM,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+7634,CITY OF GREENVILLE - (TX),TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+4146,CONCHO VALLEY ELEC COOP INC,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+6183,"FAYETTE ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+16057,"RIO GRANDE ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+1273,"BARTLETT ELECTRIC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+1591,"BIG COUNTRY ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+10649,LAMAR COUNTY ELEC COOP ASSN,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+16627,SAN PATRICIO ELECTRIC COOP INC,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+10625,"LAMB COUNTY ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+6173,FANNIN COUNTY ELECTRIC COOP,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28,
+2442,CITY OF BRYAN - (TX),TX,Net billing,excess credited at the power cost recovery charge,utility website,2026-12-28,
+16604,CITY OF SAN ANTONIO - (TX),TX,Net metering,retail within the month; surplus at 1.65 cents (Oct-May) or 2.02 cents (Jun-Sep),"utility solar billing guide, 2024",2026-12-28,
+6235,FAYETTEVILLE PUBLIC WORKS COMMISSION,NC,Net billing,excess credited at PWC avoided cost (Rider REBB),utility tariff,2026-12-28,
+7639,GREENVILLE UTILITIES COMM,NC,Net billing,"fixed credit, capped at the month's purchases (Rider RR-3; solar without batteries)",utility tariff,2026-12-28,
+1889,BLUE RIDGE ELEC MEMBER CORP - (NC),NC,Net metering,retail kWh credits on a rate with a grid charge; net billing also offered,utility rate schedule R-NM (August 2024),2026-12-28,
+8786,HORRY ELECTRIC COOP INC,SC,Net billing,"excess at avoided cost, on a demand rate (Rate 915)",utility tariff,2026-12-28,
+10768,"LAURENS ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+11019,LITTLE RIVER ELECTRIC COOP INC,SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+11355,"LYNCHES RIVER ELEC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+12462,MID-CAROLINA ELECTRIC COOP INC,SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+13524,"NEWBERRY ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+14175,"TRI-COUNTY ELECTRIC COOP, INC (SC)",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+14398,PALMETTO ELECTRIC COOP INC,SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+14557,"PEE DEE ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+162,AIKEN ELECTRIC COOP INC,SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+16606,"SANTEE ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+1763,"BLACK RIVER ELECTRIC COOP, INC - (SC)",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+1890,BLUE RIDGE ELECTRIC COOP INC - (SC),SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+21002,YORK ELECTRIC COOP INC,SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+2212,"BROAD RIVER ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+3844,"COASTAL ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+5644,"EDISTO ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+5929,"FAIRFIELD ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+10226,"UTILITY BOARD OF THE CITY OF KEY WEST, F",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+10376,KISSIMMEE UTILITY AUTHORITY,FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+10620,CITY OF LAKE WORTH BEACH - (FL),FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+10868,CITY OF LEESBURG - (FL),FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+1300,CITY OF BARTOW - (FL),FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+13485,NEW SMYRNA BEACH CITY OF,FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+13955,CITY OF OCALA,FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+14606,"PEACE RIVER ELECTRIC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+18360,SUWANNEE VALLEY ELEC COOP INC,FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+18449,"TALQUIN ELECTRIC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+19161,"TRI-COUNTY ELECTRIC COOP, INC (FL)",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+20371,"WEST FLORIDA EL COOP ASSN, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+3245,"CENTRAL FLORIDA ELEC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+3502,"CHOCTAWHATCHE ELEC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+58124,CITY OF WINTER PARK - (FL),FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+5964,"ESCAMBIA RIVER ELEC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+6443,"FLORIDA KEYS EL COOP ASSN, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+6616,FORT PIERCE UTILITIES AUTHORITY,FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+7264,"GLADES ELECTRIC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+7785,"GULF COAST ELECTRIC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+8795,CITY OF HOMESTEAD - (FL),FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+9616,BEACHES ENERGY SERVICES,FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+16295,CITY OF ROSEVILLE - (CA),CA,Net billing,flat rate for energy sent to the grid (Solar 2.0),utility website,2026-12-28,
+1708,BIG SANDY RURAL ELEC COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+1886,BLUE GRASS ENERGY COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+3687,CLARK ENERGY COOP INC - (KY),KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+4622,"CUMBERLAND VALLEY ELECTRIC, INC.",KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+6194,FARMERS RURAL ELECTRIC COOP CORP - (KY),KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+6442,FLEMING-MASON ENERGY COOP INC,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+7558,GRAYSON RURAL ELECTRIC COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+9292,INTER COUNTY ENERGY COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+9575,JACKSON ENERGY COOP CORP - (KY),KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+11011,LICKING VALLEY RURAL E C C,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+13651,NOLIN RURAL ELECTRIC COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+14251,OWEN ELECTRIC COOP INC,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+16587,SALT RIVER ELECTRIC COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+17044,"SHELBY ENERGY CO-OP, INC",KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+17564,SOUTH KENTUCKY RURAL E C C,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+18498,TAYLOR COUNTY RURAL E C C,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+9605,JACKSON PURCHASE ENERGY CORPORATION,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+9964,KENERGY CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+12243,MEADE COUNTY RURAL E C C,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
+4432,COWETA-FAYETTE EL MEMBER CORP,GA,Net billing,excess at avoided cost (Schedule NEM-2),utility tariff,2026-12-28,
+11646,CITY OF MARIETTA - (GA),GA,Net billing,excess at avoided energy cost,utility tariff,2026-12-28,
+57483,LIBERTY UTILITIES (CALPECO),CA,Set by utility,own commission-approved solar tariff,CPUC rule covers only the three large utilities,2026-12-28,
+10331,KINGSPORT POWER CO,TN,Set by utility,net metering rider in its own tariff; terms not read,TPUC docket 11-00111; revised in 16-00001,2026-12-28,
+12312,MERCED IRRIGATION DISTRICT,CA,Net billing,net over 12 months under NEM 2.0; excess 4.95¢,utility program page or tariff,2026-12-28,https://mercedid.org/wp-content/uploads/2026/07/NEM-2.0-07-01-26.pdf
+14534,CITY OF PASADENA - (CA),CA,Net metering,retail; surplus paid at the energy charge plus 2.5¢,utility program page or tariff,2026-12-28,https://pwp.cityofpasadena.net/netsurpluscompensation/
+15783,CITY OF REDDING - (CA),CA,Net billing,surplus credited at the utility’s value of solar,utility program page or tariff,2026-12-28,https://files.cityofredding.gov/Document%20Center/Departments/Utilities/Rates/REU%20Solar%20Rates.pdf
+19840,"VALLEY ELECTRIC ASSN, INC",NV,Set by utility,posted 2008 policy says 1:1; newer guides say 75% of retail; varies by source,utility program page or tariff,2026-12-28,https://vea.coop/wp-content/uploads/Policy-Rule-20-Net-Metering.pdf
+2507,CITY OF BURBANK WATER AND POWER,CA,Net billing,"avoided cost by time of day, for permits filed since January 2026",utility program page or tariff,2026-12-28,https://burbank.granicus.com/MetaViewer.php?view_id=42&clip_id=10730&meta_id=438976
+14401,CITY OF PALO ALTO - (CA),CA,Net billing,export compensation rate E-EEC-1,utility program page or tariff,2026-12-28,https://www.paloalto.gov/files/assets/public/v/7/utilities/rates-schedules-for-utilities/residential-utility-rates/e-eec-1_effective_2026-07-01.pdf
+19856,CITY OF VINELAND - (NJ),NJ,Net metering,retail kWh credit; no cash payout,utility program page or tariff,2026-12-28,http://www.vinelandmunicipalutilities.org/sustainability/renewableEnergy.aspx
+15444,PROVO CITY CORP,UT,Net billing,set credit; unused credit cleared each February,utility program page or tariff,2026-12-28,https://www.provo.gov/DocumentCenter/View/4687/2027-Rate-Summary-Billing-Codes-Energy-PDF
+13208,CITY OF NAPERVILLE - (IL),IL,Net metering,1:1 on the energy charge; leftover credits paid at avoided cost each April,utility program page or tariff,2026-12-28,https://www.naperville.il.us/services/electric-utility/powering-our-community-for-the-future/solar-panel-guidelines/
+207,ALAMEDA MUNICIPAL POWER,CA,Net billing,avoided-cost credit (Rider ERG),utility program page or tariff,2026-12-28,https://alamedamp.com/DocumentCenter/View/1486/Rider-ERG-Effective-2025-7-1?bidId=
+4003,CITY OF COLTON - (CA),CA,Net metering,"retail, 1:1; June surplus paid at 4¢",third-party guide,2026-12-28,https://whysolarisbetter.com/solar/colton-ca/
+11135,CITY OF LOGAN - (UT),UT,Net billing,"wholesale rate plus 1.5¢, reset each July",utility program page or tariff,2026-12-28,https://www.loganutah.gov/government/departments/light_and_power/solar/solar_buyback_rates.php
+719,TOWN OF APEX- (NC),NC,Net metering,retail; credits carry forward,utility program page or tariff,2026-12-28,https://www.apexnc.org/2096/Benefits-of-Solar
+10879,LEHI CITY CORPORATION,UT,Net metering,"retail, 1:1; leftover credit cleared in March",third-party guide,2026-12-28,https://eliteelectricpro.com/solar-panel-installation-lehi-ut/
+24889,BRUNSWICK ELECTRIC MEMBER CORP,NC,Net billing,avoided cost by peak period (Rider RNM2),utility program page or tariff,2026-12-28,https://www.bemc.org/wp-content/uploads/2025/11/BrunsRates_11012025_ncuc_approved-Final.pdf
+6638,CITY OF FOUNTAIN,CO,Net metering,retail credit on the bill,utility program page or tariff,2026-12-28,https://fountain.colorado.gov/electric
+17874,CITY OF ST GEORGE,UT,Net metering,"retail, less a reliability charge on every kWh produced; the charge varies",utility program page or tariff,2026-12-28,https://sgcityutah.gov/departments/energy_services/net_metering_information.php
+9750,"JO-CARROLL ENERGY, INC",IL,Net billing,"avoided cost, for service requests after March 2025",utility program page or tariff,2026-12-28,https://jcecoop.com/solar-pv
+19981,WAKE ELECTRIC MEMBERSHIP CORP,NC,Net billing,4¢; 12¢ on-peak for time-of-use customers,utility program page or tariff,2026-12-28,https://wemc.com/residential-solar-rate/
+17572,SOUTH RIVER ELEC MEMBER CORP,NC,Net metering,retail; no cash out. The co-op has announced a rate change,utility program page or tariff,2026-12-28,https://sremc.com/sites/default/files/Documents/Rates/2026/SR_Rates_03012026_ncuc_approved.pdf
+17732,SPANISH FORK CITY CORPORATION,UT,Net metering,"retail, 1:1; leftover credit cleared in February",third-party guide,2026-12-28,https://eliteelectricpro.com/solar-panel-installation-utah/
+9837,JONES-ONSLOW ELEC MEMBER CORP,NC,Net billing,avoided cost,third-party guide,2026-12-28,https://pamlicosolar.com/solar-solutions/solar/
+19435,UNION ELECTRIC MEMBERSHIP CORP - (NC),NC,Net billing,avoided cost (Rider SQF),utility program page or tariff,2026-12-28,https://www.union-power.com/member-resources/answers/solar-billing/
+11124,CITY OF LODI - (CA),CA,Net billing,"Energy Purchase credit, reset each July",utility program page or tariff,2026-12-28,https://www.lodi.gov/1293/Solar-Rates-and-Incentives
+11256,CITY OF LOVELAND - (CO),CO,Net metering,retail; December surplus paid at a buyback rate,utility program page or tariff,2026-12-28,https://www.lovelandwaterandpower.org/about-us/power/renewable-energy/rooftop-solar-customers
+8366,HEBER LIGHT & POWER COMPANY,UT,Net metering,kWh credits banked until March; leftovers paid in April,third-party guide,2026-12-28,https://eliteelectricpro.com/wasatch-county-solar-installer-utah/
+15023,PIEDMONT ELECTRIC MEMBER CORP,NC,Net metering,monthly netting; surplus at 3.79¢,utility program page or tariff,2026-12-28,https://pemc.coop/smart_energy/home-solar/
+6204,CITY OF FARMINGTON - (NM),NM,Net metering,"monthly netting; surplus at avoided cost, 3.5¢",utility program page or tariff,2026-12-28,https://www.farmingtonnm.gov/DocumentCenter/View/25651/Farmington-Electric-Utility-System-Frequently-Asked-Questions-Related-to-Installing-Solar_FINAL
+10019,FREESTATE ELECTRIC COOP,KS,Avoided-cost purchase,avoided cost (parallel generation rider),utility program page or tariff,2026-12-28,https://freestate.coop/renewables
+13137,CITY OF MURRAY - (UT),UT,Net metering,"retail, 1:1; the city says it is changing the program",third-party guide,2026-12-28,https://eliteelectricpro.com/solar-panel-installation-utah/
+7716,GROTON DEPT OF UTILITIES - (CT),CT,Net metering,"retail credit, with a fixed monthly charge",third-party guide,2026-12-28,https://www.pacecleanenergy.org/wp-content/uploads/2023/09/Solar-in-CT-2-Solar-Programs-082823.pdf
+30518,ELECTRICAL DIST NO3 PINAL COUNTY,AZ,Set by utility,"Rider 8B, plus a monthly charge per kW of panels; credit rate not published online",utility program page or tariff,2026-12-28,https://www.ed3online.org/resources/how-to-read-your-bill/solar
+7752,GUADALUPE VALLEY ELEC COOP INC,TX,Net metering,exports credited at the generation charge plus the delivery charge,utility program page or tariff,2026-12-28,https://www.gvec.org/december-message-from-general-manager-darren-schauer/
+2409,BROWNSVILLE PUBLIC UTILITIES BOARD,TX,Net billing,"bought at the fuel and purchased energy charge, which changes monthly",utility program page or tariff,2026-12-28,https://brownsville-pub.com/gogreen/renewable-energy/solar

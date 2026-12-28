@@ -35,7 +35,7 @@ def main():
     d = json.load(open(P("docs/data/programs.json")))
     dg = {}
     for r in rd("data/processed/dg_structure.csv"):
-        if r["utility_key"].isdigit(): dg[r["utility_key"]] = {"c": r["structure"], "b": r["credit_basis"]}; continue   # keyed by EIA ID
+        if r["utility_key"].isdigit(): dg[r["utility_key"]] = {"c": r["structure"], "b": r["credit_basis"], **({"u": r["source_url"], "g": "third-party" in r["method"]} if r.get("source_url") else {})}; continue   # keyed by EIA ID
         if r["utility_key"] not in d["utilities"]: print("WARN no programs.json key:", r["utility_key"]); continue
         dg[r["utility_key"]] = {"c": r["structure"], "b": r["credit_basis"]}
     st = {s: [{"c": ST[s][0], "b": ST[s][1]} for _ in (v if isinstance(v, list) else [v])] for s, v in d["icStates"].items() if s in ST}
