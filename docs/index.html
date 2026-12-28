@@ -215,7 +215,7 @@
   </div>
   <div id="cside" hidden></div>
   <div class="cw"><table class="ctb"><thead><tr id="chead"></tr></thead><tbody id="cbody"></tbody></table></div>
-  <div class="cfoot">Residential, new systems. <b>Solar value</b> = on-site share × retail price + the rest × export credit. <b>Battery value</b> = the larger of retail minus export credit, or the widest standard time-of-use gap, before losses. ~ marks an estimate from EIA-861 2025 revenue with fixed charges removed. A dash means no data, not zero. Tick up to 4 utilities to see them side by side.</div>
+  <div class="cfoot">Residential, new systems. <b>Solar value</b> = on-site share × retail price + the rest × export credit. <b>Battery value</b> = the larger of retail minus export credit, or the widest standard time-of-use gap, before losses. ~ marks an estimate from EIA-861 2025 revenue with fixed charges removed. Texas retail-choice areas use the average of all retailers and typical retailer buyback plans. A dash means no data, not zero. Tick up to 4 utilities to see them side by side.</div>
 </div>
 <div class="legend" id="legendBox">
   <div class="boxhd" data-toggle="legendBox"><span>Legend</span><button class="tgl" aria-label="Collapse legend">▾</button></div>
@@ -551,13 +551,13 @@ function snapshotHTML(p, u, t, dg){
   const ex=paneSeg==='res'?exportOf(p,u,dg):null, m=paneSeg==='res'?metricsOf(p):null;
   const e=(t&&t.eia)||{}, res=paneSeg==='res', id=String(p.ID);
   const tile=(k,v,n)=>`<div class="tile"><div class="tk">${k}</div><div class="tv${v?'':' na'}">${v||'No data'}</div><div class="tn">${n||''}</div></div>`;
-  const avg=res?e.r:e.c, del=res?e.rd:e.cd;
+  const mkt=res?(PANE.rm||{})[id]:null, avg=mkt!=null?mkt:res?e.r:e.c, del=res?e.rd:e.cd;
   const def=((t&&t.t)||[]).find(x=>x.s===(res?'R':'C') && x.fx!=null);
   const sp=res?PANE.tou[id]:null, d=PANE.dr[id];
   const n=d?(res?d.rc:d.c-d.rc):0, k=d?(res?d.ri:d.i-d.ri):0;
   const paid=progsOf(p,u).length?progsOf(p,u).filter(x=>segRe().test(x.seg||'') && !isClosed(x) && x.val && /\$|¢|\dc\b/.test(x.val) && techsOf(x).length && x.cat!=='Export-Comp').length:0;
   return `<div class="sec"><h3>Economic snapshot</h3><div class="tiles">`+
-    tile('Average price', avg!=null?avg.toFixed(1)+'¢/kWh':(del!=null?del.toFixed(1)+'¢/kWh':''), avg!=null?'All-in, 2025':(del!=null?'Delivery only, 2025':''))+
+    tile('Average price', avg!=null?avg.toFixed(1)+'¢/kWh':(del!=null?del.toFixed(1)+'¢/kWh':''), mkt!=null?'All Texas retailers, all-in, 2025':avg!=null?'All-in, 2025':(del!=null?'Delivery only, 2025':''))+
     tile('Export credit', ex?(ex.kind==='retail'?'~':'')+ex.v.toFixed(1)+'¢/kWh':dg?esc(dg.c):'', ex?esc(ex.n):dg?esc(dg.b):'Not researched')+
     (m&&(m.solar!=null||m.batt!=null)?tile('Solar value', m.solar!=null?m.solar.toFixed(1)+'¢/kWh':'', `With ${Math.round(selfUse*100)}% used on site`)+tile('Battery value', m.batt!=null?m.batt.toFixed(1)+'¢/kWh':'', 'Best gain per kWh shifted, before losses'):'')+
     tile('Peak vs off-peak gap', sp?(sp.s*100).toFixed(1)+'¢/kWh':'', sp?`Widest standard TOU rate, ${esc(sp.m)}`:(res?'':'Residential only for now'))+
@@ -675,7 +675,7 @@ function metricsOf(p){
   const batt = tou==null && !gapNem ? null : Math.max(gapNem||0, tou||0);   // 1:1 netting with no TOU rate on file = unknown, not zero
   const tech={}; TECH.forEach(([k])=>tech[k]=progsOf(p,u).length?progsOf(p,u).filter(x=>/Residential|\bAll\b/.test(x.seg||'')&&!isClosed(x)&&x.cat!=='Export-Comp'&&techsOf(x).includes(k)).length:0);
   return {id, p, name:p.NAME||'', st:stateOf(p,u)||'', own:ownerOf(p), cust:Number(custOf(p))>0?Number(custOf(p)):null,
-    avg:t&&t.eia&&t.eia.r!=null?t.eia.r:null, ret, dg:dg?dg.c:'', dgb:dg?dg.b:'', ex:ex?ex.v:null, exo:ex, pct:ex&&ret?Math.round(100*ex.v/ret):null,
+    avg:(PANE.rm||{})[id]!=null?PANE.rm[id]:t&&t.eia&&t.eia.r!=null?t.eia.r:null, ret, dg:dg?dg.c:'', dgb:dg?dg.b:'', ex:ex?ex.v:null, exo:ex, pct:ex&&ret?Math.round(100*ex.v/ret):null,
     tou, solar, batt, dr:d&&d.rc>0&&d.ri>0?d.ri*1000/d.rc:null, hc:PANE.hc[id]?1:0, tech, ntech:Object.values(tech).filter(Boolean).length};
 }
 

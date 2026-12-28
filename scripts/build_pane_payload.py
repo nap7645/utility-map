@@ -97,12 +97,19 @@ def main():
             if v > 2: rv[k] = [round(v, 1), 1 if k in fx else 0]
     for k in ("12390", "14711", "14716", "20387"):          # merged 2024 into FirstEnergy Pennsylvania Electric (66101)
         if "66101" in rv: rv[k] = [rv["66101"][0], 0]
+    # Texas retail choice: the wires utility sells no energy, so use the average of all retailers (EIA-861 Part D, power marketers)
+    tx = [0.0] * 3
+    for r in list(openpyxl.load_workbook(P("data/raw/eia861/Sales_Ult_Cust_2025.xlsx"), read_only=True).worksheets[0].iter_rows(values_only=True))[3:]:
+        if r and r[6] == "TX" and r[3] == "D" and r[7] == "Retail Power Marketer":
+            for i, c in enumerate((9, 10, 11)): tx[i] += f(r[c])
+    rm = {k: round(tx[0] / tx[1] * 100, 1) for k in ("44372", "8901", "3278", "20404", "40051")}
+    for k in rm: rv[k] = [round((tx[0] * 1000 - 12 * med * tx[2]) / (tx[1] * 1000) * 100, 1), 0]
     print("export values", len(ev), "volumetric prices", len(rv), "median fixed", med)
     rb = {}
     for r in rd("data/processed/rebates.csv"):
         rb.setdefault(r["eia_id"], []).append({"n": r["program_name"], "cat": "Rebate", "struct": "upfront rebate", "val": r["incentive_value"], "seg": r["customer_segment"],
                                                "status": r["program_status"], "end": r["valid_through"], "url": r["source_url"], "tier": r["tier"], "tech": [r["technology"]]})
-    json.dump({"rb": rb, "ev": ev, "rv": rv, "dg": dg, "st": st, "hc": hc, "dr": dr, "tou": sp}, open(P("docs/data/pane.json"), "w"), separators=(",", ":"))
+    json.dump({"rb": rb, "ev": ev, "rv": rv, "rm": rm, "dg": dg, "st": st, "hc": hc, "dr": dr, "tou": sp}, open(P("docs/data/pane.json"), "w"), separators=(",", ":"))
     print("dg", len(dg), "states", len(st), "hc", len(hc), "dr", len(dr), "tou", len(sp), "KB", os.path.getsize(P("docs/data/pane.json")) // 1024)
 if __name__ == "__main__":
     main()

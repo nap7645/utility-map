@@ -38,7 +38,7 @@ MADISON GAS AND ELECTRIC,Madison Gas and Electric Co (MGE),WI,Net metering,retai
 NORTHERN STATES POWER,Northern States Power Co - Wisconsin (Xcel Energy),WI,Net metering,retail rate; annual excess at wholesale,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
 WISCONSIN ELECTRIC POWER,Wisconsin Electric Power Co (We Energies),WI,Net metering,excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
 WISCONSIN POWER AND LIGHT,Wisconsin Power & Light Co (Alliant Energy),WI,Net metering,retail rate; annual excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-WISCONSIN PUBLIC SERVICE,Wisconsin Public Service Corp (WPS),WI,Varies,see tariff,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
+WISCONSIN PUBLIC SERVICE,Wisconsin Public Service Corp (WPS),WI,Net metering,"retail up to the month's use, 20 kW or less; surplus at buyback rate",utility tariff list (PG-4) and secondary summaries,2026-12-28
 DELAWARE ELECTRIC COOPERATIVE,Delaware Electric Cooperative,DE,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
 DELAWARE MUNICIPAL ELECTRIC MEMBER MUNICIPAL UTILITIES,Delaware Municipal Electric Corp (DEMEC) - member municipal utilities,DE,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
 EAST KENTUCKY POWER COOPERATIVE,East Kentucky Power Cooperative,KY,Net billing,avoided cost; varies by member co-op,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
@@ -73,7 +73,7 @@ SAWNEE ELECTRIC MEMBERSHIP,Sawnee EMC,GA,Net metering,"monthly excess at rider r
 WALTON ELECTRIC MEMBER,Walton EMC,GA,Net billing,"fixed export rate, below retail",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
 BERKELEY ELECTRIC COOPERATIVE,Berkeley Electric Cooperative,SC,Net billing,"fixed export rate, below retail",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
 JEA,JEA,FL,Net metering,monthly netting; annual excess at fuel-type charges,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-ORLANDO UTILITIES COMMISSION,Orlando Utilities Commission,FL,Varies,moving off retail rate; see tariff,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
+ORLANDO UTILITIES COMMISSION,Orlando Utilities Commission,FL,Net billing,"community solar rate for 5 years, then fuel rate",utility filing with the Florida PSC,2026-12-28
 LAKELAND,Lakeland Electric,FL,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
 GAINESVILLE REGIONAL UTILITIES,Gainesville Regional Utilities,FL,Net billing,fuel adjustment rate for new systems,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
 TALLAHASSEE,City of Tallahassee Utilities,FL,Net metering,retail rate; annual excess forfeited,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
@@ -119,7 +119,7 @@ SIERRA PACIFIC POWER,Sierra Pacific Power Co (NV Energy - North),NV,Net metering
 PUGET SOUND ENERGY,Puget Sound Energy,WA,Net metering,retail rate; annual reset,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
 IDAHO POWER,Idaho Power,ID,Net billing,avoided cost by season and time,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
 SEATTLE,Seattle City Light,WA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-AVISTA,Avista,WA,Varies,"varies by state: WA net metering, ID export rate",hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
+AVISTA,Avista,WA,Net metering,retail rate in Washington; Idaho terms differ,WA Schedule 63 and WSU net metering status list,2026-12-28
 PUD 1 OF SNOHOMISH COUNTY,Snohomish County PUD,WA,Net metering,retail rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
 PUD NO 1 OF CLARK COUNTY,Clark Public Utilities,WA,Net metering,retail rate; annual reset,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
 TACOMA,Tacoma Power,WA,Net metering,retail rate; annual reset,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
@@ -144,7 +144,7 @@ CHUGACH ELECTRIC ASSOCIATION,Chugach Electric Association,AK,Net metering,monthl
 MATANUSKA ELECTRIC ASSOCIATION,Matanuska Electric Association,AK,Net metering,monthly netting; excess at buyback rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
 GOLDEN VALLEY ELECTRIC ASSOCIATION,Golden Valley Electric Association,AK,Net metering,monthly netting; excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
 HOMER ELECTRIC ASSOCIATION,Homer Electric Association,AK,Net metering,monthly netting; excess at buyback rate,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
-MIDAMERICAN ENERGY,MidAmerican Energy Company,IA,Varies,sources conflict: retail rate or avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
+MIDAMERICAN ENERGY,MidAmerican Energy Company,IA,Net billing,"retail rate, measured every 15 minutes (Iowa inflow/outflow)",utility interconnection page,2026-12-28
 INTERSTATE POWER AND LIGHT,Interstate Power and Light Company (Alliant Energy),IA,Net billing,retail rate inflow/outflow; annual excess at avoided cost,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
 ENTERGY NEW ORLEANS,Entergy New Orleans LLC,LA,Varies,set by New Orleans City Council; see tariff,hand-read from programs.csv Export-Comp rows; not re-checked against tariff,2026-12-26
 CONNEXUS ENERGY,Connexus Energy,MN,Net metering,under 40 kW; credit rate not published,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
@@ -321,7 +321,7 @@ CHICOPEE,Chicopee Electric Light,MA,Net metering,"retail rate, on all output",ha
 10625,"LAMB COUNTY ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
 6173,FANNIN COUNTY ELECTRIC COOP,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
 2442,CITY OF BRYAN - (TX),TX,Net billing,excess credited at the power cost recovery charge,utility website,2026-12-28
-16604,CITY OF SAN ANTONIO - (TX),TX,Net metering,"nets within the month; monthly surplus at avoided cost, roughly 3-4 cents",utility solar billing guide and secondary listings; installers describe it as avoided cost on all exports,2026-12-28
+16604,CITY OF SAN ANTONIO - (TX),TX,Net metering,retail within the month; surplus at 1.65 cents (Oct-May) or 2.02 cents (Jun-Sep),"utility solar billing guide, 2024",2026-12-28
 6235,FAYETTEVILLE PUBLIC WORKS COMMISSION,NC,Net billing,excess credited at PWC avoided cost (Rider REBB),utility tariff,2026-12-28
 7639,GREENVILLE UTILITIES COMM,NC,Net billing,"fixed credit, capped at the month's purchases (Rider RR-3; solar without batteries)",utility tariff,2026-12-28
 1889,BLUE RIDGE ELEC MEMBER CORP - (NC),NC,Net metering,retail kWh credits on a rate with a grid charge; net billing also offered,utility rate schedule R-NM (August 2024),2026-12-28
@@ -366,3 +366,24 @@ CHICOPEE,Chicopee Electric Light,MA,Net metering,"retail rate, on all output",ha
 8795,CITY OF HOMESTEAD - (FL),FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
 9616,BEACHES ENERGY SERVICES,FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28
 16295,CITY OF ROSEVILLE - (CA),CA,Net billing,flat rate for energy sent to the grid (Solar 2.0),utility website,2026-12-28
+1708,BIG SANDY RURAL ELEC COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+1886,BLUE GRASS ENERGY COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+3687,CLARK ENERGY COOP INC - (KY),KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+4622,"CUMBERLAND VALLEY ELECTRIC, INC.",KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+6194,FARMERS RURAL ELECTRIC COOP CORP - (KY),KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+6442,FLEMING-MASON ENERGY COOP INC,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+7558,GRAYSON RURAL ELECTRIC COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+9292,INTER COUNTY ENERGY COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+9575,JACKSON ENERGY COOP CORP - (KY),KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+11011,LICKING VALLEY RURAL E C C,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+13651,NOLIN RURAL ELECTRIC COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+14251,OWEN ELECTRIC COOP INC,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+16587,SALT RIVER ELECTRIC COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+17044,"SHELBY ENERGY CO-OP, INC",KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+17564,SOUTH KENTUCKY RURAL E C C,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+18498,TAYLOR COUNTY RURAL E C C,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+9605,JACKSON PURCHASE ENERGY CORPORATION,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+9964,KENERGY CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+12243,MEADE COUNTY RURAL E C C,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28
+4432,COWETA-FAYETTE EL MEMBER CORP,GA,Net billing,excess at avoided cost (Schedule NEM-2),utility tariff,2026-12-28
+11646,CITY OF MARIETTA - (GA),GA,Net billing,excess at avoided energy cost,utility tariff,2026-12-28

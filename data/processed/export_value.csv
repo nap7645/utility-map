@@ -31,10 +31,10 @@ LANSING,7.5,7.5,7.5,Fixed outflow credit,Medium,see DG tariff row in programs.cs
 ENTERGY MISSISSIPPI,6.1,6.1,6.1,"Avoided cost plus DG adder, Feb 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
 MISSISSIPPI POWER,6.0,5.33,6.76,Avoided cost plus DG adder,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
 ENTERGY TEXAS,3.7,3.587,3.866,"Avoided cost, 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-DUKE ENERGY KENTUCKY,6.292,6.292,6.292,"Rider NM II, 2025",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-KENTUCKY POWER,9.746,9.746,9.746,"NMS II, Jan 2025",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-KENTUCKY UTILITIES,7.366,7.366,7.366,"NMS-2, 2021 rate, may be updated",Low,see DG tariff row in programs.csv / interconnection_utility.csv,
-LOUISVILLE GAS AND ELECTRIC,6.924,6.924,6.924,"NMS-2, 2021 rate, may be updated",Low,see DG tariff row in programs.csv / interconnection_utility.csv,
+DUKE ENERGY KENTUCKY,7.481,7.481,7.481,"Rider NM II, effective July 10, 2026",High,https://psc.ky.gov/tariffs/Electric/Duke%20Energy%20Kentucky/Tariff.pdf,2026-12-28
+KENTUCKY POWER,9.746,9.746,9.746,"Tariff N.M.S. II, residential",High,https://psc.ky.gov/tariffs/Electric/Kentucky%20Power%20Company/Tariff.pdf,2026-12-28
+KENTUCKY UTILITIES,7.534,7.534,7.534,"Rider NMS-2, issued March 2026",High,https://psc.ky.gov/tariffs/Electric/Kentucky%20Utilities%20Company/Tariff.pdf,2026-12-28
+LOUISVILLE GAS AND ELECTRIC,7.089,7.089,7.089,"Rider NMS-2, issued March 2026",High,https://psc.ky.gov/tariffs/Electric/Louisville%20Gas%20and%20Electric%20Company/Tariff.pdf,2026-12-28
 MONONGAHELA POWER,9.34,9.34,9.34,New customers since 2025,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
 WHEELING POWER,12.4,12.4,12.4,"New customers, approximate",Low,see DG tariff row in programs.csv / interconnection_utility.csv,
 SACRAMENTO MUNICIPAL UTILITIES DIST,9.6,9.6,9.6,"Flat rate, Jun 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
@@ -43,7 +43,7 @@ GEORGIA POWER,6.7,6.7,6.7,Avoided cost plus 4¢ adder,Medium,see DG tariff row i
 ALABAMA POWER,3.0,3.0,7.44,Avoided cost; time-of-day option higher,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
 SOUTH CAROLINA PUBLIC SERVICE AUTHORITY,4.15,4.15,4.15,DG Rider,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
 JACKSON ELECTRIC MEMBER,4.32,4.32,4.32,"Avoided cost, 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-COBB ELECTRIC MEMBERSHIP,4.554,4.554,4.554,"DG-1, 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+COBB ELECTRIC MEMBERSHIP,5.121,5.121,5.121,"Schedule DG-1, February 2026",High,https://www.cobbemc.com/sites/default/files/documents/rates/residential/2026/0226_DG_Rate_Schedule.pdf,2026-12-28
 GREYSTONE POWER,2.855,2.855,2.855,"DG-2, 2021 rate, may be updated",Low,see DG tariff row in programs.csv / interconnection_utility.csv,
 WALTON ELECTRIC MEMBER,4.247,4.247,4.247,Rate through 2025; 2026 not published,Low,see DG tariff row in programs.csv / interconnection_utility.csv,
 BERKELEY ELECTRIC COOPERATIVE,6.03,6.03,6.03,2026,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
@@ -52,7 +52,7 @@ VERMONT ELECTRIC COOPERATIVE,15.71,15.71,15.71,Blended rate less 5¢ siting adju
 BURLINGTON ELECTRIC,11.75,11.75,11.75,Blended rate less 4¢ siting adjustment,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
 NEW HAMPSHIRE ELECTRIC COOPERATIVE,14.662,11.765,20.115,"First 2,000 kWh, Aug 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
 HOLYOKE,6.3,6.3,6.3,"Credit on all output, approximate",Low,see DG tariff row in programs.csv / interconnection_utility.csv,
-AUSTIN ENERGY,9.91,9.91,9.91,"Value of solar, on all output",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+AUSTIN ENERGY,12.89,12.89,12.89,"Value of solar on all output, effective October 1, 2026",High,https://austinenergy.com/green-power/solar-solutions/value-of-solar-rate,2026-12-28
 PEDERNALES ELECTRIC COOPERATIVE,7.192,4.348,16.184,Flat credit; time-of-use option in range,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
 DENTON COUNTY ELECTRIC COOPERATIVE,8.5,8.5,8.5,Varies monthly,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
 ARIZONA PUBLIC SERVICE,5.554,5.554,5.554,Sep 2026-Aug 2027 applicants,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
@@ -179,7 +179,7 @@ EUGENE,3.99,3.99,3.99,"Monthly excess, 2026",Medium,see DG tariff row in program
 18976,7.68,7.68,7.68,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
 2409,5.66,5.66,5.66,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
 13830,6.25,6.25,6.25,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
-3940,5.49,5.49,5.49,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
+3940,5.49,5.49,5.49,"Avoided cost, re-read December 2026 by a third party",Medium,https://theday.company/tx/solar-buyback-plans,2026-12-28
 4975,4.39,4.39,4.39,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
 1175,3.43,3.43,3.43,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
 20927,9.1,9.1,9.1,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
@@ -213,3 +213,25 @@ EUGENE,3.99,3.99,3.99,"Monthly excess, 2026",Medium,see DG tariff row in program
 7639,7.384,6.222,7.384,"Rider RR-3, April 1, 2026, may since have changed; capped at the month's own use. Alternative rate ER-3 pays 6.222 (July 2026)",Medium,https://www.guc.com/sites/default/files/uploads/03-31-26-elec-rates/electric-rate-schedule-rr-3-april-1-2026.pdf,2026-12-28
 8786,4.84,4.84,4.84,"Rate 915 agreement, October 2024; current value is in the 2026 Attachment A",Medium,https://horryelectric.com/wp-content/uploads/2024/09/Horry-Electric-Cooperative-Solar-Rate-Agreement-Effective-Oct.-1-2024.pdf,2026-12-28
 16295,6.91,6.91,6.91,Roseville Solar 2.0 surplus rate,High,https://www.roseville.ca.gov/electric_utility/rates/roseville_solar_2_0/index.php,2026-12-28
+13676,2.85,2.5,2.85,"Co-op avoided cost worked out from a December 2024 sample bill; reset each March, about 2.5 reported in 2026",Low,https://www.carrollecc.com/upload/Electric%20Bill%20Graphic%20LEGACY%20and%20NON-LEGACY.pdf,2026-12-28
+14289,2.85,2.5,2.85,"Co-op avoided cost worked out from a December 2024 sample bill; reset each March, about 2.5 reported in 2026",Low,https://www.carrollecc.com/upload/Electric%20Bill%20Graphic%20LEGACY%20and%20NON-LEGACY.pdf,2026-12-28
+14864,2.85,2.5,2.85,"Co-op avoided cost worked out from a December 2024 sample bill; reset each March, about 2.5 reported in 2026",Low,https://www.carrollecc.com/upload/Electric%20Bill%20Graphic%20LEGACY%20and%20NON-LEGACY.pdf,2026-12-28
+17540,2.85,2.5,2.85,"Co-op avoided cost worked out from a December 2024 sample bill; reset each March, about 2.5 reported in 2026",Low,https://www.carrollecc.com/upload/Electric%20Bill%20Graphic%20LEGACY%20and%20NON-LEGACY.pdf,2026-12-28
+17671,2.85,2.5,2.85,"Co-op avoided cost worked out from a December 2024 sample bill; reset each March, about 2.5 reported in 2026",Low,https://www.carrollecc.com/upload/Electric%20Bill%20Graphic%20LEGACY%20and%20NON-LEGACY.pdf,2026-12-28
+20963,2.85,2.5,2.85,"Co-op avoided cost worked out from a December 2024 sample bill; reset each March, about 2.5 reported in 2026",Low,https://www.carrollecc.com/upload/Electric%20Bill%20Graphic%20LEGACY%20and%20NON-LEGACY.pdf,2026-12-28
+2678,2.85,2.5,2.85,"Co-op avoided cost worked out from a December 2024 sample bill; reset each March, about 2.5 reported in 2026",Low,https://www.carrollecc.com/upload/Electric%20Bill%20Graphic%20LEGACY%20and%20NON-LEGACY.pdf,2026-12-28
+3093,2.85,2.5,2.85,"Co-op avoided cost worked out from a December 2024 sample bill; reset each March, about 2.5 reported in 2026",Low,https://www.carrollecc.com/upload/Electric%20Bill%20Graphic%20LEGACY%20and%20NON-LEGACY.pdf,2026-12-28
+3712,2.85,2.5,2.85,"Co-op avoided cost worked out from a December 2024 sample bill; reset each March, about 2.5 reported in 2026",Low,https://www.carrollecc.com/upload/Electric%20Bill%20Graphic%20LEGACY%20and%20NON-LEGACY.pdf,2026-12-28
+4509,2.85,2.5,2.85,"Co-op avoided cost worked out from a December 2024 sample bill; reset each March, about 2.5 reported in 2026",Low,https://www.carrollecc.com/upload/Electric%20Bill%20Graphic%20LEGACY%20and%20NON-LEGACY.pdf,2026-12-28
+6342,2.85,2.5,2.85,"Co-op avoided cost worked out from a December 2024 sample bill; reset each March, about 2.5 reported in 2026",Low,https://www.carrollecc.com/upload/Electric%20Bill%20Graphic%20LEGACY%20and%20NON-LEGACY.pdf,2026-12-28
+817,2.85,2.5,2.85,"Co-op avoided cost worked out from a December 2024 sample bill; reset each March, about 2.5 reported in 2026",Low,https://www.carrollecc.com/upload/Electric%20Bill%20Graphic%20LEGACY%20and%20NON-LEGACY.pdf,2026-12-28
+44372,5.65,3.0,15.3,"Middle of 8 fixed retailer buyback plans, late 2026; the retailer pays, not Oncor",Medium,https://theday.company/tx/solar-buyback-plans,2026-12-28
+8901,4.75,3.0,14.3,"Middle of 4 fixed retailer buyback plans, late 2026; the retailer pays, not CenterPoint",Low,https://theday.company/tx/solar-buyback-plans,2026-12-28
+3278,5.0,3.0,7.0,"Midpoint of the 3-7 cent retailer buyback plans sold here, late 2026; the retailer pays",Low,https://theday.company/tx/solar-buyback-plans,2026-12-28
+20404,5.0,3.0,7.0,"Midpoint of the 3-7 cent retailer buyback plans sold here, late 2026; the retailer pays",Low,https://theday.company/tx/solar-buyback-plans,2026-12-28
+40051,5.0,3.0,7.0,"Midpoint of the 3-7 cent retailer buyback plans sold here, late 2026; the retailer pays",Low,https://theday.company/tx/solar-buyback-plans,2026-12-28
+4432,3.75,3.75,3.75,"Schedule NEM-2 avoided cost; posted 2024, reset yearly",Low,https://utility.org/wp-content/uploads/2024/02/2022NetMeteringRider.pdf,2026-12-28
+11646,3.2,3.2,3.2,"Avoided energy rate, effective January 2024",Medium,https://www.mariettaga.gov/DocumentCenter/View/15867,2026-12-28
+4254,9.9,8.3,15.2,"Our yearly average of the time-of-use outflow credits: 15.2 summer peak, 10.4 summer off-peak, 8.3 October-May",Medium,https://www.consumersenergy.com/-/media/CE/Documents/rates/electric-rate-book.pdf,2026-12-28
+15472,20.0,20.0,20.0,Supply + transmission + 25% of distribution at December 2026 rates; supply resets February 1. Retail shown is the 2025 average,High,https://www.eversource.com/docs/default-source/rates-tariffs/nh-summary-rates.pdf,2026-12-28
+14610,4.567,3.867,4.567,"TruNet Solar, first five years; fuel rate after. Full retail was paid during a grace period to fall 2026",High,https://www.ouc.com/?p=5854,2026-12-28

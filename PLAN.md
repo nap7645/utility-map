@@ -547,3 +547,13 @@ Then: merge_region.py --tag SE (programs/ic), alias fixes, --apply, verify live,
 - **Florida munis/co-ops:** s. 366.91(6) requires a net metering program, credit set locally. **SC co-ops:** SC Code 58-40-10 requires a policy. Both stored as "Set by utility", no export value.
 - Roseville CA export 6.91c. Greenville NC RR-3 marked Medium: April sheet, a July 2026 rate book exists.
 - **Next:** NC co-op solar riders, KY and AR co-op export values, export values for ERCOT competitive areas (retailer plans), IN and MS co-op terms, January rebate refresh.
+
+## 2026-12-28 (c) — Texas retail choice, Kentucky tariffs, largest export gaps
+
+- **Texas retail-choice areas (Oncor, CenterPoint, AEP Texas x2, TNMP) now have economics.** Retail = EIA-861 2025 average of all Texas power marketers (17.3c all-in, 15.8c per kWh after a 16.8 dollar fixed charge). Export = middle of fixed retailer buyback plans (Oncor 5.65, CenterPoint 4.75, others 5.0 as a midpoint), range stored. Plan terms change monthly: refresh from the Electricity Facts Labels. `pane.json` key `rm` holds the market average.
+- **Kentucky read from the PSC tariff library:** all 19 non-TVA co-ops still give 1:1 kWh credits (were labeled net billing, wrong). Export rates updated: LG&E 7.089, KU 7.534, Duke KY 7.481, Kentucky Power 9.746 confirmed.
+- **Corrected stale values:** Austin 9.91 -> 12.89 (Oct 2026), Cobb EMC 4.554 -> 5.121 (Feb 2026). CPS conflict resolved: retail within the month, surplus 1.65/2.02c.
+- **Conflicts resolved:** MidAmerican Iowa credits at retail; OUC 4.567c; Avista WA net metering; WPS net metering to 20 kW. Eversource NH 20.0c and Consumers 9.9c computed (Consumers yearly average assumes 45% of solar output June-Sept and 30% of that on peak).
+- **Arkansas co-ops:** 2.85c from a Dec 2024 sample bill, Low. The real number is AECC's yearly filing in APSC docket 81-071-F.
+- **Export value coverage 82.9% -> 91.9% of customers (562 territories).**
+- **Next:** SECO, Clay, NOVEC, Connexus, 3CE, Unitil and Liberty NH export values; NC, IN, MS co-op terms; January rebate refresh.
