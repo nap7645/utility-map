@@ -104,6 +104,7 @@
   .warn{font-size:11px;background:#fff8e1;border:1px solid #ffe082;border-radius:4px;
     padding:6px 8px;margin-bottom:10px;color:#6d4c00}
   a{color:#1462b3}
+  .cmpadd{display:flex;gap:6px;margin:8px 0}.cmpadd button{flex:1;padding:6px;font-size:12px}.cmpadd button:disabled{opacity:.55}.cmpadd [hidden]{display:none}
   .cmpbtn{width:100%;margin-top:8px;padding:7px;background:#1f4a7a;border-color:#1f4a7a;color:#fff;font-weight:600}
   #cmpv{position:fixed;inset:0;z-index:1300;background:#fff;display:flex;flex-direction:column}
   #cmpv[hidden]{display:none}
@@ -706,7 +707,7 @@ function cmpRender(){
   sideRender();
 }
 function sideRender(){
-  const b=document.getElementById('cside'), rs=[...cmp.pick].map(i=>cmp.rows.find(r=>r.id===i)).filter(Boolean);
+  cmpSync(); const b=document.getElementById('cside'), rs=[...cmp.pick].map(i=>cmp.rows.find(r=>r.id===i)).filter(Boolean);
   b.hidden=!rs.length; if(!rs.length){ b.innerHTML=''; return; }
   const num={ret:1,ex:1,pct:1,tou:1,solar:1,batt:1,dr:1};
   const L=[['State',r=>esc(r.st)],['Type',r=>esc(r.own)],['Customers',r=>r.cust?r.cust.toLocaleString():''],['Retail price',r=>fc(r.ret),'ret'],
@@ -718,6 +719,16 @@ function sideRender(){
   b.innerHTML=`<table class="ct2"><tr><th></th>${rs.map(r=>`<th>${esc(r.name)} <button data-rm="${esc(r.id)}" aria-label="Remove ${esc(r.name)}">&times;</button></th>`).join('')}</tr>`+
     L.map(([l,f,k])=>{ const mx=k&&k!=='ret'&&rs.length>1?Math.max(...rs.map(r=>r[k]==null?-1:r[k])):null;
       return `<tr><th>${l}</th>${rs.map(r=>`<td${mx!=null&&r[k]===mx?' class="mx"':''}>${f(r)}</td>`).join('')}</tr>`; }).join('')+`</table>`;
+}
+/* keep the map button and the pane button in step with the picks */
+function cmpSync(){
+  const n=cmp.pick.size, a=document.getElementById('cmpAdd'), g=document.getElementById('cmpGo');
+  document.getElementById('cmpBtn').textContent=n?`Compare utilities (${n} selected)`:'Compare utilities';
+  if(!a) return;
+  const id=String(paneProps.ID), on=cmp.pick.has(id);
+  a.textContent=on?'Remove from comparison':n>=4?'Comparison full (4)':'Add to comparison'; a.disabled=!on&&n>=4;
+  a.onclick=()=>{ on?cmp.pick.delete(id):cmp.pick.add(id); cmpSync(); };
+  g.hidden=!n; g.textContent=`Open comparison (${n})`; g.onclick=cmpOpen;
 }
 function cmpOpen(){
   cmpRows();
@@ -760,6 +771,7 @@ function openDrawer(p){
     `EIA ID <code>${esc(p.ID)}</code> · ${esc(stateOf(p,u))} · ${fmt(custOf(p))} customers · ${esc(rtoOf(p))} · ${esc(ownerOf(p))}`;
   let h=`<div class="seg small pseg" role="radiogroup" aria-label="Customer type for this pane">`+
     [['res','Residential'],['ci','C&I']].map(([v,l])=>`<label><input type="radio" name="pseg" value="${v}"${paneSeg===v?' checked':''}><span>${esc(l)}</span></label>`).join('')+`</div>`;
+  if(PRES[String(p.ID)]) h+=`<div class="cmpadd"><button id="cmpAdd"></button><button id="cmpGo">Open comparison</button></div>`;
   if(pr && !IN_FOOTPRINT(pr.rto)) h+=`<div class="warn">Outside the researched area (${esc(pr.rto)}). Data may be incomplete.</div>`;
   h += snapshotHTML(p,u,t,dg)+ratebookHTML(p,u,t,rule,dg)+pricingHTML(p,u,t)+techHTML(p,u);
   const mkt=DATA.market.filter(m=>m.rto.startsWith(rtoOf(p).split('/')[0]));
@@ -767,7 +779,7 @@ function openDrawer(p){
   if(mkt.length) h+=`<details class="pg"><summary>Wholesale market products, ${esc(rtoOf(p))} <span class="ct">${mkt.length}</span></summary><div class="in">${mkt.map(programHTML).join('')}</div></details>`;
   if(pr && pr.nt) h+=`<details class="pg"><summary>Research notes</summary><div class="kv">${esc(pr.nt)}</div></details>`;
   h+=`<details class="pg"><summary>About the sources</summary><div class="kv">${tierKeyHTML()}<div>Average prices and demand response results are EIA-861 for 2025. Hosting capacity links are from the DOE atlas. Export billing labels are short summaries of the linked documents; check the document before quoting a customer.</div></div></details></div>`;
-  document.getElementById('dBody').innerHTML=h;
+  document.getElementById('dBody').innerHTML=h; cmpSync();
   document.querySelectorAll('input[name=pseg]').forEach(r=>r.onchange=()=>{ paneSeg=r.value; const y=drawer.scrollTop; openDrawer(paneProps); drawer.scrollTop=y; });
   drawer.classList.add('open');
 }

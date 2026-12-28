@@ -538,3 +538,12 @@ Then: merge_region.py --tag SE (programs/ic), alias fixes, --apply, verify live,
 - **Coverage by customers:** solar structure 90.7% -> 94.6%, export value 77.8% -> 82.9%.
 - **Next:** rebates for NJ, PA (FirstEnergy, Duquesne), KY, IN, Appalachian/Mon Power, SDG&E/PG&E/SCE utility programs, TEP, EPE, SPS, PNM, TNMP; solar terms for NC/SC/IN/PA co-ops and CA/FL/UT/MA munis. Many rebate rows expire 2026-12-31.
 - ENERGY STAR's rebate finder disallows this crawler in robots.txt. Not used.
+
+## 2026-12-28 (b) — rebates second pass, comparison button in the pane
+
+- **Pane button:** "Add to comparison" / "Open comparison (n)" sits at the top of each utility pane; the map button shows how many are selected. Max 4.
+- **Rebates 531 -> 710 rows (243 -> 386 territories).** Almost all new rows are Secondary: read from homeenergybasics.com state guides (checked there mid to late December 2026 for most states, summer or fall 2026 for IN, NC, AL, RI). Confirm on the utility's page before quoting.
+- "None offered" rows record a December 2026 check that found nothing. They display as closed.
+- **Florida munis/co-ops:** s. 366.91(6) requires a net metering program, credit set locally. **SC co-ops:** SC Code 58-40-10 requires a policy. Both stored as "Set by utility", no export value.
+- Roseville CA export 6.91c. Greenville NC RR-3 marked Medium: April sheet, a July 2026 rate book exists.
+- **Next:** NC co-op solar riders, KY and AR co-op export values, export values for ERCOT competitive areas (retailer plans), IN and MS co-op terms, January rebate refresh.
