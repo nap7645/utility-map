@@ -161,3 +161,168 @@ BURLINGTON ELECTRIC,Burlington Electric Department,VT,Net billing,blended reside
 CHICOPEE,Chicopee Electric Light,MA,Net metering,"retail rate, on all output",hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
 6716,PUD No 1 of Franklin County,WA,Varies,own tariff since passing the 4% cap,"WSU net metering dashboard, RCW 80.60.030 deviation = Yes",2026-12-26
 14170,Orcas Power & Light Coop,WA,Varies,own tariff since passing the 4% cap,"WSU net metering dashboard, RCW 80.60.030 deviation = Yes",2026-12-26
+2248,BRISTOL VIRGINIA UTILITIES,VA,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+14724,PENNYRILE RURAL ELECTRIC COOP,KY,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+20130,WARREN RURAL ELEC COOP CORP,KY,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+20377,WEST KENTUCKY RURAL E C C,KY,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+2056,CITY OF BOWLING GREEN - (KY),KY,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+8846,CITY OF HOPKINSVILLE,KY,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+13227,NATCHEZ TRACE ELEC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+13412,CITY OF NEW ALBANY - (MS),MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+13735,NORTHCENTRAL MISSISSIPPI E P A,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+14275,CITY OF OXFORD - (MS),MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+15211,PONTOTOC ELECTRIC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+15334,PRENTISS COUNTY ELEC PWR ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+18006,CITY OF STARKVILLE,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+18447,TALLAHATCHIE VALLEY E P A,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+18943,TIPPAH ELECTRIC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+18951,TISHOMINGO COUNTY E P A,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+19007,TOMBIGBEE ELECTRIC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+19273,CITY OF TUPELO - (MS),MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+276,ALCORN COUNTY ELEC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+2849,CENTRAL ELECTRIC POWER ASSN - (MS),MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+40302,NORTH EAST MISSISSIPPI EPA,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+40303,MONROE COUNTY ELEC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+4068,CITY OF COLUMBUS - (MS),MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+6641,4-COUNTY ELECTRIC POWER ASSN,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+8748,CITY OF HOLLY SPRINGS,MS,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+13716,NORTH GEORGIA ELEC MEMBER CORP,GA,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+1891,BLUE RIDGE MOUNTAIN EMC - (GA),GA,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+19154,TRI-STATE ELECTRIC MEMBER CORP,GA,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+11714,MARSHALL-DE KALB ELECTRIC COOP,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+13669,NORTH ALABAMA ELECTRIC COOP,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+1640,CITY OF BESSEMER UTILITIES,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+16629,SAND MOUNTAIN ELECTRIC COOP,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+17033,SHEFFIELD UTILITIES,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+241,ALBERTVILLE MUNICIPAL UTILITIES BOARD,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+3426,CHEROKEE ELECTRIC COOP,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+4618,"CULLMAN ELECTRIC COOP, INC",AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+4958,DECATUR UTILITIES,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+6422,CITY OF FLORENCE - (AL),AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+750,ARAB ELECTRIC COOP INC,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+9094,CITY OF HUNTSVILLE - (AL),AL,Net billing,"Huntsville Solar Connect, reset yearly",public power trade press,2026-12-28
+944,CITY OF ATHENS - (AL),AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+9739,JOE WHEELER ELEC MEMBER CORP,AL,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+10421,KNOXVILLE UTILITIES BOARD,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+10579,CITY OF LAFOLLETTE,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+10799,CITY OF LAWRENCEBURG,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+10906,CITY OF LENOIR - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+10968,CITY OF LEXINGTON - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+11222,LOUDON UTILITIES BOARD,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+11789,MARYVILLE UTILITIES,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+12293,CITY OF MEMPHIS - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+12330,MERIWETHER LEWIS ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+12470,MIDDLE TENNESSEE E M C,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+12988,CITY OF MORRISTOWN - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+13027,"MOUNTAIN ELECTRIC COOP, INC",TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+13550,CITY OF NEWPORT,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+13933,CITY OF OAK RIDGE,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+14455,CITY OF PARIS - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+15016,PICKWICK ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+15141,PLATEAU ELECTRIC COOPERATIVE,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+15293,POWELL VALLEY ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+15507,CITY OF PULASKI - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+1578,BENTON COUNTY,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+16223,CITY OF ROCKWOOD - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+16930,SEQUACHEE VALLEY ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+16949,SEVIER COUNTY ELECTRIC SYSTEM,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+17047,CITY OF SHELBYVILLE - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+17694,SOUTHWEST TENNESSEE E M C,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+18643,TENNESSEE VALLEY ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+19162,TRI-COUNTY ELEC MEMBER CORP (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+19266,TULLAHOMA BOARD-PUBLIC UTILS,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+1936,BOLIVAR ENERGY AUTHORITY,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+19574,UPPER CUMBERLAND E M C,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+19898,VOLUNTEER ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+20228,WEAKLEY COUNTY MUN ELEC SYS,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+2247,CITY OF BRISTOL - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+2960,"CANEY FORK ELECTRIC COOP, INC",TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+3075,CARROLL COUNTY - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+3408,CITY OF CHATTANOOGA - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+3704,CITY OF CLARKSVILLE - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+3758,CITY OF CLEVELAND - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+3812,CITY OF CLINTON - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+3855,COLUMBIA POWER SYSTEM,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+40166,"CHICKASAW ELECTRIC COOP, INC",TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+40236,"FORKED DEER ELECTRIC COOP, INC",TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+4294,CITY OF COOKEVILLE - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+4624,CUMBERLAND ELEC MEMBER CORP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+4920,CITY OF DAYTON - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+5148,CITY OF DICKSON,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+5399,DUCK RIVER ELEC MEMBER CORP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+5509,CITY OF DYERSBURG,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+5763,CITY OF ELIZABETHTON - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+577,CITY OF ALCOA UTILITIES,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+6234,CITY OF FAYETTEVILLE,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+6608,FORT LOUDOUN ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+6923,CITY OF GALLATIN - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+7174,GIBSON ELECTRIC MEMBERS CORP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+727,APPALACHIAN ELECTRIC COOP,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+7625,CITY OF GREENEVILLE - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+8147,CITY OF HARRIMAN - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+8764,"HOLSTON ELECTRIC COOP, INC",TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+947,ATHENS UTILITY BOARD,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+9612,CITY OF JACKSON - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+9777,JOHNSON CITY - (TN),TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),"TVA program guidelines, applied to all TVA local power companies",2026-12-28
+11501,MAGIC VALLEY ELECTRIC COOP INC,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+19159,"TRI-COUNTY ELECTRIC COOP, INC (TX)",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+1892,"BLUEBONNET ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+11292,CITY OF LUBBOCK - (TX),TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+19490,UNITED ELECTRIC COOP SERVICE INC - (TX),TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+7752,GUADALUPE VALLEY ELEC COOP INC,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+6182,"FARMERS ELECTRIC COOP, INC - (TX)",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+18976,TRINITY VALLEY ELEC COOP INC,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+7559,"GRAYSON-COLLIN ELEC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+6958,CITY OF GARLAND - (TX),TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+17561,SOUTH PLAINS ELECTRIC COOP INC,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+5063,CITY OF DENTON - (TX),TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+2409,BROWNSVILLE PUBLIC UTILITIES BOARD,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+13418,CITY OF NEW BRAUNFELS - (TX),TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+19579,UPSHUR RURAL ELEC COOP CORP,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+13830,NUECES ELECTRIC COOPERATIVE,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+3282,"CENTRAL TEXAS ELEC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+3940,CITY OF COLLEGE STATION - (TX),TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+4975,DEEP EAST TEXAS ELEC COOP INC,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+1175,"BANDERA ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+20927,"WOOD COUNTY ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+2049,"BOWIE-CASS ELECTRIC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+12268,"MEDINA ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+8620,"HILCO ELECTRIC COOPERATIVE, INC.",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+16638,"SAN BERNARD ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+7129,CITY OF GEORGETOWN - (TX),TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+28978,CITY OF SAN MARCOS - (TX),TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+20948,WISE ELECTRIC COOP INC,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+19806,"VICTORIA ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+28604,KERRVILLE PUBLIC UTILITY BOARD,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+55982,HEART OF TEXAS ELECTRIC COOP,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+11364,"LYNTEGAR ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+9668,"JASPER-NEWTON ELEC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+16461,"RUSK COUNTY ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+3470,CHEROKEE COUNTY ELEC COOP ASSN,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+8898,HOUSTON COUNTY ELEC COOP INC,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+10009,KARNES ELECTRIC COOP INC,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+16146,"NAVASOTA VALLEY ELEC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+14424,"PANOLA-HARRISON ELEC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+27369,TAYLOR ELECTRIC COOP INC - (TX),TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+7979,HAMILTON COUNTY ELEC COOP ASSN,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+13332,"NAVARRO COUNTY ELEC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+4295,COMANCHE COUNTY ELEC COOP ASSN,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+4262,COOKE COUNTY ELEC COOP ASSN,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+6427,CITY OF FLORESVILLE,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+20230,WEATHERFORD MUN UTILITY SYSTEM,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+7634,CITY OF GREENVILLE - (TX),TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+4146,CONCHO VALLEY ELEC COOP INC,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+6183,"FAYETTE ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+16057,"RIO GRANDE ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+1273,"BARTLETT ELECTRIC COOP, INC",TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+1591,"BIG COUNTRY ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+10649,LAMAR COUNTY ELEC COOP ASSN,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+16627,SAN PATRICIO ELECTRIC COOP INC,TX,Net metering,retail (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+10625,"LAMB COUNTY ELECTRIC COOP, INC",TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+6173,FANNIN COUNTY ELECTRIC COOP,TX,Net billing,avoided cost (February 2024 survey),"Public Citizen survey, February 2024: confirm with the utility",2026-12-28
+2442,CITY OF BRYAN - (TX),TX,Net billing,excess credited at the power cost recovery charge,utility website,2026-12-28
+16604,CITY OF SAN ANTONIO - (TX),TX,Net metering,"nets within the month; monthly surplus at avoided cost, roughly 3-4 cents",utility solar billing guide and secondary listings; installers describe it as avoided cost on all exports,2026-12-28
+6235,FAYETTEVILLE PUBLIC WORKS COMMISSION,NC,Net billing,excess credited at PWC avoided cost (Rider REBB),utility tariff,2026-12-28
+7639,GREENVILLE UTILITIES COMM,NC,Net billing,"fixed credit, capped at the month's purchases (Rider RR-3; solar without batteries)",utility tariff,2026-12-28
+1889,BLUE RIDGE ELEC MEMBER CORP - (NC),NC,Net metering,retail kWh credits on a rate with a grid charge; net billing also offered,utility rate schedule R-NM (August 2024),2026-12-28
+8786,HORRY ELECTRIC COOP INC,SC,Net billing,"excess at avoided cost, on a demand rate (Rate 915)",utility tariff,2026-12-28

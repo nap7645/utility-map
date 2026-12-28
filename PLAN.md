@@ -527,3 +527,14 @@ Then: merge_region.py --tag SE (programs/ic), alias fixes, --apply, verify live,
 - data/processed/rebates.csv: 72 rows, 50 utilities (mostly heat pump / HPWH). 39 rows cite the utility, a regulator or the program itself; 33 are third-party ("Secondary"). valid_through drives open/closed in the pane; many rows lapse 2026-12-31 and need a January refresh.
 - Source to pursue: ENERGY STAR DIME (energystar.gov/dime), a public national rebate database. robots.txt blocks ClaudeBot from the whole site, so Claude did not collect it. Ask EPA for an export or permission. No rebate dataset on data.energystar.gov.
 - NEXT: January rebate refresh; EV charger and thermostat rebates; Consumers Energy outflow credit, CPS/SPS/Avista/PSNH export values; replace Secondary export values (CA averages come from an installer site).
+
+## 2026-12-28 — uncovered regions: TVA, AECI, Texas, HI, AK, SPP, New England
+
+- **Rebates 72 -> 531 rows (50 -> 243 territories).** Most new rows are regional programs repeated per member: TVA EnergyRight (104 territories) and AECI Take Control & Save (33). Each local utility's participation is NOT confirmed. Secondary-tier rows need a utility-page check.
+- **TVA:** all distributors now carry a solar structure and export value. DPP standard price 2.854c (Dec 2026) changes monthly: refresh. Huntsville ~6.5c, Nashville keeps its own row.
+- **Texas co-ops/munis:** 51 territories from Public Citizen's Feb 2024 survey, confidence Low. Known stale: Bryan (now net billing, set from its website). CPS: sources disagree; stored as monthly netting with surplus at avoided cost.
+- **Rule scope fixes:** Missouri (RSMo 386.890) and Kentucky (KRS 278.465-.468) bind co-ops; both were marked IOU only.
+- **Matching bug fixed (`stateRule`):** words such as COOP, CITY or a state name in `applies_to` could make an IOU-only rule bind a co-op. A name match now only selects between multiple rows. 39 co-ops/munis in IL, IN, OH, NJ, SC, AL, FL, ID now show no confirmed structure instead of a wrong-basis one. Florida's statute (366.91) may cover co-ops: check.
+- **Coverage by customers:** solar structure 90.7% -> 94.6%, export value 77.8% -> 82.9%.
+- **Next:** rebates for NJ, PA (FirstEnergy, Duquesne), KY, IN, Appalachian/Mon Power, SDG&E/PG&E/SCE utility programs, TEP, EPE, SPS, PNM, TNMP; solar terms for NC/SC/IN/PA co-ops and CA/FL/UT/MA munis. Many rebate rows expire 2026-12-31.
+- ENERGY STAR's rebate finder disallows this crawler in robots.txt. Not used.

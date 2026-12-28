@@ -534,14 +534,14 @@ function stateRule(p, u){
   list.forEach((r,j)=>{ const a=(r.applies_to||'').toUpperCase().slice(0,60);
     const sc=words.filter(w=>a.includes(w)).length; if(sc>best){best=sc;i=j;} });
   const r=list[i], head=(r.applies_to||'').split(/[(:;.,]/)[0].toLowerCase(), own=ownerOf(p);
-  const binds = best>0 || /^all\b/.test(head) || (own==='IOU' && /iou/.test(head)) ||
+  const binds = (best>0 && list.length>1) || /^all\b/.test(head) || (own==='IOU' && /iou/.test(head)) ||
     (own==='Cooperative' && /co-op/.test(head)) || (own==='Municipal' && /muni/.test(head));
   return {r, s, binds, dg:(PANE.st[s]||[])[i]||null, who:(r.applies_to||'').split(/[(:;.,]/)[0].trim()};
 }
 /* Export structure: utility's own terms first; the state rule only where it binds. */
 function dgOf(p, u, rule){
   const own = PANE.dg[String(p.ID)] || (u && PANE.dg[norm(p.NAME)]);
-  if(own) return {...own, src:'utility program page or tariff'};
+  if(own) return {...own, src:/survey/.test(own.b||own.basis||JSON.stringify(own))?'third-party survey (not checked with the utility)':'utility program page or tariff'};
   if(rule && rule.binds && rule.dg) return {...rule.dg, src:`${rule.s} state rule`};
   return null;
 }
@@ -651,7 +651,7 @@ function techHTML(p, u){
         `${isClosed(x)?' <i>(closed)</i>':/proposed|pending|pilot/i.test(x.status||'')?` <i>(${esc(x.status.toLowerCase())})</i>`:''}`+
         `<div class="pc-names">${esc(clip(x.val||x.export||x.struct,170))}${x.end?` <span class="na">Listed through ${esc(x.end)}.</span>`:''}${x.tier==='Secondary'&&x.cat==='Rebate'?' <span class="na">Third-party source.</span>':''}</div></div>`).join('')+`</div></details>`;
   });
-  return h+`<div class="pc-foot">“Nothing on file” does not mean none exists. Purchase rebates are researched for the largest utilities only and change every program year; check the link.</div></div>`;
+  return h+`<div class="pc-foot">“Nothing on file” does not mean none exists. Purchase rebates are researched for the larger utilities and regional programs only and change every program year; check the link.</div></div>`;
 }
 
 /* ---- export value + comparison metrics (residential) ----
