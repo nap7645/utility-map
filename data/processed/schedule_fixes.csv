@@ -1,0 +1,49 @@
+eia_id,urdb_label,op,period,value,effective,source_url,note,confidence,last_verified
+10171,67d3314ca79c57135b0f1edf,set,,0.11396,2026-09-01,https://psc.ky.gov/tariffs/Electric/Kentucky%20Utilities%20Company/Tariff.pdf,"PSC tariff, before riders",High,2026-12-28
+10171,67d3314ca79c57135b0f1edf,fixed,,0.58,2026-09-01,https://psc.ky.gov/tariffs/Electric/Kentucky%20Utilities%20Company/Tariff.pdf,"PSC tariff, before riders",High,2026-12-28
+10171,67d33215d5858da7d106f834,set,0,0.07811,2026-09-01,https://psc.ky.gov/tariffs/Electric/Kentucky%20Utilities%20Company/Tariff.pdf,"PSC tariff, before riders",High,2026-12-28
+10171,67d33215d5858da7d106f834,set,1,0.2404,2026-09-01,https://psc.ky.gov/tariffs/Electric/Kentucky%20Utilities%20Company/Tariff.pdf,"PSC tariff, before riders",High,2026-12-28
+10171,67d33215d5858da7d106f834,fixed,,0.58,2026-09-01,https://psc.ky.gov/tariffs/Electric/Kentucky%20Utilities%20Company/Tariff.pdf,"PSC tariff, before riders",High,2026-12-28
+10171,67d3330ea79c57135b0f1ee0,drop,,,,,Riders counted twice; demand rate not needed,High,2026-12-28
+11249,693922d1934ab414e30871cb,set,,0.11499,2026-09-01,https://psc.ky.gov/tariffs/Electric/Louisville%20Gas%20and%20Electric%20Company/Tariff.pdf,"PSC tariff, before riders",High,2026-12-28
+11249,693922d1934ab414e30871cb,fixed,,0.48,2026-09-01,https://psc.ky.gov/tariffs/Electric/Louisville%20Gas%20and%20Electric%20Company/Tariff.pdf,"PSC tariff, before riders",High,2026-12-28
+11249,69392659e9e91cb48b093acc,set,0,0.09312,2026-09-01,https://psc.ky.gov/tariffs/Electric/Louisville%20Gas%20and%20Electric%20Company/Tariff.pdf,"PSC tariff, before riders",High,2026-12-28
+11249,69392659e9e91cb48b093acc,set,1,0.19307,2026-09-01,https://psc.ky.gov/tariffs/Electric/Louisville%20Gas%20and%20Electric%20Company/Tariff.pdf,"PSC tariff, before riders",High,2026-12-28
+11249,69392659e9e91cb48b093acc,fixed,,0.48,2026-09-01,https://psc.ky.gov/tariffs/Electric/Louisville%20Gas%20and%20Electric%20Company/Tariff.pdf,"PSC tariff, before riders",High,2026-12-28
+11804,67cf3302ef8f02942e0586be,add,,-0.14672,,,Basic Service counted twice: the 28.7 cent retail delivery price already includes it,Medium,2026-12-28
+11804,67d07990afd8b668700d5fe0,add,,-0.14672,,,Basic Service counted twice: the 28.7 cent retail delivery price already includes it,Medium,2026-12-28
+11804,67d07ad02b8d58ceef0aa0ec,add,,-0.14672,,,Basic Service counted twice: the 28.7 cent retail delivery price already includes it,Medium,2026-12-28
+11804,67d08acd4da8561ef604218b,add,,-0.14672,,,Basic Service counted twice: the 28.7 cent retail delivery price already includes it,Medium,2026-12-28
+3249,69d3d525c9ba50cb2d0b2f7a,add,,-0.1386,,,Delivery counted twice,Medium,2026-12-28
+3249,69d3d94bb8e64a11bf084a1a,add,0,-0.1274,,,Delivery counted twice,Medium,2026-12-28
+3249,69d3d94bb8e64a11bf084a1a,add,1,-0.1473,,,Delivery counted twice,Medium,2026-12-28
+9191,6850a2359670d5240a0049af,add,,-0.0555,,,"Rider is 1.2-1.6 cents on the matching Schedule 5 record, not 6.8",Medium,2026-12-28
+9191,6850a31ac69a178c3c0287ff,add,,-0.0555,,,Same rider error,Medium,2026-12-28
+9191,6850a401cb14479d0d08ed7c,drop,,,,,Duplicate with the wrong rider,High,2026-12-28
+56697,69cad0f1689c75b85803a0f8,drop,,,,,Supply counted twice (Zone 3 also has a decimal error),Medium,2026-12-28
+56697,69cbdaf28e1d1f47fb0edc9a,drop,,,,,Supply counted twice (Zone 3 also has a decimal error),Medium,2026-12-28
+56697,69cbdc2defe98db1540a4a08,drop,,,,,Supply counted twice (Zone 3 also has a decimal error),Medium,2026-12-28
+56697,69cbdbe1eb4316495b085c3b,default,,,,,,Medium,2026-12-28
+13998,67dd7292069257de390719cb,drop,,,,,Delivery only,High,2026-12-28
+13998,67dd7335b7cf7ff74f0ad6aa,set,,0.1965,2026-11-19,https://greencalculus.com/data/ohio-edison-electricity-rates/,"All-in 20.48 cents at 1,000 kWh less the fixed charge",Medium,2026-12-28
+14006,67895519dad1879587025db9,drop,,,,,Delivery only or replaced; bundled April 2026 versions kept,High,2026-12-28
+14006,67895524dad1879587025dba,drop,,,,,Delivery only or replaced; bundled April 2026 versions kept,High,2026-12-28
+14006,69dd1568406310365e0f080a,drop,,,,,Delivery only or replaced; bundled April 2026 versions kept,High,2026-12-28
+14006,69dd2219edea9919e60bad88,drop,,,,,Delivery only or replaced; bundled April 2026 versions kept,High,2026-12-28
+14006,69dd1b5381bf8b311c0576a8,default,,,,,,High,2026-12-28
+14006,69dd221e08c252b4010e1d39,add,1,0.02914,2026-06-01,https://www.ecoflow.com/us/blog/ohio-electric-bills-increase-june,June 2026 on-peak capacity charge 22.216 cents,Medium,2026-12-28
+1613,,partial,,,,,only the off-peak price of the time-of-day rate is on file,High,2026-12-28
+14154,,partial,,,,,delivery only,High,2026-12-28
+14716,,partial,,,,,delivery only; default supply is listed separately,High,2026-12-28
+18085,,partial,,,,,distribution only,High,2026-12-28
+18454,,partial,,,,,base rate only; fuel and other clauses are extra,High,2026-12-28
+20885,,partial,,,,,base rate only; the power cost adjustment is extra,High,2026-12-28
+24590,,partial,,,,,delivery only; supply is listed separately,High,2026-12-28
+3542,,partial,,,,,"distribution only, 2023",High,2026-12-28
+3755,,partial,,,,,distribution only; supply is listed separately,High,2026-12-28
+4922,,partial,,,,,distribution only; supply is listed separately,High,2026-12-28
+5202,,partial,,,,,delivery only; power cost is extra,High,2026-12-28
+6443,,partial,,,,,base rate only; wholesale power cost is extra,High,2026-12-28
+733,,partial,,,,,base rate only; fuel and riders are extra,High,2026-12-28
+3249,69d3d2c1334726786f005c2a,drop,,,,,Delivery only; full-price version kept,High,2026-12-28
+3249,69d3d8841deee56aad09de79,drop,,,,,Delivery only; full-price version kept,High,2026-12-28

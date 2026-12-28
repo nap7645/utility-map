@@ -149,8 +149,8 @@ eia_id,utility_name,fixed_usd_month,first_block_c_kwh,document_year,source_url,m
 13964,OCONTO ELECTRIC COOPERATIVE,44.5,9.9,,https://www.ocontoelectric.com/rates,read from the linked page; daily charges x 30.4,2026-12-28
 8796,CITY OF HINGHAM - (MA),14.86,9.273,,https://www.hmlp.com/rates/residential-rates/,read from the linked page; daily charges x 30.4,2026-12-28
 5780,ELKHORN RURAL PUBLIC PWR DIST,20,6.25,2013,http://erppd.com/wp-content/uploads/residential-rate45.pdf,read from the linked page; daily charges x 30.4,2026-12-28
-10171,KENTUCKY UTILITIES CO,17.63,11.396,2024,https://psc.ky.gov/tariffs/Electric/Kentucky%20Utilities%20Company/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
-11249,LOUISVILLE GAS & ELECTRIC CO,14.59,11.499,2022,https://psc.ky.gov/tariffs/Electric/Louisville%20Gas%20and%20Electric%20Company/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+10171,KENTUCKY UTILITIES CO,17.63,11.396,2026,https://psc.ky.gov/tariffs/Electric/Kentucky%20Utilities%20Company/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+11249,LOUISVILLE GAS & ELECTRIC CO,14.59,11.499,2026,https://psc.ky.gov/tariffs/Electric/Louisville%20Gas%20and%20Electric%20Company/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
 1886,BLUE GRASS ENERGY COOP CORP,19.28,9.128,2026,https://psc.ky.gov/tariffs/Electric/Bluegrass%20Energy%20Coop.%20Corp/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
 4622,"CUMBERLAND VALLEY ELECTRIC, INC.",23,10.134,2026,https://psc.ky.gov/tariffs/Electric/Cumberland%20Valley%20Electric/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
 6442,FLEMING-MASON ENERGY COOP INC,19.65,10.083,2026,https://psc.ky.gov/tariffs/Electric/Fleming-Mason%20RECC/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
@@ -162,3 +162,14 @@ eia_id,utility_name,fixed_usd_month,first_block_c_kwh,document_year,source_url,m
 17564,SOUTH KENTUCKY RURAL E C C,24.04,10.82,2026,https://psc.ky.gov/tariffs/Electric/South%20Kentucky%20RECC/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
 18498,TAYLOR COUNTY RURAL E C C,17.58,10.828,2026,https://psc.ky.gov/tariffs/Electric/Taylor%20County%20RECC/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
 19446,DUKE ENERGY KENTUCKY,14.75,12.8121,2026,https://psc.ky.gov/tariffs/Electric/Duke%20Energy%20Kentucky/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+9231,CITY OF INDEPENDENCE - (MO),15,11.98,2026,https://www.independencemo.gov/utility-rates/electric-rates,read from the linked page,2026-12-28
+17684,SOUTHWEST LOUISIANA E M C,17.5,11.99,2026,https://callmepower.com/la/utility/slemco,"secondary rate listing, November 2026",2026-12-28
+11187,CITY OF LONGMONT,17.5,,2026,https://callmepower.com/co/utility/longmont-power-communications,"secondary rate listing, November 2026",2026-12-28
+4675,CUIVRE RIVER ELECTRIC COOP INC,27.38,,2026,https://callmepower.com/mo/utility/cuivre-river-electric-cooperative,"secondary rate listing, November 2026",2026-12-28
+40212,COLQUITT ELECTRIC MEMBERSHIP CORP,20,,2026,https://callmepower.com/ga/utility/colquitt-emc,"secondary rate listing, November 2026",2026-12-28
+1890,BLUE RIDGE ELECTRIC COOP INC - (SC),33.46,13.44,2026,https://callmepower.com/sc/utility/blue-ridge-electric-cooperative,"secondary rate listing, November 2026",2026-12-28
+3461,CHEYENNE LIGHT FUEL & POWER,16.74,,2026,https://callmepower.com/wy/utility/cheyenne-light-fuel-power,"secondary rate listing, November 2026",2026-12-28
+2409,BROWNSVILLE PUBLIC UTILITIES BOARD,6.94,,2026,https://callmepower.com/tx/utility/brownsville-public-utilities-board,"secondary rate listing, November 2026",2026-12-28
+6204,CITY OF FARMINGTON - (NM),16.5,,2026,https://callmepower.com/nm/utility/farmington-electric-utility-system,"secondary rate listing, November 2026",2026-12-28
+21244,"SOUTHSIDE ELECTRIC COOP, INC",26,,2026,https://callmepower.com/va/utility/southside-electric-cooperative,"secondary rate listing, November 2026",2026-12-28
+12330,MERIWETHER LEWIS ELECTRIC COOP,45.21,10.91,2026,https://mlec.com/wp-content/uploads/2026/05/May-2026-Rate-Sched.pdf,read from the linked page,2026-12-28

@@ -567,3 +567,14 @@ Then: merge_region.py --tag SE (programs/ic), alias fixes, --apply, verify live,
 - **Audit, not verified:** Entergy MS, Entergy TX, UNS, Walton, GreyStone, Holyoke, Anaheim, Lansing, Holland, Great Lakes Energy, NHEC, KIUC, Berkeley, Gainesville, Longmont, Eugene, Ames, Sulphur Springs, Green Mountain, VEC, Burlington.
 - **Audit, schedule prices:** 22 of ~220 stored schedules disagree with 2025 bills (`pane.json` key `sus`, warning in the pane). Too low = delivery only (Ohio x5, TECO, APCo, Penn Power, O&R, UI). Too high = double-counted charges (Mass Electric, Central Hudson, KU, Ohio Edison, Ameren IL, Idaho Power). Retail price, solar value and rankings use EIA revenue, so they are unaffected; the peak gap can be affected.
 - **Next:** repair those 22 schedules, find the missing rate documents, January rebate refresh.
+
+## 2026-12-28 (e) — schedule repairs, wrong-state utilities, more rate documents
+
+- **The 22 mismatched schedules are resolved.** `data/processed/schedule_fixes.csv` holds each correction (op, value, source, confidence); `merge_tariffs.py` applies them on every rebuild. 10 no longer mismatch: KU (read from the Sept 2026 PSC tariff), Massachusetts Electric, Central Hudson, Ohio Edison, Ohio Power, Ameren IL and Idaho Power corrected; United Illuminating (delivery-only copy was shown first), Berkeley and Mason 3 (missing daily charge). LG&E also updated from its tariff.
+- 12 are real prices that cover only part of the bill. The pane now says which part.
+- **Peak gaps changed:** KU 19.2 -> 16.2c, LG&E 9.6 -> 10.0, Ohio Power 19.2 -> 22.1 (June 2026 capacity charge, secondary source), Central Hudson 18.5 -> 16.5 (Medium: inferred by removing a double-counted delivery charge).
+- **Daily customer charges:** the URDB extract dropped every $/day charge. `urdb_daily_fixed.csv` restores 315.
+- **Wrong state (HQ state in the boundary file):** Cheyenne Light SD -> WY, Kingsport OH -> TN, Nantucket NY -> MA. EIA 57483 is Liberty CalPeco (California) but was joined to Liberty New Hampshire; its NH programs and rebates are removed. All 993 states were checked against EIA-861 sales.
+- **States served** row added for utilities with customers in more than one state. Rules shown are still for one state only.
+- **Rate documents:** 741 of 993. 252 remain, mostly small co-ops and munis. Web search finds few of them: each needs its own site opened.
+- **Next:** state-specific rules for multi-state utilities (SWEPCO, PacifiCorp, Pepco, Appalachian, Otter Tail), Kingsport and CalPeco solar terms, January rebate refresh.

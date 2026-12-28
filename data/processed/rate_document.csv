@@ -174,9 +174,9 @@ eia_id,utility_name,state,rate_document_url,document_type,link_check,rate_author
 6181,"FARMERS ELECTRIC COOP, INC - (MO)",MO,https://www.fec-co.com/rates-1,Rate page,Opened,board,Co-op board,,2026-12-28
 7024,GASCOSAGE ELECTRIC COOP,MO,,,,board,Co-op board,,2026-12-28
 8934,"HOWELL-OREGON ELEC COOP, INC",MO,,,,board,Co-op board,,2026-12-28
-9231,CITY OF INDEPENDENCE - (MO),MO,,,,board,City council or utility board,,2026-12-28
+9231,CITY OF INDEPENDENCE - (MO),MO,https://www.independencemo.gov/utility-rates/electric-rates,Rate page,Opened,board,City council or utility board,,2026-12-28
 9331,INTERCOUNTY ELECTRIC COOP ASSN,MO,https://www.ieca.coop/rates,Rate page,Opened,board,Co-op board,,2026-12-28
-10331,KINGSPORT POWER CO,OH,https://www.appalachianpower.com/account/bills/rates/APCORatesTariffsTN.aspx,Rate page,Opened,commission,Ohio PUCO,,2026-12-28
+10331,KINGSPORT POWER CO,TN,https://www.appalachianpower.com/lib/docs/ratesandtariffs/Tennessee/KGPTTariff-11-1-2025FPPARClean.pdf,Commission-filed tariff,Found by search,commission,Tennessee Public Utility Commission,,2026-12-28
 10668,LICKING RURAL ELECTRIC INC,OH,,,,board,Co-op board,,2026-12-28
 11200,"LORAIN-MEDINA R E C, INC",OH,https://lmre.org/rates,Rate page,Opened,board,Co-op board,,2026-12-28
 12390,METROPOLITAN EDISON CO,PA,https://www.puc.pa.gov/pcdocs/1925979.pdf,Rate document,Opened,commission,Pennsylvania PUC electric tariffs,,2026-12-28
@@ -382,11 +382,11 @@ eia_id,utility_name,state,rate_document_url,document_type,link_check,rate_author
 20187,WATERTOWN MUNICIPAL UTILITIES,SD,https://www.watertownmu.com/wp-content/uploads/WMU_RateSheet_2026.pdf,Rate document,Opened,board,City council or utility board,,2026-12-28
 20401,WEST RIVER ELECTRIC ASSN INC,SD,,,,board,Co-op board,,2026-12-28
 2285,CITY OF BROOKINGS - (SD),SD,https://www.brookingsutilities.com/customer-care/rates,Rate page,Opened,board,City council or utility board,,2026-12-28
-3461,CHEYENNE LIGHT FUEL & POWER,SD,,,,commission,South Dakota PUC electric tariffs,,2026-12-28
+3461,CHEYENNE LIGHT FUEL & POWER,WY,https://blackhillsenergy.com/sites/blackhillsenergy.com/files/clfp_electric.pdf,Commission-filed tariff,Opened,commission,Wyoming PSC,,2026-12-28
 56146,"BLACK HILLS COLORADO ELECTRIC, LLC",CO,https://www.blackhillsenergy.com/sites/blackhillsenergy.com/files/coe-rates-tariff.pdf,Rate document,Opened,commission,Colorado PUC,,2026-12-28
 11171,LONG ISLAND POWER AUTHORITY,NY,https://www.lipower.org/wp-content/uploads/2026/01/LIPA-Tariff-January-2026.pdf,Rate document,Opened,board,Public agency board,,2026-12-28
 11804,MASSACHUSETTS ELECTRIC CO,MA,https://www.nationalgridus.com/media/pdfs/billing-payments/tariffs/mae/meco_delivery.pdf,Rate document,Opened,commission,Massachusetts DPU rates and tariffs,,2026-12-28
-13206,NANTUCKET ELECTRIC CO,NY,http://www.nationalgridus.com/masselectric/home/rates/4_lowincome.asp,Rate page,Opened,commission,New York PSC electronic tariffs,,2026-12-28
+13206,NANTUCKET ELECTRIC CO,MA,https://www.nationalgridus.com/media/pdfs/billing-payments/tariffs/mae/meco_delivery.pdf,Commission-filed tariff,,commission,Massachusetts DPU rates and tariffs,,2026-12-28
 13511,NEW YORK STATE ELEC & GAS CORP,NY,https://www.nyseg.com/account/understandyourbill/electricpricing/psc__120,Commission-filed tariff,Found by search,commission,New York PSC electronic tariffs,,2026-12-28
 13573,NIAGARA MOHAWK POWER CORP.,NY,https://ets.dps.ny.gov/ets_web/search/showPDF.cfm?M%3AIS%20%3B%2A%29LOUNWD%5CJ%5E8%2B%22%2B5%2F0MD%2F0%28%231N%26Q%5C%5FVU2R%2AK%3AR%5CA%5B%2A2H%22N%5EAISF%20XNY%0A%27N7JEJK%5F%2CB%40%20%20%0A,Rate page,Opened,commission,New York PSC electronic tariffs,,2026-12-28
 14154,ORANGE & ROCKLAND UTILS INC,NY,https://www.oru.com/en/our-energy-future/electric-vehicles/new-york/residential-ev-drivers/rate-options-for-charging-at-home,Rate page,Opened,commission,New York PSC electronic tariffs,,2026-12-28
@@ -420,9 +420,9 @@ eia_id,utility_name,state,rate_document_url,document_type,link_check,rate_author
 19229,TRUCKEE DONNER P U D,CA,https://www.tdpud.org/electric-rates,Rate page,Opened,board,City council or utility board,,2026-12-28
 19281,TURLOCK IRRIGATION DISTRICT,CA,https://www.tid.org/wp-content/uploads/2024/10/DE-Rate-Tariff-Effective-2025.pdf,Rate document,Opened,board,City council or utility board,,2026-12-28
 207,ALAMEDA MUNICIPAL POWER,CA,,,,board,City council or utility board,,2026-12-28
-2507,CITY OF BURBANK WATER AND POWER,CA,,,,board,City council or utility board,,2026-12-28
+2507,CITY OF BURBANK WATER AND POWER,CA,https://burbankwaterandpower.com/approved-rates,Rate page,Found by search,board,City council or utility board,,2026-12-28
 4003,CITY OF COLTON - (CA),CA,,,,board,City council or utility board,,2026-12-28
-57483,LIBERTY UTILITIES,NH,,,,commission,New Hampshire PUC electric rates,,2026-12-28
+57483,LIBERTY UTILITIES,CA,https://california.libertyutilities.com/uploads/CalPeco%20Tariffs/Schedule%20No%20D-1.pdf,Commission-filed tariff,Found by search,commission,California PUC electric rates,,2026-12-28
 590,CITY OF ANAHEIM - (CA),CA,https://www.anaheim.gov/DocumentCenter/View/25947/Developmental-Schedule-D-TOU-2-050119,Rate page,Site blocks automated checks,board,City council or utility board,,2026-12-28
 61432,CENTRAL COAST COMMUNITY ENERGY,CA,https://3cenergy.org/wp-content/uploads/2026/04/PGE-Residential-Website-Rate-Sheet-2026.02.15_with3Cflex.pdf,Rate document,Opened,board,City council or utility board,,2026-12-28
 7294,CITY OF GLENDALE - (CA),CA,http://www.glendalewaterandpower.com/rates/electric_residential.aspx,Rate page,Site blocks automated checks,board,City council or utility board,,2026-12-28
@@ -621,7 +621,7 @@ eia_id,utility_name,state,rate_document_url,document_type,link_check,rate_author
 11222,LOUDON UTILITIES BOARD,TN,https://www.loudonutilities.org/service___rates/residential_rates.php,Rate page,Opened,tva,"Local board, under TVA wholesale terms",,2026-12-28
 11789,MARYVILLE UTILITIES,TN,http://www.maryvillegov.com/uploads/8/2/6/7/8267180/electric_rates.pdf,Rate document,Site blocks automated checks,tva,"Local board, under TVA wholesale terms",,2026-12-28
 12293,CITY OF MEMPHIS - (TN),TN,https://www.mlgw.com/images/content/files/pdf_rates/RS%20Jan26.pdf,Rate document,Opened,tva,"Local board, under TVA wholesale terms",,2026-12-28
-12330,MERIWETHER LEWIS ELECTRIC COOP,TN,,,,tva,"Local board, under TVA wholesale terms",,2026-12-28
+12330,MERIWETHER LEWIS ELECTRIC COOP,TN,https://mlec.com/wp-content/uploads/2026/05/May-2026-Rate-Sched.pdf,Rate document,Opened,tva,"Local board, under TVA wholesale terms",,2026-12-28
 12470,MIDDLE TENNESSEE E M C,TN,https://mte.com/sites/default/files/Documents/Finance/MTE_Rate_Schedule.pdf,Rate document,Opened,tva,"Local board, under TVA wholesale terms",,2026-12-28
 12988,CITY OF MORRISTOWN - (TN),TN,,,,tva,"Local board, under TVA wholesale terms",,2026-12-28
 13027,"MOUNTAIN ELECTRIC COOP, INC",TN,http://www.mountainelectric.com/rate-schedule/,Rate page,Opened,tva,"Local board, under TVA wholesale terms",,2026-12-28
@@ -704,7 +704,7 @@ eia_id,utility_name,state,rate_document_url,document_type,link_check,rate_author
 13441,NEW HAMPSHIRE ELEC COOP INC,NH,https://www.nhec.com/wp-content/uploads/2026/06/Schedule_of_Rates_202608.pdf,Rate document,Opened,board,Co-op board,,2026-12-28
 15472,PUBLIC SERVICE CO OF NH,NH,https://www.eversource.com/docs/default-source/rates-tariffs/electric-delivery-service-tariff-nh.pdf?sfvrsn=b0faa55d_38,Rate document,Opened,commission,New Hampshire PUC electric rates,,2026-12-28
 24590,UNITIL ENERGY SYSTEMS,NH,https://unitil.com/sites/default/files/2024-01/NH-Residential-Electric-Rates.pdf,Rate document,Site blocks automated checks,commission,New Hampshire PUC electric rates,,2026-12-28
-26510,LIBERTY UTILITIES (GRANITE STATE ELECTRI,NH,http://www.libertyutilities.com/east/electricity/my_account/documents/rates_tariff.pdf,Rate document,Opened,commission,New Hampshire PUC electric rates,,2026-12-28
+26510,LIBERTY UTILITIES (GRANITE STATE ELECTRI,NH,https://new-hampshire.libertyutilities.com/bow/residential/rates-and-tariffs/electrical.html,Rate page,Opened,commission,New Hampshire PUC electric rates,,2026-12-28
 6374,FITCHBURG GAS & ELEC LIGHT CO,MA,,,,commission,Massachusetts DPU rates and tariffs,,2026-12-28
 19791,"VERMONT ELECTRIC COOPERATIVE, INC",VT,https://vermontelectric.coop/rates-and-tariffs,Rate page,Opened,commission,Vermont PUC electric,,2026-12-28
 20151,WASHINGTON ELECTRIC COOP - (VT),VT,https://www.washingtonelectric.coop/wp-content/uploads/2025/01/COMPARISON-OF-CURRENT-AND-PROPOSED-RATES-January-1-2025.pdf,Rate document,Opened,commission,Vermont PUC electric,,2026-12-28
@@ -785,7 +785,7 @@ eia_id,utility_name,state,rate_document_url,document_type,link_check,rate_author
 7222,CITY OF GILLETTE - (WY),WY,http://www.gillettewy.gov/Modules/ShowDocument.aspx?documentid=430,Rate page,Site blocks automated checks,board,City council or utility board,,2026-12-28
 8566,HIGH PLAINS POWER INC,WY,https://www.highplainspower.org/sites/default/files/Rules_Regs/High%20Plains%20Power%20-%20Rate%20Tariff_0.pdf,Rate document,Opened,commission,Wyoming PSC utility tariffs,,2026-12-28
 10539,"LA PLATA ELECTRIC ASSN, INC",CO,https://lpea.coop/rates,Rate page,Opened,board,Co-op board,,2026-12-28
-11187,CITY OF LONGMONT,CO,,,,board,City council or utility board,,2026-12-28
+11187,CITY OF LONGMONT,CO,https://longmontcolorado.gov/longmont-power-communications/rates-and-fees/residential-rates/,Rate page,Opened,board,City council or utility board,,2026-12-28
 11256,CITY OF LOVELAND - (CO),CO,http://www.cityofloveland.org/modules/showdocument.aspx?documentid=18009,Rate page,Site blocks automated checks,board,City council or utility board,,2026-12-28
 13050,"MOUNTAIN PARKS ELECTRIC, INC",CO,https://www.mpei.com/rates,Rate page,Opened,board,Co-op board,,2026-12-28
 13058,"MOUNTAIN VIEW ELEC ASSN, INC",CO,http://www.mvea.coop/residence/electric-rates/,Rate page,Site blocks automated checks,board,Co-op board,,2026-12-28

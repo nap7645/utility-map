@@ -280,8 +280,9 @@ let matchStats = {matched:0, total:0, unmatchedPayload:[]};
 
 /* same-name polygons in another state that must NOT take the matched utility's programs
    (found by scripts/audit.py A4): 11788 Consumers Energy (IA co-op) vs Consumers Energy Co (MI);
-   3726 Clay Electric Coop (IL) vs Clay Electric Cooperative (FL) */
-const JOIN_EXCLUDE = new Set(['11788','3726']);
+   3726 Clay Electric Coop (IL) vs Clay Electric Cooperative (FL)
+   57483 Liberty Utilities CalPeco (CA) vs Liberty's New Hampshire utility */
+const JOIN_EXCLUDE = new Set(['11788','3726','57483']);
 function progsFor(p){
   if(JOIN_EXCLUDE.has(String(p.ID))) return null;
   const u = DATA.utilities[norm(p.NAME)];
@@ -586,6 +587,8 @@ function ratebookHTML(p, u, t, rule, dg){
   const ex=u?u.programs.filter(x=>x.cat==='Export-Comp' && !isClosed(x) && segRe().test(x.seg||'')):[];
   add('DG tariff', ex.slice(0,4).map(x=>{ const v=okUrl(x.url); return v?lnk(v, clip(x.n,60)):esc(clip(x.n,60)); }).join('<br>') || (d&&okUrl(d.source_url)?lnk(okUrl(d.source_url),'Utility DG rule'):'<span class="na">No link on file</span>'));
   if(rule && rule.binds){ add('State rule', okUrl(rule.r.source_url)?lnk(okUrl(rule.r.source_url), clip(rule.r.rule_citation,80)||'Commission rule'):''); add('Regulator', esc(clip(rule.r.jurisdiction_body,70))); }
+  const ms=(PANE.ms||{})[String(p.ID)];
+  if(ms) add('States served', ms.map(x=>`${x[0]} ${x[1]}%`).join(', ')+`<div class="pc-names">Rules shown are for ${esc(s)}. Other states may differ.</div>`);
   add('Incentive list', lnk('https://programs.dsireusa.org/system/program/'+String(s||'').toLowerCase(), `DSIRE: ${s}`));
   return h+`<table class="lk">${rows.join('')}</table></div>`;
 }
@@ -606,7 +609,7 @@ function billHTML(p){
   h+=`<table class="lk bl">${R.map(r=>`<tr><th><i style="background:${r[3]}"></i>${r[0]}</th><td><b>$${r[1].toFixed(0)}</b><span>${esc(r[2])}</span></td></tr>`).join('')}</table>`;
   if(b.e!=null && t>b.b*1.03) h+=`<div class="pc-foot">The current schedule adds up to more than the 2025 average, so rates have likely risen since.</div>`;
   const q=(PANE.sus||{})[String(p.ID)];
-  if(q) h+=`<div class="pc-foot">Check the linked document: homes paid about ${q[0]}¢/kWh for energy, but the schedule stored here shows ${q[1]===q[2]?q[1]:q[1]+'–'+q[2]}¢. It may be ${q[0]>q[2]?'delivery only or outdated':'double-counting a charge'}.</div>`;
+  if(q) h+=`<div class="pc-foot">${q[3]?`The schedule stored below is not the full price (${esc(q[3])}). Homes paid about ${q[0]}¢/kWh for energy in 2025.`:`Check the linked document: homes paid about ${q[0]}¢/kWh for energy, but the schedule stored below shows ${q[1]===q[2]?q[1]:q[1]+'–'+q[2]}¢.`}</div>`;
   return h+`<div class="pc-foot">${(PANE.rm||{})[String(p.ID)]!=null?'Average of all Texas retailers':'This utility’s home customers'}, 2025 (EIA-861).</div></div>`;
 }
 
@@ -905,7 +908,7 @@ async function load(){
         offset += feats.length;
       }
     }
-    const STATE_FIX = {'20404':'TX','3278':'TX','56146':'CO','219':'AK'};   // HIFLD STATE = HQ state
+    const STATE_FIX = {'20404':'TX','3278':'TX','56146':'CO','219':'AK','3461':'WY','10331':'TN','13206':'MA'};   // HIFLD STATE = HQ state
     all.forEach(f=>{ const s=STATE_FIX[f.properties.ID]; if(s) f.properties.STATE=s; });
     allFeatures = all;
     window.BOUNDARY_SOURCE = source;

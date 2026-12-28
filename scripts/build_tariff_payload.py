@@ -19,9 +19,10 @@ import re as _re
 per["_key"] = per.urdb_label.where(per.urdb_label != "", per.eia_id + "|" + per.rate_schedule)
 t["_key"] = t.urdb_label.where(t.urdb_label != "", t.eia_id + "|" + t.rate_schedule)
 PG = {k: g for k, g in per.groupby("_key")}
+TOP = {k: max((float(x) for x in g.energy_usd_per_kwh if x), default=0) for k, g in PG.items()}  # same name twice = delivery-only and full price: list the full one
 for eid, g in t.groupby("eia_id"):
-    g = g.assign(_o=(g.sector != "Residential").astype(int) * 4 + (g.is_default != "Yes").astype(int) * 2
-                 + (~g.rate_type.str.contains("TOU|EV")).astype(int)).sort_values(["_o", "rate_schedule"])
+    g = g.assign(_p=-g._key.map(TOP).fillna(0), _o=(g.sector != "Residential").astype(int) * 4 + (g.is_default != "Yes").astype(int) * 2
+                 + (~g.rate_type.str.contains("TOU|EV")).astype(int)).sort_values(["_o", "rate_schedule", "_p"])
     scheds, stems = [], set()
     for _, r in g.iterrows():
         if len(scheds) >= 8: break

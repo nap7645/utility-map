@@ -88,8 +88,9 @@ def main():
     # Fixed charge, best source first: current tariff file, charge read from the rate page, then a dated URDB schedule (2018 or later)
     rs = {r["eia_id"]: r for r in rd("data/processed/res_schedule.csv")}
     fsrc = {k: ("tariff", "") for k in fx}
+    day = {t["eia_id"] for t in rd("data/processed/tariffs_merged.csv") if t["sector"] == "Residential" and t["fixed_units"] == "$/day" and t["method"] == "URDB"}
     for r in rd("data/processed/res_charge_read.csv"):
-        if r["eia_id"] not in fx: fx[r["eia_id"]] = float(r["fixed_usd_month"]); fsrc[r["eia_id"]] = ("page", r["document_year"])
+        if r["eia_id"] not in fx or r["eia_id"] in day: fx[r["eia_id"]] = float(r["fixed_usd_month"]); fsrc[r["eia_id"]] = ("page", r["document_year"])
     for k, r in rs.items():
         if k not in fx and r["fixed"] and r["effective"] >= "2018":
             v = float(r["fixed"]) * (30.4 if "day" in r["fixed_units"] else 1)
@@ -136,15 +137,22 @@ def main():
         for k in ("12390", "14711", "14716", "20387"): bill(k, *agg["66101"])
     for k in rm: bill(k, *tx)
     # Audit: the first residential schedule on file against what homes actually paid in 2025
-    sus, seen = {}, set()
+    part = {r["eia_id"]: r["note"] for r in rd("data/processed/schedule_fixes.csv") if r["op"] == "partial"}
+    sus = {}
     for i, u in json.load(open(P("docs/data/tariffs.json"))).items():
         t = next((x for x in u.get("t", []) if x["s"] == "R"), None)
         if not t or t["lo"] is None or i not in bl or i in rm: continue
         fc = (t["fx"] or 0) * (30.4 if t["fu"] == "$/day" else 1)
-        paid = (bl[i]["b"] - (fc if fc < bl[i]["b"] * .5 else fx.get(i, med))) / bl[i]["u"] * 100
-        if paid > t["hi"] * 160 or paid < t["lo"] * 75: sus[i] = [round(paid, 1), round(t["lo"] * 100, 1), round(t["hi"] * 100, 1)]
-    print("schedule price does not match bills:", len(sus))
+        paid = (bl[i]["b"] - (fc if 0 < fc < bl[i]["b"] * .5 else fx.get(i, med))) / bl[i]["u"] * 100
+        if paid > t["hi"] * 160 or paid < t["lo"] * 75: sus[i] = [round(paid, 1), round(t["lo"] * 100, 1), round(t["hi"] * 100, 1), part.get(i, "")]
+    print("schedule price does not match bills:", len(sus), "explained", sum(bool(v[3]) for v in sus.values()), [k for k, v in sus.items() if not v[3]])
     ids = {r["eia_id"] for r in rd("data/processed/presence.csv")}; bl = {k: v for k, v in bl.items() if k in ids}
+    # Utilities serving more than one state: share of customers, largest first (EIA-861)
+    sc = {}
+    for r in list(openpyxl.load_workbook(P("data/raw/eia861/Sales_Ult_Cust_2025.xlsx"), read_only=True).worksheets[0].iter_rows(values_only=True))[3:]:
+        if r and r[1] is not None and r[4] in ("Bundled", "Delivery"): d = sc.setdefault(str(r[1]), {}); d[r[6]] = d.get(r[6], 0) + f(r[11])
+    ms = {k: [[s, round(100 * v / sum(d.values()))] for s, v in sorted(d.items(), key=lambda x: -x[1]) if v / sum(d.values()) >= .01] for k, d in sc.items() if len(d) > 1 and sum(d.values()) and k in ids}
+    ms = {k: v for k, v in ms.items() if len(v) > 1}
     cm = {r["state"]: [r["name"], r["url"]] for r in rd("data/processed/commission_links.csv")}
     rdoc = {r["eia_id"]: [r["rate_document_url"], r["document_type"], r["link_check"], r["rate_authority"], r["authority_name"], r["commission_document_url"]] for r in rd("data/processed/rate_document.csv")}
     print("bills", len(bl), "with fixed", sum("f" in v for v in bl.values()), "supply/delivery", sum("d" in v for v in bl.values()), "itemized", sum("e" in v for v in bl.values()), "rate documents", sum(bool(v[0]) for v in rdoc.values()))
@@ -152,7 +160,7 @@ def main():
     for r in rd("data/processed/rebates.csv"):
         rb.setdefault(r["eia_id"], []).append({"n": r["program_name"], "cat": "Rebate", "struct": "upfront rebate", "val": r["incentive_value"], "seg": r["customer_segment"],
                                                "status": r["program_status"], "end": r["valid_through"], "url": r["source_url"], "tier": r["tier"], "tech": [r["technology"]]})
-    json.dump({"rb": rb, "ev": ev, "rv": rv, "rm": rm, "sus": sus, "bl": bl, "cm": cm, "doc": rdoc, "dg": dg, "st": st, "hc": hc, "dr": dr, "tou": sp}, open(P("docs/data/pane.json"), "w"), separators=(",", ":"))
+    json.dump({"rb": rb, "ev": ev, "rv": rv, "rm": rm, "sus": sus, "bl": bl, "cm": cm, "ms": ms, "doc": rdoc, "dg": dg, "st": st, "hc": hc, "dr": dr, "tou": sp}, open(P("docs/data/pane.json"), "w"), separators=(",", ":"))
     print("dg", len(dg), "states", len(st), "hc", len(hc), "dr", len(dr), "tou", len(sp), "KB", os.path.getsize(P("docs/data/pane.json")) // 1024)
 if __name__ == "__main__":
     main()

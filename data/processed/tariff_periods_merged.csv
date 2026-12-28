@@ -1464,24 +1464,6 @@ urdb_label,eia_id,rate_schedule,day_type,months,hours,period,tier,tier_max_kwh,e
 678818702f3fded9c103dfce,27058,Residential Time-of-Day,weekday,Jan-Dec,13-21,1,0,,0.145
 678818702f3fded9c103dfce,27058,Residential Time-of-Day,weekend,Jan-Dec,"00-13,21-24",0,0,,0.05664
 678818702f3fded9c103dfce,27058,Residential Time-of-Day,weekend,Jan-Dec,13-21,1,0,,0.145
-67895519dad1879587025db9,14006,Residential Time-of-Day  Ohio Power Rate Zone (RS-TOD),weekday,Jan-Dec,"00-07,21-24",0,0,2000.0,0.087313
-67895519dad1879587025db9,14006,Residential Time-of-Day  Ohio Power Rate Zone (RS-TOD),weekday,Jan-Dec,"00-07,21-24",0,1,15000.0,0.086852
-67895519dad1879587025db9,14006,Residential Time-of-Day  Ohio Power Rate Zone (RS-TOD),weekday,Jan-Dec,"00-07,21-24",0,2,,0.081842
-67895519dad1879587025db9,14006,Residential Time-of-Day  Ohio Power Rate Zone (RS-TOD),weekday,Jan-Dec,07-21,1,0,2000.0,0.087313
-67895519dad1879587025db9,14006,Residential Time-of-Day  Ohio Power Rate Zone (RS-TOD),weekday,Jan-Dec,07-21,1,1,15000.0,0.086852
-67895519dad1879587025db9,14006,Residential Time-of-Day  Ohio Power Rate Zone (RS-TOD),weekday,Jan-Dec,07-21,1,2,,0.081842
-67895519dad1879587025db9,14006,Residential Time-of-Day  Ohio Power Rate Zone (RS-TOD),weekend,Jan-Dec,00-24,0,0,2000.0,0.087313
-67895519dad1879587025db9,14006,Residential Time-of-Day  Ohio Power Rate Zone (RS-TOD),weekend,Jan-Dec,00-24,0,1,15000.0,0.086852
-67895519dad1879587025db9,14006,Residential Time-of-Day  Ohio Power Rate Zone (RS-TOD),weekend,Jan-Dec,00-24,0,2,,0.081842
-67895524dad1879587025dba,14006,Residential Time-of-Day Bundled Ohio Power Rate Zone (RS-TOD),weekday,Jan-Dec,"00-07,21-24",0,0,2000.0,0.186812
-67895524dad1879587025dba,14006,Residential Time-of-Day Bundled Ohio Power Rate Zone (RS-TOD),weekday,Jan-Dec,"00-07,21-24",0,1,15000.0,0.186312
-67895524dad1879587025dba,14006,Residential Time-of-Day Bundled Ohio Power Rate Zone (RS-TOD),weekday,Jan-Dec,"00-07,21-24",0,2,,0.185712
-67895524dad1879587025dba,14006,Residential Time-of-Day Bundled Ohio Power Rate Zone (RS-TOD),weekday,Jan-Dec,07-21,1,0,2000.0,0.148613
-67895524dad1879587025dba,14006,Residential Time-of-Day Bundled Ohio Power Rate Zone (RS-TOD),weekday,Jan-Dec,07-21,1,1,15000.0,0.148152
-67895524dad1879587025dba,14006,Residential Time-of-Day Bundled Ohio Power Rate Zone (RS-TOD),weekday,Jan-Dec,07-21,1,2,,0.147592
-67895524dad1879587025dba,14006,Residential Time-of-Day Bundled Ohio Power Rate Zone (RS-TOD),weekend,Jan-Dec,00-24,0,0,2000.0,0.186812
-67895524dad1879587025dba,14006,Residential Time-of-Day Bundled Ohio Power Rate Zone (RS-TOD),weekend,Jan-Dec,00-24,0,1,15000.0,0.186312
-67895524dad1879587025dba,14006,Residential Time-of-Day Bundled Ohio Power Rate Zone (RS-TOD),weekend,Jan-Dec,00-24,0,2,,0.185712
 678a96f74e8070d5b9070eac,14170,TARIFF R-14 RESIDENTIAL SERVICE,weekday,"Jan-Apr,Oct-Dec",00-24,0,0,4000.0,0.1351
 678a96f74e8070d5b9070eac,14170,TARIFF R-14 RESIDENTIAL SERVICE,weekday,"Jan-Apr,Oct-Dec",00-24,0,1,5000.0,0.1531
 678a96f74e8070d5b9070eac,14170,TARIFF R-14 RESIDENTIAL SERVICE,weekday,"Jan-Apr,Oct-Dec",00-24,0,2,,0.1762
@@ -2864,18 +2846,18 @@ urdb_label,eia_id,rate_schedule,day_type,months,hours,period,tier,tier_max_kwh,e
 67cf248baa1f1563900cc9fc,15500,317 (Residential Time of Use with Peak Time Rebate Pilot) - Three Phase CLOSED RATE,weekend,Jan-Dec,00-24,0,0,,0.137231
 67cf32f6ef8f02942e0586bd,11804,R-1 Residential,weekday,Jan-Dec,00-24,0,0,,0.28678
 67cf32f6ef8f02942e0586bd,11804,R-1 Residential,weekend,Jan-Dec,00-24,0,0,,0.28678
-67cf3302ef8f02942e0586be,11804,R-1 Residential,weekday,Jan-Dec,00-24,0,0,,0.4335
-67cf3302ef8f02942e0586be,11804,R-1 Residential,weekend,Jan-Dec,00-24,0,0,,0.4335
-67d07990afd8b668700d5fe0,11804,R-1 Residential Farm Discount,weekday,Jan-Dec,00-24,0,0,,0.40482
-67d07990afd8b668700d5fe0,11804,R-1 Residential Farm Discount,weekend,Jan-Dec,00-24,0,0,,0.40482
+67cf3302ef8f02942e0586be,11804,R-1 Residential,weekday,Jan-Dec,00-24,0,0,,0.28678
+67cf3302ef8f02942e0586be,11804,R-1 Residential,weekend,Jan-Dec,00-24,0,0,,0.28678
+67d07990afd8b668700d5fe0,11804,R-1 Residential Farm Discount,weekday,Jan-Dec,00-24,0,0,,0.2581
+67d07990afd8b668700d5fe0,11804,R-1 Residential Farm Discount,weekend,Jan-Dec,00-24,0,0,,0.2581
 67d0799f4def754a900b5f80,11804,R-1 Residential Farm Discount,weekday,Jan-Dec,00-24,0,0,,0.2581
 67d0799f4def754a900b5f80,11804,R-1 Residential Farm Discount,weekend,Jan-Dec,00-24,0,0,,0.2581
 67d07ac99d631c417b008f8e,11804,R-2 Low Income Residential,weekday,Jan-Dec,00-24,0,0,,0.1954
 67d07ac99d631c417b008f8e,11804,R-2 Low Income Residential,weekend,Jan-Dec,00-24,0,0,,0.1954
-67d07ad02b8d58ceef0aa0ec,11804,R-2 Low Income Residential,weekday,Jan-Dec,00-24,0,0,,0.34212
-67d07ad02b8d58ceef0aa0ec,11804,R-2 Low Income Residential,weekend,Jan-Dec,00-24,0,0,,0.34212
-67d08acd4da8561ef604218b,11804,R-2 Low Income Residential Farm Discount,weekday,Jan-Dec,00-24,0,0,,0.40482
-67d08acd4da8561ef604218b,11804,R-2 Low Income Residential Farm Discount,weekend,Jan-Dec,00-24,0,0,,0.40482
+67d07ad02b8d58ceef0aa0ec,11804,R-2 Low Income Residential,weekday,Jan-Dec,00-24,0,0,,0.1954
+67d07ad02b8d58ceef0aa0ec,11804,R-2 Low Income Residential,weekend,Jan-Dec,00-24,0,0,,0.1954
+67d08acd4da8561ef604218b,11804,R-2 Low Income Residential Farm Discount,weekday,Jan-Dec,00-24,0,0,,0.2581
+67d08acd4da8561ef604218b,11804,R-2 Low Income Residential Farm Discount,weekend,Jan-Dec,00-24,0,0,,0.2581
 67d08b29fe5599953b01e15f,11804,R-2 Low Income Residential Farm Discount,weekday,Jan-Dec,00-24,0,0,,0.2581
 67d08b29fe5599953b01e15f,11804,R-2 Low Income Residential Farm Discount,weekend,Jan-Dec,00-24,0,0,,0.2581
 67d0b140ad6db765a70b0a5c,11804,G-3 Time of Use SEMA Load Zone,weekday,Jan-Dec,"00-08,21-24",0,0,,0.00815
@@ -3000,15 +2982,13 @@ urdb_label,eia_id,rate_schedule,day_type,months,hours,period,tier,tier_max_kwh,e
 67d32ef101a5695e260d9a10,55937,Large General Service Time of Day (Primary),weekday,"Jan-Apr,Nov-Dec","06-10,18-22",1,0,,0.49474
 67d32ef101a5695e260d9a10,55937,Large General Service Time of Day (Primary),weekday,May-Oct,13-21,2,0,,0.50412
 67d32ef101a5695e260d9a10,55937,Large General Service Time of Day (Primary),weekend,Jan-Dec,00-24,0,0,,0.49394
-67d3314ca79c57135b0f1edf,10171,Residential Service,weekday,Jan-Dec,00-24,0,0,,0.21771
-67d3314ca79c57135b0f1edf,10171,Residential Service,weekend,Jan-Dec,00-24,0,0,,0.21771
-67d33215d5858da7d106f834,10171,Residential Time-of-Day Energy Service,weekday,"Jan-Mar,Nov-Dec","00-06,10-18,22-24",0,0,,0.17732
-67d33215d5858da7d106f834,10171,Residential Time-of-Day Energy Service,weekday,Apr-Oct,"00-13,17-24",0,0,,0.17732
-67d33215d5858da7d106f834,10171,Residential Time-of-Day Energy Service,weekday,"Jan-Mar,Nov-Dec","06-10,18-22",1,0,,0.36891
-67d33215d5858da7d106f834,10171,Residential Time-of-Day Energy Service,weekday,Apr-Oct,13-17,1,0,,0.36891
-67d33215d5858da7d106f834,10171,Residential Time-of-Day Energy Service,weekend,Jan-Dec,00-24,0,0,,0.17732
-67d3330ea79c57135b0f1ee0,10171,Residential Time-of-Day Demand Service,weekday,Jan-Dec,00-24,0,0,,0.12203
-67d3330ea79c57135b0f1ee0,10171,Residential Time-of-Day Demand Service,weekend,Jan-Dec,00-24,0,0,,0.12203
+67d3314ca79c57135b0f1edf,10171,Residential Service,weekday,Jan-Dec,00-24,0,0,,0.11396
+67d3314ca79c57135b0f1edf,10171,Residential Service,weekend,Jan-Dec,00-24,0,0,,0.11396
+67d33215d5858da7d106f834,10171,Residential Time-of-Day Energy Service,weekday,"Jan-Mar,Nov-Dec","00-06,10-18,22-24",0,0,,0.07811
+67d33215d5858da7d106f834,10171,Residential Time-of-Day Energy Service,weekday,Apr-Oct,"00-13,17-24",0,0,,0.07811
+67d33215d5858da7d106f834,10171,Residential Time-of-Day Energy Service,weekday,"Jan-Mar,Nov-Dec","06-10,18-22",1,0,,0.2404
+67d33215d5858da7d106f834,10171,Residential Time-of-Day Energy Service,weekday,Apr-Oct,13-17,1,0,,0.2404
+67d33215d5858da7d106f834,10171,Residential Time-of-Day Energy Service,weekend,Jan-Dec,00-24,0,0,,0.07811
 67d333c601a5695e260d9a11,10171,General Service (Single Phase),weekday,Jan-Dec,00-24,0,0,,0.25356
 67d333c601a5695e260d9a11,10171,General Service (Single Phase),weekend,Jan-Dec,00-24,0,0,,0.25356
 67d333cea90eee80f50b480c,10171,General Service (Three Phase),weekday,Jan-Dec,00-24,0,0,,0.25356
@@ -3045,30 +3025,18 @@ urdb_label,eia_id,rate_schedule,day_type,months,hours,period,tier,tier_max_kwh,e
 67d48696d5858da7d106f83a,5078,Residential-TOU - Closed,weekend,May-Oct,15-20,0,0,,0.173889
 67d48696d5858da7d106f83a,5078,Residential-TOU - Closed,weekend,"Jan-Apr,Nov-Dec","00-06,08-15,20-24",1,0,,0.080505
 67d48696d5858da7d106f83a,5078,Residential-TOU - Closed,weekend,May-Oct,"00-15,20-24",1,0,,0.080505
-67dd7292069257de390719cb,13998,RS (Residential Service),weekday,"Jan-May,Sep-Dec",00-24,0,0,2000.0,0.065528
-67dd7292069257de390719cb,13998,RS (Residential Service),weekday,"Jan-May,Sep-Dec",00-24,0,1,15000.0,0.065068
-67dd7292069257de390719cb,13998,RS (Residential Service),weekday,"Jan-May,Sep-Dec",00-24,0,2,,0.064508
-67dd7292069257de390719cb,13998,RS (Residential Service),weekday,Jun-Aug,00-24,1,0,2000.0,0.065528
-67dd7292069257de390719cb,13998,RS (Residential Service),weekday,Jun-Aug,00-24,1,1,15000.0,0.065068
-67dd7292069257de390719cb,13998,RS (Residential Service),weekday,Jun-Aug,00-24,1,2,,0.064508
-67dd7292069257de390719cb,13998,RS (Residential Service),weekend,"Jan-May,Sep-Dec",00-24,0,0,2000.0,0.065528
-67dd7292069257de390719cb,13998,RS (Residential Service),weekend,"Jan-May,Sep-Dec",00-24,0,1,15000.0,0.065068
-67dd7292069257de390719cb,13998,RS (Residential Service),weekend,"Jan-May,Sep-Dec",00-24,0,2,,0.064508
-67dd7292069257de390719cb,13998,RS (Residential Service),weekend,Jun-Aug,00-24,1,0,2000.0,0.065528
-67dd7292069257de390719cb,13998,RS (Residential Service),weekend,Jun-Aug,00-24,1,1,15000.0,0.065068
-67dd7292069257de390719cb,13998,RS (Residential Service),weekend,Jun-Aug,00-24,1,2,,0.064508
-67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekday,"Jan-May,Sep-Dec",00-24,0,0,2000.0,0.25903
-67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekday,"Jan-May,Sep-Dec",00-24,0,1,15000.0,0.25857
-67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekday,"Jan-May,Sep-Dec",00-24,0,2,,0.25801
-67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekday,Jun-Aug,00-24,1,0,2000.0,0.24687
-67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekday,Jun-Aug,00-24,1,1,15000.0,0.24641
-67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekday,Jun-Aug,00-24,1,2,,0.24585
-67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekend,"Jan-May,Sep-Dec",00-24,0,0,2000.0,0.25903
-67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekend,"Jan-May,Sep-Dec",00-24,0,1,15000.0,0.25857
-67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekend,"Jan-May,Sep-Dec",00-24,0,2,,0.25801
-67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekend,Jun-Aug,00-24,1,0,2000.0,0.24687
-67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekend,Jun-Aug,00-24,1,1,15000.0,0.24641
-67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekend,Jun-Aug,00-24,1,2,,0.24585
+67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekday,"Jan-May,Sep-Dec",00-24,0,0,2000.0,0.1965
+67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekday,"Jan-May,Sep-Dec",00-24,0,1,15000.0,0.1965
+67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekday,"Jan-May,Sep-Dec",00-24,0,2,,0.1965
+67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekday,Jun-Aug,00-24,1,0,2000.0,0.1965
+67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekday,Jun-Aug,00-24,1,1,15000.0,0.1965
+67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekday,Jun-Aug,00-24,1,2,,0.1965
+67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekend,"Jan-May,Sep-Dec",00-24,0,0,2000.0,0.1965
+67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekend,"Jan-May,Sep-Dec",00-24,0,1,15000.0,0.1965
+67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekend,"Jan-May,Sep-Dec",00-24,0,2,,0.1965
+67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekend,Jun-Aug,00-24,1,0,2000.0,0.1965
+67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekend,Jun-Aug,00-24,1,1,15000.0,0.1965
+67dd7335b7cf7ff74f0ad6aa,13998,RS (Residential Service),weekend,Jun-Aug,00-24,1,2,,0.1965
 68116cd9680c9290880f6548,17543,RESIDENTIAL GENERAL SERVICE SCHEDULE RG-25,weekday,Jan-Dec,00-24,0,0,,0.11561
 68116cd9680c9290880f6548,17543,RESIDENTIAL GENERAL SERVICE SCHEDULE RG-25,weekend,Jan-Dec,00-24,0,0,,0.11561
 681172388467f7f9150bffbd,17543,RESIDENTIAL TIME-OF-USE RATE SCHEDULE RT-25,weekday,"Jan-Mar,Nov-Dec","00-06,09-24",0,0,,0.11561
@@ -3171,27 +3139,20 @@ urdb_label,eia_id,rate_schedule,day_type,months,hours,period,tier,tier_max_kwh,e
 6840c055d0a70ed56909e65c,13640,"Schedule R1-EV, Residential Electric Vehicle",weekday,Jan-Dec,06-23,1,0,,0.11894
 6840c055d0a70ed56909e65c,13640,"Schedule R1-EV, Residential Electric Vehicle",weekend,Jan-Dec,"00-06,23-24",0,0,,0.0652
 6840c055d0a70ed56909e65c,13640,"Schedule R1-EV, Residential Electric Vehicle",weekend,Jan-Dec,06-23,1,0,,0.11894
-6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekday,"Jan-May,Oct-Dec",00-24,1,0,800.0,0.155351
-6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekday,"Jan-May,Oct-Dec",00-24,1,1,2000.0,0.164525
-6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekday,"Jan-May,Oct-Dec",00-24,1,2,,0.175134
-6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekday,Jun-Sep,00-24,0,0,800.0,0.167553
-6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekday,Jun-Sep,00-24,0,1,2000.0,0.188146
-6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekday,Jun-Sep,00-24,0,2,,0.211141
-6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekend,"Jan-May,Oct-Dec",00-24,1,0,800.0,0.155351
-6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekend,"Jan-May,Oct-Dec",00-24,1,1,2000.0,0.164525
-6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekend,"Jan-May,Oct-Dec",00-24,1,2,,0.175134
-6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekend,Jun-Sep,00-24,0,0,800.0,0.167553
-6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekend,Jun-Sep,00-24,0,1,2000.0,0.188146
-6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekend,Jun-Sep,00-24,0,2,,0.211141
-6850a31ac69a178c3c0287ff,9191,Schedule 3 - Master-Metered Mobile Home,weekday,Jan-Dec,00-24,0,0,,0.175577
-6850a31ac69a178c3c0287ff,9191,Schedule 3 - Master-Metered Mobile Home,weekend,Jan-Dec,00-24,0,0,,0.175577
-6850a401cb14479d0d08ed7c,9191,Schedule 5 - Residential Time-of-Day,weekday,"Jan-May,Oct-Dec","00-06,09-17,20-24",0,0,,0.153311
-6850a401cb14479d0d08ed7c,9191,Schedule 5 - Residential Time-of-Day,weekday,"Jan-May,Oct-Dec","06-09,17-20",1,0,,0.197067
-6850a401cb14479d0d08ed7c,9191,Schedule 5 - Residential Time-of-Day,weekday,Jun-Sep,"00-15,23-24",2,0,,0.12915
-6850a401cb14479d0d08ed7c,9191,Schedule 5 - Residential Time-of-Day,weekday,Jun-Sep,15-19,3,0,,0.192401
-6850a401cb14479d0d08ed7c,9191,Schedule 5 - Residential Time-of-Day,weekday,Jun-Sep,19-23,4,0,,0.318998
-6850a401cb14479d0d08ed7c,9191,Schedule 5 - Residential Time-of-Day,weekend,"Jan-May,Sep-Dec",00-24,0,0,,0.153311
-6850a401cb14479d0d08ed7c,9191,Schedule 5 - Residential Time-of-Day,weekend,Jun-Aug,00-24,2,0,,0.12915
+6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekday,"Jan-May,Oct-Dec",00-24,1,0,800.0,0.099851
+6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekday,"Jan-May,Oct-Dec",00-24,1,1,2000.0,0.109025
+6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekday,"Jan-May,Oct-Dec",00-24,1,2,,0.119634
+6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekday,Jun-Sep,00-24,0,0,800.0,0.112053
+6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekday,Jun-Sep,00-24,0,1,2000.0,0.132646
+6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekday,Jun-Sep,00-24,0,2,,0.155641
+6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekend,"Jan-May,Oct-Dec",00-24,1,0,800.0,0.099851
+6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekend,"Jan-May,Oct-Dec",00-24,1,1,2000.0,0.109025
+6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekend,"Jan-May,Oct-Dec",00-24,1,2,,0.119634
+6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekend,Jun-Sep,00-24,0,0,800.0,0.112053
+6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekend,Jun-Sep,00-24,0,1,2000.0,0.132646
+6850a2359670d5240a0049af,9191,Schedule 1 - Residential Service,weekend,Jun-Sep,00-24,0,2,,0.155641
+6850a31ac69a178c3c0287ff,9191,Schedule 3 - Master-Metered Mobile Home,weekday,Jan-Dec,00-24,0,0,,0.120077
+6850a31ac69a178c3c0287ff,9191,Schedule 3 - Master-Metered Mobile Home,weekend,Jan-Dec,00-24,0,0,,0.120077
 6850a4791325b9bbba08fb6c,9191,Schedule 5 - Residential Time-of-Day,weekday,"Jan-May,Oct-Dec","00-06,09-17,20-24",0,0,,0.097795
 6850a4791325b9bbba08fb6c,9191,Schedule 5 - Residential Time-of-Day,weekday,"Jan-May,Oct-Dec","06-09,17-20",1,0,,0.141566
 6850a4791325b9bbba08fb6c,9191,Schedule 5 - Residential Time-of-Day,weekday,Jun-Sep,"00-15,23-24",2,0,,0.073573
@@ -4880,13 +4841,13 @@ urdb_label,eia_id,rate_schedule,day_type,months,hours,period,tier,tier_max_kwh,e
 69376c6a4218530079095eac,15473,11B Water and Sewage Pumping TOU,weekday,Jun-Aug,"00-08,20-24",1,0,,0.0757
 69376c6a4218530079095eac,15473,11B Water and Sewage Pumping TOU,weekend,"Jan-May,Sep-Dec",00-24,3,0,,0.0757
 69376c6a4218530079095eac,15473,11B Water and Sewage Pumping TOU,weekend,Jun-Aug,00-24,1,0,,0.0757
-693922d1934ab414e30871cb,11249,RS - Residential Service,weekday,Jan-Dec,00-24,0,0,,0.10383
-693922d1934ab414e30871cb,11249,RS - Residential Service,weekend,Jan-Dec,00-24,0,0,,0.10383
-69392659e9e91cb48b093acc,11249,Residential Time-of-Day Energy Service,weekday,"Jan-Mar,Nov-Dec","00-06,10-18,22-24",0,0,,0.08353
-69392659e9e91cb48b093acc,11249,Residential Time-of-Day Energy Service,weekday,Apr-Oct,"00-13,17-24",0,0,,0.08353
-69392659e9e91cb48b093acc,11249,Residential Time-of-Day Energy Service,weekday,"Jan-Mar,Nov-Dec","06-10,18-22",1,0,,0.17979
-69392659e9e91cb48b093acc,11249,Residential Time-of-Day Energy Service,weekday,Apr-Oct,13-17,1,0,,0.17979
-69392659e9e91cb48b093acc,11249,Residential Time-of-Day Energy Service,weekend,Jan-Dec,00-24,0,0,,0.08353
+693922d1934ab414e30871cb,11249,RS - Residential Service,weekday,Jan-Dec,00-24,0,0,,0.11499
+693922d1934ab414e30871cb,11249,RS - Residential Service,weekend,Jan-Dec,00-24,0,0,,0.11499
+69392659e9e91cb48b093acc,11249,Residential Time-of-Day Energy Service,weekday,"Jan-Mar,Nov-Dec","00-06,10-18,22-24",0,0,,0.09312
+69392659e9e91cb48b093acc,11249,Residential Time-of-Day Energy Service,weekday,Apr-Oct,"00-13,17-24",0,0,,0.09312
+69392659e9e91cb48b093acc,11249,Residential Time-of-Day Energy Service,weekday,"Jan-Mar,Nov-Dec","06-10,18-22",1,0,,0.19307
+69392659e9e91cb48b093acc,11249,Residential Time-of-Day Energy Service,weekday,Apr-Oct,13-17,1,0,,0.19307
+69392659e9e91cb48b093acc,11249,Residential Time-of-Day Energy Service,weekend,Jan-Dec,00-24,0,0,,0.09312
 693926c9609159984e05d579,11249,Residential Time-of-Day Demand Service,weekday,Jan-Dec,00-24,0,0,,0.05575
 693926c9609159984e05d579,11249,Residential Time-of-Day Demand Service,weekend,Jan-Dec,00-24,0,0,,0.05575
 693927c9e9e91cb48b093acd,11249,GS - General Service Single Phase,weekday,Jan-Dec,00-24,0,0,,0.12128
@@ -9197,30 +9158,12 @@ urdb_label,eia_id,rate_schedule,day_type,months,hours,period,tier,tier_max_kwh,e
 69cad030a035e584860dc1a8,56697,DS-1 Residential Zone 2,weekend,"Jan-May,Oct-Dec",00-24,0,0,800.0,0.168397
 69cad030a035e584860dc1a8,56697,DS-1 Residential Zone 2,weekend,"Jan-May,Oct-Dec",00-24,0,1,,0.146947
 69cad030a035e584860dc1a8,56697,DS-1 Residential Zone 2,weekend,Jun-Sep,00-24,1,0,,0.200787
-69cad0f1689c75b85803a0f8,56697,DS-1 Residential Zone 1,weekday,"Jan-May,Oct-Dec",00-24,0,0,800.0,0.232708
-69cad0f1689c75b85803a0f8,56697,DS-1 Residential Zone 1,weekday,"Jan-May,Oct-Dec",00-24,0,1,,0.202068
-69cad0f1689c75b85803a0f8,56697,DS-1 Residential Zone 1,weekday,Jun-Sep,00-24,1,0,,0.205827
-69cad0f1689c75b85803a0f8,56697,DS-1 Residential Zone 1,weekend,"Jan-May,Oct-Dec",00-24,0,0,800.0,0.232708
-69cad0f1689c75b85803a0f8,56697,DS-1 Residential Zone 1,weekend,"Jan-May,Oct-Dec",00-24,0,1,,0.202068
-69cad0f1689c75b85803a0f8,56697,DS-1 Residential Zone 1,weekend,Jun-Sep,00-24,1,0,,0.205827
-69cbdaf28e1d1f47fb0edc9a,56697,DS-1 Residential Zone 2,weekday,"Jan-May,Oct-Dec",00-24,0,0,800.0,0.227667
-69cbdaf28e1d1f47fb0edc9a,56697,DS-1 Residential Zone 2,weekday,"Jan-May,Oct-Dec",00-24,0,1,,0.197027
-69cbdaf28e1d1f47fb0edc9a,56697,DS-1 Residential Zone 2,weekday,Jun-Sep,00-24,1,0,,0.200787
-69cbdaf28e1d1f47fb0edc9a,56697,DS-1 Residential Zone 2,weekend,"Jan-May,Oct-Dec",00-24,0,0,800.0,0.227667
-69cbdaf28e1d1f47fb0edc9a,56697,DS-1 Residential Zone 2,weekend,"Jan-May,Oct-Dec",00-24,0,1,,0.197027
-69cbdaf28e1d1f47fb0edc9a,56697,DS-1 Residential Zone 2,weekend,Jun-Sep,00-24,1,0,,0.200787
 69cbdbe1eb4316495b085c3b,56697,DS-1 Residential Zone 1,weekday,"Jan-May,Oct-Dec",00-24,0,0,800.0,0.168057
 69cbdbe1eb4316495b085c3b,56697,DS-1 Residential Zone 1,weekday,"Jan-May,Oct-Dec",00-24,0,1,,0.146607
 69cbdbe1eb4316495b085c3b,56697,DS-1 Residential Zone 1,weekday,Jun-Sep,00-24,1,0,,0.200447
 69cbdbe1eb4316495b085c3b,56697,DS-1 Residential Zone 1,weekend,"Jan-May,Oct-Dec",00-24,0,0,800.0,0.168057
 69cbdbe1eb4316495b085c3b,56697,DS-1 Residential Zone 1,weekend,"Jan-May,Oct-Dec",00-24,0,1,,0.146607
 69cbdbe1eb4316495b085c3b,56697,DS-1 Residential Zone 1,weekend,Jun-Sep,00-24,1,0,,0.200447
-69cbdc2defe98db1540a4a08,56697,DS-1 Residential  Zone 3,weekday,"Jan-May,Oct-Dec",00-24,0,0,800.0,0.232708
-69cbdc2defe98db1540a4a08,56697,DS-1 Residential  Zone 3,weekday,"Jan-May,Oct-Dec",00-24,0,1,,0.202068
-69cbdc2defe98db1540a4a08,56697,DS-1 Residential  Zone 3,weekday,Jun-Sep,00-24,1,0,,0.908818
-69cbdc2defe98db1540a4a08,56697,DS-1 Residential  Zone 3,weekend,"Jan-May,Oct-Dec",00-24,0,0,800.0,0.232708
-69cbdc2defe98db1540a4a08,56697,DS-1 Residential  Zone 3,weekend,"Jan-May,Oct-Dec",00-24,0,1,,0.202068
-69cbdc2defe98db1540a4a08,56697,DS-1 Residential  Zone 3,weekend,Jun-Sep,00-24,1,0,,0.908818
 69cbdc3611bf8df0c7097e6a,56697,DS-1 Residential  Zone 3,weekday,"Jan-May,Oct-Dec",00-24,0,0,800.0,0.173438
 69cbdc3611bf8df0c7097e6a,56697,DS-1 Residential  Zone 3,weekday,"Jan-May,Oct-Dec",00-24,0,1,,0.151987
 69cbdc3611bf8df0c7097e6a,56697,DS-1 Residential  Zone 3,weekday,Jun-Sep,00-24,1,0,,0.205827
@@ -9560,20 +9503,15 @@ urdb_label,eia_id,rate_schedule,day_type,months,hours,period,tier,tier_max_kwh,e
 69cd69bc8444b2eead02b3fc,3046,Large General Service Time of Use,weekend,May-Sep,"00-01,06-24",0,0,,0.04176
 69cd69bc8444b2eead02b3fc,3046,Large General Service Time of Use,weekend,"Jan-Apr,Oct-Dec","01-03,11-16",2,0,,0.03396
 69cd69bc8444b2eead02b3fc,3046,Large General Service Time of Use,weekend,May-Sep,01-06,2,0,,0.03396
-69d3d2c1334726786f005c2a,3249,S.C. No. 1 Residential (Unbundled),weekday,Jan-Dec,00-24,0,0,,0.28869
-69d3d2c1334726786f005c2a,3249,S.C. No. 1 Residential (Unbundled),weekend,Jan-Dec,00-24,0,0,,0.28869
-69d3d525c9ba50cb2d0b2f7a,3249,S.C. No. 1 Residential,weekday,Jan-Dec,00-24,0,0,,0.43097
-69d3d525c9ba50cb2d0b2f7a,3249,S.C. No. 1 Residential,weekend,Jan-Dec,00-24,0,0,,0.43097
+69d3d525c9ba50cb2d0b2f7a,3249,S.C. No. 1 Residential,weekday,Jan-Dec,00-24,0,0,,0.29237
+69d3d525c9ba50cb2d0b2f7a,3249,S.C. No. 1 Residential,weekend,Jan-Dec,00-24,0,0,,0.29237
 69d3d77487b5dc6ae005f038,3249,S.C. No. 2 - General Service Non-Demand (Unbundled),weekday,Jan-Dec,00-24,0,0,,0.25884
 69d3d77487b5dc6ae005f038,3249,S.C. No. 2 - General Service Non-Demand (Unbundled),weekend,Jan-Dec,00-24,0,0,,0.25884
 69d3d7d35360911e8c072028,3249,S.C. No. 2 - General Service Non-Demand,weekday,Jan-Dec,00-24,0,0,,0.40112
 69d3d7d35360911e8c072028,3249,S.C. No. 2 - General Service Non-Demand,weekend,Jan-Dec,00-24,0,0,,0.40112
-69d3d8841deee56aad09de79,3249,S.C. No. 6 Residential Time-of-Use (Unbundled) (initiated after 12/1/17),weekday,Jan-Dec,"00-14,19-24",0,0,,0.23986
-69d3d8841deee56aad09de79,3249,S.C. No. 6 Residential Time-of-Use (Unbundled) (initiated after 12/1/17),weekday,Jan-Dec,14-19,1,0,,0.27779
-69d3d8841deee56aad09de79,3249,S.C. No. 6 Residential Time-of-Use (Unbundled) (initiated after 12/1/17),weekend,Jan-Dec,00-24,0,0,,0.23986
-69d3d94bb8e64a11bf084a1a,3249,S.C. No. 6 Residential Time-of-Use (initiated after 12/1/17),weekday,Jan-Dec,"00-14,19-24",0,0,,0.30772
-69d3d94bb8e64a11bf084a1a,3249,S.C. No. 6 Residential Time-of-Use (initiated after 12/1/17),weekday,Jan-Dec,14-19,1,0,,0.49218
-69d3d94bb8e64a11bf084a1a,3249,S.C. No. 6 Residential Time-of-Use (initiated after 12/1/17),weekend,Jan-Dec,00-24,0,0,,0.30772
+69d3d94bb8e64a11bf084a1a,3249,S.C. No. 6 Residential Time-of-Use (initiated after 12/1/17),weekday,Jan-Dec,"00-14,19-24",0,0,,0.18032
+69d3d94bb8e64a11bf084a1a,3249,S.C. No. 6 Residential Time-of-Use (initiated after 12/1/17),weekday,Jan-Dec,14-19,1,0,,0.34488
+69d3d94bb8e64a11bf084a1a,3249,S.C. No. 6 Residential Time-of-Use (initiated after 12/1/17),weekend,Jan-Dec,00-24,0,0,,0.18032
 69d3d9aedec8cefcc5034d09,3249,S.C. No. 2 - General Service Secondary (Unbundled),weekday,Jan-Dec,00-24,0,0,,0.14695
 69d3d9aedec8cefcc5034d09,3249,S.C. No. 2 - General Service Secondary (Unbundled),weekend,Jan-Dec,00-24,0,0,,0.14695
 69d3dadd2fb588641604256a,3249,S.C. No. 2 - General Service Secondary,weekday,Jan-Dec,00-24,0,0,,0.28923
@@ -9998,12 +9936,6 @@ urdb_label,eia_id,rate_schedule,day_type,months,hours,period,tier,tier_max_kwh,e
 69d939b18b82e69d8a03878a,14328,E-ELEC Residential Time of Use (Electric Home),weekend,Jun-Sep,16-21,0,0,,0.55214
 69d939b18b82e69d8a03878a,14328,E-ELEC Residential Time of Use (Electric Home),weekend,Jun-Sep,"15-16,21-24",1,0,,0.39026
 69d939b18b82e69d8a03878a,14328,E-ELEC Residential Time of Use (Electric Home),weekend,Jun-Sep,00-15,2,0,,0.33358
-69dd1568406310365e0f080a,14006,Residential Service Ohio Power Rate Zone (RS),weekday,Jan-Dec,00-24,0,0,2000.0,0.090883
-69dd1568406310365e0f080a,14006,Residential Service Ohio Power Rate Zone (RS),weekday,Jan-Dec,00-24,0,1,15000.0,0.090423
-69dd1568406310365e0f080a,14006,Residential Service Ohio Power Rate Zone (RS),weekday,Jan-Dec,00-24,0,2,,0.089863
-69dd1568406310365e0f080a,14006,Residential Service Ohio Power Rate Zone (RS),weekend,Jan-Dec,00-24,0,0,2000.0,0.090883
-69dd1568406310365e0f080a,14006,Residential Service Ohio Power Rate Zone (RS),weekend,Jan-Dec,00-24,0,1,15000.0,0.090423
-69dd1568406310365e0f080a,14006,Residential Service Ohio Power Rate Zone (RS),weekend,Jan-Dec,00-24,0,2,,0.089863
 69dd1b5381bf8b311c0576a8,14006,Residential Service Bundled Ohio Power Rate Zone (RS),weekday,Jan-Dec,00-24,0,0,2000.0,0.167764
 69dd1b5381bf8b311c0576a8,14006,Residential Service Bundled Ohio Power Rate Zone (RS),weekday,Jan-Dec,00-24,0,1,15000.0,0.167304
 69dd1b5381bf8b311c0576a8,14006,Residential Service Bundled Ohio Power Rate Zone (RS),weekday,Jan-Dec,00-24,0,2,,0.166744
@@ -10022,33 +9954,18 @@ urdb_label,eia_id,rate_schedule,day_type,months,hours,period,tier,tier_max_kwh,e
 69dd218208c252b4010e1d38,14006,"Residential Service Demand Metered Ohio Power Rate Zone, Bundled (RSDM)",weekend,Jan-Dec,00-24,0,0,2000.0,0.12931
 69dd218208c252b4010e1d38,14006,"Residential Service Demand Metered Ohio Power Rate Zone, Bundled (RSDM)",weekend,Jan-Dec,00-24,0,1,15000.0,0.12885
 69dd218208c252b4010e1d38,14006,"Residential Service Demand Metered Ohio Power Rate Zone, Bundled (RSDM)",weekend,Jan-Dec,00-24,0,2,,0.12829
-69dd2219edea9919e60bad88,14006,Residential Time-of-Use  Ohio Power Rate Zone (RS-TOU),weekday,"Jan-Apr,Nov-Dec","00-06,09-24",0,0,2000.0,0.090883
-69dd2219edea9919e60bad88,14006,Residential Time-of-Use  Ohio Power Rate Zone (RS-TOU),weekday,May-Oct,"00-14,18-24",0,0,2000.0,0.090883
-69dd2219edea9919e60bad88,14006,Residential Time-of-Use  Ohio Power Rate Zone (RS-TOU),weekday,"Jan-Apr,Nov-Dec","00-06,09-24",0,1,15000.0,0.090423
-69dd2219edea9919e60bad88,14006,Residential Time-of-Use  Ohio Power Rate Zone (RS-TOU),weekday,May-Oct,"00-14,18-24",0,1,15000.0,0.090423
-69dd2219edea9919e60bad88,14006,Residential Time-of-Use  Ohio Power Rate Zone (RS-TOU),weekday,"Jan-Apr,Nov-Dec","00-06,09-24",0,2,,0.089863
-69dd2219edea9919e60bad88,14006,Residential Time-of-Use  Ohio Power Rate Zone (RS-TOU),weekday,May-Oct,"00-14,18-24",0,2,,0.089863
-69dd2219edea9919e60bad88,14006,Residential Time-of-Use  Ohio Power Rate Zone (RS-TOU),weekday,"Jan-Apr,Nov-Dec",06-09,1,0,2000.0,0.090883
-69dd2219edea9919e60bad88,14006,Residential Time-of-Use  Ohio Power Rate Zone (RS-TOU),weekday,May-Oct,14-18,1,0,2000.0,0.090883
-69dd2219edea9919e60bad88,14006,Residential Time-of-Use  Ohio Power Rate Zone (RS-TOU),weekday,"Jan-Apr,Nov-Dec",06-09,1,1,15000.0,0.090423
-69dd2219edea9919e60bad88,14006,Residential Time-of-Use  Ohio Power Rate Zone (RS-TOU),weekday,May-Oct,14-18,1,1,15000.0,0.090423
-69dd2219edea9919e60bad88,14006,Residential Time-of-Use  Ohio Power Rate Zone (RS-TOU),weekday,"Jan-Apr,Nov-Dec",06-09,1,2,,0.089863
-69dd2219edea9919e60bad88,14006,Residential Time-of-Use  Ohio Power Rate Zone (RS-TOU),weekday,May-Oct,14-18,1,2,,0.089863
-69dd2219edea9919e60bad88,14006,Residential Time-of-Use  Ohio Power Rate Zone (RS-TOU),weekend,Jan-Dec,00-24,0,0,2000.0,0.090883
-69dd2219edea9919e60bad88,14006,Residential Time-of-Use  Ohio Power Rate Zone (RS-TOU),weekend,Jan-Dec,00-24,0,1,15000.0,0.090423
-69dd2219edea9919e60bad88,14006,Residential Time-of-Use  Ohio Power Rate Zone (RS-TOU),weekend,Jan-Dec,00-24,0,2,,0.089863
 69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,"Jan-Apr,Nov-Dec","00-06,09-24",0,0,2000.0,0.167764
 69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,May-Oct,"00-14,18-24",0,0,2000.0,0.167764
 69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,"Jan-Apr,Nov-Dec","00-06,09-24",0,1,15000.0,0.167304
 69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,May-Oct,"00-14,18-24",0,1,15000.0,0.167304
 69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,"Jan-Apr,Nov-Dec","00-06,09-24",0,2,,0.166744
 69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,May-Oct,"00-14,18-24",0,2,,0.166744
-69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,"Jan-Apr,Nov-Dec",06-09,1,0,2000.0,0.359764
-69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,May-Oct,14-18,1,0,2000.0,0.359764
-69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,"Jan-Apr,Nov-Dec",06-09,1,1,15000.0,0.359304
-69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,May-Oct,14-18,1,1,15000.0,0.359304
-69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,"Jan-Apr,Nov-Dec",06-09,1,2,,0.358744
-69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,May-Oct,14-18,1,2,,0.358744
+69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,"Jan-Apr,Nov-Dec",06-09,1,0,2000.0,0.388904
+69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,May-Oct,14-18,1,0,2000.0,0.388904
+69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,"Jan-Apr,Nov-Dec",06-09,1,1,15000.0,0.388444
+69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,May-Oct,14-18,1,1,15000.0,0.388444
+69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,"Jan-Apr,Nov-Dec",06-09,1,2,,0.387884
+69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekday,May-Oct,14-18,1,2,,0.387884
 69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekend,Jan-Dec,00-24,0,0,2000.0,0.167764
 69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekend,Jan-Dec,00-24,0,1,15000.0,0.167304
 69dd221e08c252b4010e1d39,14006,Residential Time-of-Use Bundled Ohio Power Rate Zone (RS-TOU),weekend,Jan-Dec,00-24,0,2,,0.166744
