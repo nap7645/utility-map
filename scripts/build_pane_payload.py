@@ -9,6 +9,7 @@
 Structure labels are hand-read summaries for new residential customers; the linked tariff is the authority."""
 import csv, json, os, re
 import openpyxl
+from tariff_state import row_state
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); P = lambda *a: os.path.join(ROOT, *a)
 rd = lambda p: list(csv.DictReader(open(P(p), encoding="utf-8-sig")))
 # States: hand-read from interconnection_state.csv (new residential customers), keyed by row order within state
@@ -68,7 +69,7 @@ def main():
         if key(r) in tou and r["day_type"] == "weekday" and r["tier"] == "0":
             for m in months(r["months"]): grp.setdefault((key(r), m), []).append(float(r["energy_usd_per_kwh"]))
     # Same name + same date twice = delivery-only and delivery+supply versions; the wider gap is the bundled bill.
-    best, sp = {}, {}
+    best, sp, sps = {}, {}, {}
     for (k, m), v in grp.items(): best.setdefault(k, {})[m] = max(v) - min(v)
     for k, d2 in best.items():
         s, e = max(d2.values()), tou[k]["eia_id"]
@@ -76,6 +77,9 @@ def main():
             ms = sorted(m for m, x in d2.items() if abs(x - s) < 1e-6)
             lab = "all year" if len(ms) == 12 else MON[ms[0]] + "-" + MON[ms[-1]] if ms == list(range(ms[0], ms[-1] + 1)) and len(ms) > 1 else ", ".join(MON[m] for m in ms)
             sp[e] = {"s": round(s, 4), "n": tou[k]["rate_schedule"][:70], "m": lab}
+        w = (e, row_state(tou[k]))
+        if s > 0.002 and s > sps.get(w, {"s": 0})["s"]:
+            sps[w] = {"s": round(s, 4), "n": tou[k]["rate_schedule"][:70], "m": MON[min(m for m, x in d2.items() if abs(x - s) < 1e-6)] + (" and others" if sum(abs(x - s) < 1e-6 for x in d2.values()) not in (1, 12) else "") if sum(abs(x - s) < 1e-6 for x in d2.values()) != 12 else "all year"}
     ev = {r["eia_id_or_key"]: {"v": float(r["cents_per_kwh"]), "lo": float(r["low"]), "hi": float(r["high"]), "n": r["note"], "cf": r["confidence"],
                               "u": r["source_url"] if r["source_url"].startswith("http") else ""} for r in rd("data/processed/export_value.csv")}
     # volumetric residential price = (revenue - fixed charges) / kWh, EIA-861 2025; median fixed charge where ours is missing
@@ -155,12 +159,46 @@ def main():
     ms = {k: v for k, v in ms.items() if len(v) > 1}
     cm = {r["state"]: [r["name"], r["url"]] for r in rd("data/processed/commission_links.csv")}
     rdoc = {r["eia_id"]: [r["rate_document_url"], r["document_type"], r["link_check"], r["rate_authority"], r["authority_name"], r["commission_document_url"]] for r in rd("data/processed/rate_document.csv")}
+    # Utilities in more than one state: what changes when the reader picks a state
+    terms, stf, stb = {(r["eia_id"], r["state"]): r for r in rd("data/processed/state_terms.csv")}, {}, {}
+    for t in rd("data/processed/tariffs_merged.csv"):
+        if t["eia_id"] in ms and t["sector"] == "Residential" and t["fixed_monthly_usd"]:
+            w = (t["eia_id"], row_state(t)); v = float(t["fixed_monthly_usd"]) * (30.4 if t["fixed_units"] == "$/day" else 1)
+            if 0 < v < 80 and (w not in stf or t["is_default"] == "Yes"): stf[w] = v
+    for r in list(openpyxl.load_workbook(P("data/raw/eia861/Sales_Ult_Cust_2025.xlsx"), read_only=True).worksheets[0].iter_rows(values_only=True))[3:]:
+        if r and r[1] is not None and str(r[1]) in ms and r[4] == "Bundled":
+            o = stb.setdefault((str(r[1]), r[6]), [0.0] * 3)
+            for i, c in enumerate((9, 10, 11)): o[i] += f(r[c])
+    mx = {}
+    for i, sts in ms.items():
+        for s, share in sts:
+            T, o = terms.get((i, s)), {}
+            rev, mwh, cust = stb.get((i, s), (0, 0, 0)); fc = stf.get((i, s))
+            if mwh > 100 and cust > 0:
+                v = (rev * 1000 - 12 * (fc or med) * cust) / (mwh * 1000) * 100
+                if v > 2: o["rv"] = [round(v, 1), 1 if fc else 0]
+                o["av"], o["bl"] = round(rev / mwh * 100, 1), {"b": round(rev * 1000 / cust / 12, 1), "u": round(mwh * 1000 / cust / 12)}
+                if fc and fc < o["bl"]["b"] * .75: o["bl"].update(f=round(fc, 2), s="tariff", y="")
+            if (i, s) in sps: o["tou"] = sps[(i, s)]
+            own = dg.get(i)
+            if T and T["structure"]: o["dg"] = {"c": T["structure"], "b": T["credit_basis"]}
+            elif own and "TVA" in own.get("b", ""): o["dg"] = own
+            elif own and s == sts[0][0] and not any(k[0] == i for k in terms): o["dg"] = own
+            if T and T["cents_per_kwh"]: o["ev"] = {"v": float(T["cents_per_kwh"]), "lo": float(T["low"]), "hi": float(T["high"]), "n": T["note"], "cf": T["confidence"], "u": T["source_url"]}
+            elif own and "TVA" in own.get("b", "") and i in ev: o["ev"] = ev[i]
+            d = rdoc.get(i, [""] * 6)
+            if T and T["rate_document_url"]: o["doc"] = [T["rate_document_url"], T["document_type"], T["link_check"], d[3], cm.get(s, [d[4]])[0], ""]
+            else:
+                home = next((x["state"] for x in rd("data/processed/rate_document.csv") if x["eia_id"] == i), "") == s
+                o["doc"] = [d[0] if home or d[3] not in ("commission",) else "", d[1], d[2], d[3], cm.get(s, [d[4]])[0] if d[3] in ("commission", "filed") else d[4], d[5] if home else ""]
+            mx.setdefault(i, {})[s] = o
+    print("multi-state", len(mx), "with a rate document in every state", sum(all(o["doc"][0] for o in v.values()) for v in mx.values()))
     print("bills", len(bl), "with fixed", sum("f" in v for v in bl.values()), "supply/delivery", sum("d" in v for v in bl.values()), "itemized", sum("e" in v for v in bl.values()), "rate documents", sum(bool(v[0]) for v in rdoc.values()))
     rb = {}
     for r in rd("data/processed/rebates.csv"):
         rb.setdefault(r["eia_id"], []).append({"n": r["program_name"], "cat": "Rebate", "struct": "upfront rebate", "val": r["incentive_value"], "seg": r["customer_segment"],
                                                "status": r["program_status"], "end": r["valid_through"], "url": r["source_url"], "tier": r["tier"], "tech": [r["technology"]]})
-    json.dump({"rb": rb, "ev": ev, "rv": rv, "rm": rm, "sus": sus, "bl": bl, "cm": cm, "ms": ms, "doc": rdoc, "dg": dg, "st": st, "hc": hc, "dr": dr, "tou": sp}, open(P("docs/data/pane.json"), "w"), separators=(",", ":"))
+    json.dump({"rb": rb, "ev": ev, "rv": rv, "rm": rm, "sus": sus, "bl": bl, "cm": cm, "ms": ms, "mx": mx, "doc": rdoc, "dg": dg, "st": st, "hc": hc, "dr": dr, "tou": sp}, open(P("docs/data/pane.json"), "w"), separators=(",", ":"))
     print("dg", len(dg), "states", len(st), "hc", len(hc), "dr", len(dr), "tou", len(sp), "KB", os.path.getsize(P("docs/data/pane.json")) // 1024)
 if __name__ == "__main__":
     main()

@@ -578,3 +578,14 @@ Then: merge_region.py --tag SE (programs/ic), alias fixes, --apply, verify live,
 - **States served** row added for utilities with customers in more than one state. Rules shown are still for one state only.
 - **Rate documents:** 741 of 993. 252 remain, mostly small co-ops and munis. Web search finds few of them: each needs its own site opened.
 - **Next:** state-specific rules for multi-state utilities (SWEPCO, PacifiCorp, Pepco, Appalachian, Otter Tail), Kingsport and CalPeco solar terms, January rebate refresh.
+
+## 2026-12-28 (f) — state-by-state data for multi-state utilities
+
+- **State switch in the pane** for the 64 territories that serve more than one state. It changes solar billing, export credit, retail price, average bill, fixed charge, rate schedules, peak gap, rate document, size cap and commission link. Map colors, rankings and the comparison follow the selected state and start on the state with the most customers.
+- Retail price and average bill per state come from EIA-861 2025, which reports each state separately. State-specific terms are in `data/processed/state_terms.csv`. `scripts/tariff_state.py` tags each rate schedule with its state. `pane.json` key `mx` holds one block per utility and state; `setState()` in the page swaps it in.
+- **Defaults that changed:** SWEPCO AR -> LA, Pepco DC -> MD, Mountain Electric TN -> NC, Rock Energy WI -> IL.
+- **New export credits:** SWEPCO Louisiana 3.656 and Panola-Harrison Louisiana 3.635 (LPSC 2026 list), Potomac Edison WV 9.343 (read from the filed tariff), Appalachian WV 12.41, Rocky Mountain Power Idaho 4.2 average (Idaho PUC), Xcel South Dakota 3.16 (filed June 2025; approval not read). Avista Idaho confirmed 1:1 kWh credits, unused credits expire March 31.
+- **Not state-specific yet:** device programs, rebates and demand response totals.
+- **No export credit:** SWEPCO TX, I&M MI, MidAmerican IL, OG&E AR, Empire AR, Montana-Dakota SD, Otter Tail SD, Black Hills SD, PacifiCorp CA, NSP Wisconsin MI.
+- 43 of 64 have a rate document in every state.
+- **Next:** those export credits, state tags on programs and rebates, January rebate refresh.

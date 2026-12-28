@@ -104,6 +104,7 @@
   .warn{font-size:11px;background:#fff8e1;border:1px solid #ffe082;border-radius:4px;
     padding:6px 8px;margin-bottom:10px;color:#6d4c00}
   a{color:#1462b3}
+  .stsw{margin:8px 0}.stsw select{font:inherit;padding:3px 6px;margin-left:6px}
   .blt{font-size:13px;margin:4px 0 6px}.blt b{font-size:18px}.blb{display:flex;height:12px;border-radius:3px;overflow:hidden;gap:1px;margin-bottom:4px}.bl i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}.bl td span{color:#666;margin-left:8px}
   .cmpadd{display:flex;gap:6px;margin:8px 0}.cmpadd button{flex:1;padding:6px;font-size:12px}.cmpadd button:disabled{opacity:.55}.cmpadd [hidden]{display:none}
   .cmpbtn{width:100%;margin-top:8px;padding:7px;background:#1f4a7a;border-color:#1f4a7a;color:#fff;font-weight:600}
@@ -524,7 +525,19 @@ const isClosed = x => /closed|terminated/i.test(x.status||'') || !!(x.end && x.e
 
 /* HIFLD STATE is the HQ state (Ameren Illinois = MO, JCP&L = OH). Prefer the researched state. */
 const STATE_PICK = {'9324':'IN'};   // I&M: our program row is the Michigan side; most customers are in Indiana
-const stateOf = (p,u) => STATE_PICK[p.ID] || ((u && u.state && /^[A-Z]{2}$/.test(u.state)) ? u.state : p.STATE);
+/* Utilities serving several states: the pane, map colors and comparison follow one state at a time, starting
+   with the one that has the most customers. setState swaps that state's figures into PANE and TAR. */
+const SEL = {}, TAR_ALL = {};
+function setState(id, st){
+  const o=((PANE.mx||{})[id]||{})[st]; if(!o) return;
+  SEL[id]=st;
+  ['rv','bl','tou','doc'].forEach(k=>{ if(o[k]) PANE[k][id]=o[k]; else delete PANE[k][id]; });
+  PANE.dg[id]=o.dg||{skip:1}; PANE.ev[id]=o.ev||{skip:1}; if(PANE.sus) delete PANE.sus[id];
+  const t=TAR[id]; if(t&&t.t){ const all=TAR_ALL[id]||(TAR_ALL[id]=t.t); t.t=all.filter(x=>!x.w||x.w===st); }
+}
+const STN={AR:'Arkansas',DC:'District of Columbia|DC',DE:'Delaware',IA:'Iowa',ID:'Idaho',IL:'Illinois',IN:'Indiana(?! Michigan)',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',MD:'Maryland',MI:'(?<!Indiana )Michigan',MN:'Minnesota',MO:'Missouri',MT:'Montana',NC:'North Carolina',ND:'North Dakota',NM:'New Mexico',OK:'Oklahoma',OR:'Oregon',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VA:'(?<!West )Virginia',WA:'Washington',WI:'Wisconsin',WV:'West Virginia',WY:'Wyoming'};
+const namesState = (n,a) => new RegExp(`\\b(?:${STN[a]?STN[a]+'|':''}${a})\\b`).test(n||'');
+const stateOf = (p,u) => SEL[p.ID] || STATE_PICK[p.ID] || ((u && u.state && /^[A-Z]{2}$/.test(u.state)) ? u.state : p.STATE);
 
 /* Which state rule set applies, and does it legally bind this ownership type? */
 function stateRule(p, u){
@@ -544,7 +557,7 @@ function stateRule(p, u){
 /* Export structure: utility's own terms first; the state rule only where it binds. */
 function dgOf(p, u, rule){
   const own = PANE.dg[String(p.ID)] || (u && PANE.dg[norm(p.NAME)]);
-  if(own) return {...own, src:/survey/.test(own.b||own.basis||JSON.stringify(own))?'third-party survey (not checked with the utility)':'utility program page or tariff'};
+  if(own && !own.skip) return {...own, src:/survey/.test(own.b||own.basis||JSON.stringify(own))?'third-party survey (not checked with the utility)':'utility program page or tariff'};
   if(rule && rule.binds && rule.dg) return {...rule.dg, src:`${rule.s} state rule`};
   return null;
 }
@@ -553,7 +566,7 @@ function snapshotHTML(p, u, t, dg){
   const ex=paneSeg==='res'?exportOf(p,u,dg):null, m=paneSeg==='res'?metricsOf(p):null;
   const e=(t&&t.eia)||{}, res=paneSeg==='res', id=String(p.ID);
   const tile=(k,v,n)=>`<div class="tile"><div class="tk">${k}</div><div class="tv${v?'':' na'}">${v||'No data'}</div><div class="tn">${n||''}</div></div>`;
-  const mkt=res?(PANE.rm||{})[id]:null, avg=mkt!=null?mkt:res?e.r:e.c, del=res?e.rd:e.cd;
+  const mkt=res?(PANE.rm||{})[id]:null, mx=((PANE.mx||{})[id]||{})[SEL[id]], avg=mkt!=null?mkt:res?(mx&&mx.av||e.r):e.c, del=res?e.rd:e.cd;
   const def=((t&&t.t)||[]).find(x=>x.s===(res?'R':'C') && x.fx!=null);
   const sp=res?PANE.tou[id]:null, d=PANE.dr[id];
   const n=d?(res?d.rc:d.c-d.rc):0, k=d?(res?d.ri:d.i-d.ri):0;
@@ -570,7 +583,7 @@ function snapshotHTML(p, u, t, dg){
 }
 
 function ratebookHTML(p, u, t, rule, dg){
-  const res=paneSeg==='res', d=((u&&u.ic)||[])[0], s=stateOf(p,u);
+  const res=paneSeg==='res', s=stateOf(p,u), ics=(u&&u.ic)||[], d=(PANE.ms||{})[p.ID]?ics.find(r=>r.state===s):ics[0];
   let h=`<div class="sec"><h3>Ratebook &amp; DG billing</h3>`;
   h += dg ? `<div class="dgl"><b>${esc(dg.c)}</b>${dg.b?` · ${esc(dg.b)}`:''}</div><div class="pc-foot">For new ${res?'residential ':''}systems. From the ${esc(dg.src)}.${(()=>{const x=res&&exportOf(p,u,dg);return x&&x.u?' Export rate: '+lnk(x.u,'source')+'.':''})()}</div>`
     : `<div class="placeholder">Export billing not researched for this utility.${rule&&!rule.binds?` The ${esc(rule.s)} rule covers ${esc(rule.who)}, so it does not apply here.`:''}</div>`;
@@ -584,11 +597,10 @@ function ratebookHTML(p, u, t, rule, dg){
   add('Approved by', au?esc(doc[4]):'');
   if(au!=='tva'&&au!=='city'&&(cm||okUrl(doc[5]))) add('Commission filing', okUrl(doc[5])?lnk(okUrl(doc[5]),'This utility’s filed tariff'):(au==='commission'||au==='filed')?lnk(okUrl(cm[1]),cm[0]):'<span class="na">None: rates are set locally, not by the state commission</span>');
   add('Other schedules', urls.length?urls.slice(0,3).map((x,i)=>lnk(x[0], i?`Rate document ${i+1}`:'Rate document')).join('<br>'):'<span class="na">No link on file</span>');
-  const ex=u?u.programs.filter(x=>x.cat==='Export-Comp' && !isClosed(x) && segRe().test(x.seg||'')):[];
+  const others=((PANE.ms||{})[p.ID]||[]).map(m=>m[0]).filter(a=>a!==s);   // hide DG tariffs named for another state
+  const ex=u?u.programs.filter(x=>x.cat==='Export-Comp' && !isClosed(x) && segRe().test(x.seg||'') && (!others.length || namesState(x.n,s) || (s===u.state && !others.some(a=>namesState(x.n,a))))):[];
   add('DG tariff', ex.slice(0,4).map(x=>{ const v=okUrl(x.url); return v?lnk(v, clip(x.n,60)):esc(clip(x.n,60)); }).join('<br>') || (d&&okUrl(d.source_url)?lnk(okUrl(d.source_url),'Utility DG rule'):'<span class="na">No link on file</span>'));
   if(rule && rule.binds){ add('State rule', okUrl(rule.r.source_url)?lnk(okUrl(rule.r.source_url), clip(rule.r.rule_citation,80)||'Commission rule'):''); add('Regulator', esc(clip(rule.r.jurisdiction_body,70))); }
-  const ms=(PANE.ms||{})[String(p.ID)];
-  if(ms) add('States served', ms.map(x=>`${x[0]} ${x[1]}%`).join(', ')+`<div class="pc-names">Rules shown are for ${esc(s)}. Other states may differ.</div>`);
   add('Incentive list', lnk('https://programs.dsireusa.org/system/program/'+String(s||'').toLowerCase(), `DSIRE: ${s}`));
   return h+`<table class="lk">${rows.join('')}</table></div>`;
 }
@@ -688,7 +700,7 @@ function techHTML(p, u){
    retail price (EIA-861 revenue minus fixed charges, per kWh). Otherwise null, never guessed. */
 function exportOf(p, u, dg){
   const id=String(p.ID), e=(PANE.ev||{})[id] || (u && (PANE.ev||{})[norm(p.NAME)]), rv=(PANE.rv||{})[id];
-  if(e) return {v:e.v, lo:e.lo, hi:e.hi, n:e.n, cf:e.cf, u:e.u, kind:'published'};
+  if(e && !e.skip) return {v:e.v, lo:e.lo, hi:e.hi, n:e.n, cf:e.cf, u:e.u, kind:'published'};
   if(dg && rv && (dg.c==='Net metering' || /^retail/.test(dg.b||'')) && !/not published|varies|negotiated/.test(dg.b||''))
     return {v:rv[0], lo:rv[0], hi:rv[0], n:'Estimated retail price per kWh, fixed charges removed', cf:rv[1]?'Medium':'Low', kind:'retail'};
   return null;
@@ -703,7 +715,7 @@ function metricsOf(p){
   const batt = tou==null && !gapNem ? null : Math.max(gapNem||0, tou||0);   // 1:1 netting with no TOU rate on file = unknown, not zero
   const tech={}; TECH.forEach(([k])=>tech[k]=progsOf(p,u).length?progsOf(p,u).filter(x=>/Residential|\bAll\b/.test(x.seg||'')&&!isClosed(x)&&x.cat!=='Export-Comp'&&techsOf(x).includes(k)).length:0);
   return {id, p, name:p.NAME||'', st:stateOf(p,u)||'', own:ownerOf(p), cust:Number(custOf(p))>0?Number(custOf(p)):null,
-    avg:(PANE.rm||{})[id]!=null?PANE.rm[id]:t&&t.eia&&t.eia.r!=null?t.eia.r:null, ret, dg:dg?dg.c:'', dgb:dg?dg.b:'', ex:ex?ex.v:null, exo:ex, pct:ex&&ret?Math.round(100*ex.v/ret):null,
+    avg:(PANE.rm||{})[id]!=null?PANE.rm[id]:(PANE.mx||{})[id]&&PANE.mx[id][SEL[id]].av!=null?PANE.mx[id][SEL[id]].av:t&&t.eia&&t.eia.r!=null?t.eia.r:null, ret, dg:dg?dg.c:'', dgb:dg?dg.b:'', ex:ex?ex.v:null, exo:ex, pct:ex&&ret?Math.round(100*ex.v/ret):null,
     tou, solar, batt, dr:d&&d.rc>0&&d.ri>0?d.ri*1000/d.rc:null, hc:PANE.hc[id]?1:0, tech, ntech:Object.values(tech).filter(Boolean).length};
 }
 
@@ -799,6 +811,8 @@ function openDrawer(p){
     `EIA ID <code>${esc(p.ID)}</code> · ${esc(stateOf(p,u))} · ${fmt(custOf(p))} customers · ${esc(rtoOf(p))} · ${esc(ownerOf(p))}`;
   let h=`<div class="seg small pseg" role="radiogroup" aria-label="Customer type for this pane">`+
     [['res','Residential'],['ci','C&I']].map(([v,l])=>`<label><input type="radio" name="pseg" value="${v}"${paneSeg===v?' checked':''}><span>${esc(l)}</span></label>`).join('')+`</div>`;
+  const ms=(PANE.ms||{})[String(p.ID)];
+  if(ms) h+=`<div class="stsw"><label>State <select id="stSel">${ms.map(m=>`<option value="${m[0]}"${m[0]===SEL[p.ID]?' selected':''}>${m[0]}, ${m[1]}% of customers</option>`).join('')}</select></label><div class="pc-foot">Changes rates, bills and solar billing. Programs below cover all states; check each one's terms.</div></div>`;
   if(PRES[String(p.ID)]) h+=`<div class="cmpadd"><button id="cmpAdd"></button><button id="cmpGo">Open comparison</button></div>`;
   if(pr && !IN_FOOTPRINT(pr.rto)) h+=`<div class="warn">Outside the researched area (${esc(pr.rto)}). Data may be incomplete.</div>`;
   h += snapshotHTML(p,u,t,dg)+ratebookHTML(p,u,t,rule,dg)+billHTML(p)+pricingHTML(p,u,t)+techHTML(p,u);
@@ -808,6 +822,7 @@ function openDrawer(p){
   if(pr && pr.nt) h+=`<details class="pg"><summary>Research notes</summary><div class="kv">${esc(pr.nt)}</div></details>`;
   h+=`<details class="pg"><summary>About the sources</summary><div class="kv">${tierKeyHTML()}<div>Average prices and demand response results are EIA-861 for 2025. Hosting capacity links are from the DOE atlas. Export billing labels are short summaries of the linked documents; check the document before quoting a customer.</div></div></details></div>`;
   document.getElementById('dBody').innerHTML=h; cmpSync();
+  const ss=document.getElementById('stSel'); if(ss) ss.onchange=()=>{ setState(String(p.ID), ss.value); const y=drawer.scrollTop; openDrawer(paneProps); drawer.scrollTop=y; if(layer) layer.setStyle(styleFn); };
   document.querySelectorAll('input[name=pseg]').forEach(r=>r.onchange=()=>{ paneSeg=r.value; const y=drawer.scrollTop; openDrawer(paneProps); drawer.scrollTop=y; });
   drawer.classList.add('open');
 }
@@ -883,6 +898,7 @@ async function load(){
     try{
       try{ const pn = await fetch('data/pane.json',{cache:'no-cache'}); if(pn.ok) PANE = await pn.json(); }catch(e){ console.warn('pane.json load failed', e); }
       try{ const tr = await fetch('data/tariffs.json',{cache:'no-cache'}); if(tr.ok) TAR = await tr.json(); }catch(e){}
+      Object.keys(PANE.mx||{}).forEach(i=>setState(i, PANE.ms[i][0][0]));
       const pp = await fetch('data/presence.json',{cache:'no-cache'});
       if(pp.ok) PRES = await pp.json();
     }catch(e){ console.warn('presence.json load failed', e); }

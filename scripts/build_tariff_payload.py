@@ -16,6 +16,9 @@ DAY = t.eia_id.isin(["7140", "16609", "20860"]) & (t.fixed_units == "$/month") &
 t.loc[DAY, "fixed_units"] = "$/day"
 t = t[t.get("scope", "core").replace("", "core") == "core"] if "scope" in t else t
 import re as _re
+from tariff_state import row_state
+SALES = pd.read_excel(P("data/raw/eia861/Sales_Ult_Cust_2025.xlsx"), header=2, dtype=str)
+MULTI = {str(k) for k, g in SALES.groupby(SALES.columns[1]) if g[SALES.columns[6]].nunique() > 1}
 per["_key"] = per.urdb_label.where(per.urdb_label != "", per.eia_id + "|" + per.rate_schedule)
 t["_key"] = t.urdb_label.where(t.urdb_label != "", t.eia_id + "|" + t.rate_schedule)
 PG = {k: g for k, g in per.groupby("_key")}
@@ -23,14 +26,15 @@ TOP = {k: max((float(x) for x in g.energy_usd_per_kwh if x), default=0) for k, g
 for eid, g in t.groupby("eia_id"):
     g = g.assign(_p=-g._key.map(TOP).fillna(0), _o=(g.sector != "Residential").astype(int) * 4 + (g.is_default != "Yes").astype(int) * 2
                  + (~g.rate_type.str.contains("TOU|EV")).astype(int)).sort_values(["_o", "rate_schedule", "_p"])
-    scheds, stems = [], set()
+    scheds, stems, nst = [], set(), {}
     for _, r in g.iterrows():
-        if len(scheds) >= 8: break
-        stem = (r.sector, _re.sub(r"\s*-?\s*((baseline\s+)?region|baseline|territory|zone|coastal|inland|desert|mountain|valley|climate)\b.*$", "",
+        ws = row_state(r) if eid in MULTI else ""
+        if nst.get(ws, 0) >= 8: continue
+        stem = (ws, r.sector, _re.sub(r"\s*-?\s*((baseline\s+)?region|baseline|territory|zone|coastal|inland|desert|mountain|valley|climate)\b.*$", "",
                                     r.rate_schedule, flags=_re.I).strip().lower())
-        short = (r.sector, _re.sub(r"[^a-z0-9]", "", r.rate_schedule.lower())[:28])
+        short = (ws, r.sector, _re.sub(r"[^a-z0-9]", "", r.rate_schedule.lower())[:28])
         if stem in stems or short in stems: continue
-        stems.update([stem, short])
+        stems.update([stem, short]); nst[ws] = nst.get(ws, 0) + 1
         pp = PG.get(r._key, per.iloc[0:0])
         allp = sorted({float(x) for x in pp.energy_usd_per_kwh if x})
         t0 = pp[pp.tier == "0"]
@@ -49,7 +53,7 @@ for eid, g in t.groupby("eia_id"):
                        "ty": ty + (" tiered" if tiered else ""), "fx": num(r.fixed_monthly_usd), "fu": r.fixed_units,
                        "lo": allp[0] if allp else None, "hi": allp[-1] if allp else None, "pk": peak,
                        "dm": num(r.demand_flat_usd_per_kw) or num(r.demand_tou_usd_per_kw_p0),
-                       "ef": r.effective_date, "u": r.source_url, "m": r.method})
+                       "ef": r.effective_date, "u": r.source_url, "m": r.method, **({"w": ws} if ws else {})})
     out[eid] = {"t": scheds}
 for _, e in eia.iterrows():
     o = out.setdefault(e.eia_id, {})
