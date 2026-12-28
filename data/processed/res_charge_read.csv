@@ -2,10 +2,8 @@ eia_id,utility_name,fixed_usd_month,first_block_c_kwh,document_year,source_url,m
 16868,CITY OF SEATTLE - (WA),11.99,13.38,,https://www.seattle.gov/city-light/residential-services/billing-information/rates,read from the linked page; daily charges x 30.4,2026-12-28
 13780,NORTHERN STATES POWER CO,17,12.5,2020,https://www.xcelenergy.com/staticfiles/xe/Regulatory/Regulatory%20PDFs/rates/WI/2We_Section_2New.pdf,read from the linked page; daily charges x 30.4,2026-12-28
 12686,MISSISSIPPI POWER CO,37.39,,2022,https://www.mississippipower.com/content/dam/mississippi-power/pdfs/residential/pricing-and-rates/standard-application-rates/2022/R-60.pdf,read from the linked page; daily charges x 30.4,2026-12-28
-6182,"FARMERS ELECTRIC COOP, INC - (TX)",35,15.9,2026,https://fec-co.com/rates-1,read from the linked page; daily charges x 30.4,2026-12-28
 14398,PALMETTO ELECTRIC COOP INC,30.10,11.49,2025,https://palmetto.coop/rates,read from the linked page; daily charges x 30.4,2026-12-28
 7559,"GRAYSON-COLLIN ELEC COOP, INC",25,13.7,,https://www.gcec.net/rates,read from the linked page; daily charges x 30.4,2026-12-28
-11843,MAUI ELECTRIC CO LTD,11.5,,2022,https://www.mauielectric.com/Documents/my_account/rates/maui_electric_rates_lanai/lanai_rates_sch_r.pdf,read from the linked page; daily charges x 30.4,2026-12-28
 20130,WARREN RURAL ELEC COOP CORP,27.86,8.424,2018,http://www.wrecc.com/residential-electric-rates/,read from the linked page; daily charges x 30.4,2026-12-28
 17828,CITY OF SPRINGFIELD - (IL),16.17,9.88,2026,https://www.cwlp.com/Departments/ElectricDeptHome/ElectricInformation/ElectricRates.aspx,read from the linked page; daily charges x 30.4,2026-12-28
 17561,SOUTH PLAINS ELECTRIC COOP INC,34,10.046,2026,https://www.spec.coop/sites/default/files/2026-09/master-tariff-2026-final-9-10-26_1.pdf,read from the linked page; daily charges x 30.4,2026-12-28
@@ -81,7 +79,6 @@ eia_id,utility_name,fixed_usd_month,first_block_c_kwh,document_year,source_url,m
 2548,CITY OF BURLINGTON ELECTRIC - (VT),10.97,14.4424,,https://www.burlingtonelectric.com/rates/,read from the linked page; daily charges x 30.4,2026-12-28
 407,ALTAMAHA ELECTRIC MEMBER CORP,25,,2026,https://www.altamahaemc.com/services/rate-changes.html,read from the linked page; daily charges x 30.4,2026-12-28
 19293,SOUTHEASTERN ELECTRIC COOP INC - (SD),33,13.21,,https://southeasternelectric.com/about/rates-policies/,read from the linked page; daily charges x 30.4,2026-12-28
-17603,SOUTHEASTERN ELECTRIC COOP INC - (OK),33,13.21,,https://southeasternelectric.com/about/rates-policies/,read from the linked page; daily charges x 30.4,2026-12-28
 6708,CITY OF FRANKFORT - (KY),10.75,8.899,,https://static1.squarespace.com/static/509ac5d5e4b011ec8327ecea/t/57e29dc6893fc048350426bb/1474469320934/Electric+Tariff+9-21-2016.pdf,read from the linked page; daily charges x 30.4,2026-12-28
 15016,PICKWICK ELECTRIC COOP,41.46,10.415,2026,https://pickwickec.com/pec-electric-rates/,read from the linked page; daily charges x 30.4,2026-12-28
 4524,"CRAWFORD ELECTRIC COOP, INC",37.42,10.846,2026,https://crawfordelec.com/RatesCharges,read from the linked page; daily charges x 30.4,2026-12-28
@@ -131,7 +128,6 @@ eia_id,utility_name,fixed_usd_month,first_block_c_kwh,document_year,source_url,m
 16627,SAN PATRICIO ELECTRIC COOP INC,26.5,,2026,https://sanpatricioelectric.org/residential-rates,read from the linked page; daily charges x 30.4,2026-12-28
 5632,EAU CLAIRE ELECTRIC COOP,38,11.9,,https://www.ecec.com/my_account/services/rates,read from the linked page; daily charges x 30.4,2026-12-28
 14246,CITY OF OWATONNA - (MN),15.5,12.4,2026,http://www.owatonnautilities.com/residential-customers/rates-fees/electric-rates,read from the linked page; daily charges x 30.4,2026-12-28
-4715,DAHLBERG LIGHT & POWER CO,8.5,11.98,2013,http://dahlberglightandpower.com/wp-content/uploads/2013/06/Power-Cost-Adjustment-Clause.pdf,read from the linked page; daily charges x 30.4,2026-12-28
 1283,BARTHOLOMEW COUNTY RURAL E M C,35,10.942,2026,https://www.bcremc.com/member-services/rates/,read from the linked page; daily charges x 30.4,2026-12-28
 18047,STEELE-WASECA COOPERATIVE ELECTRIC,30,13.024,,https://swce.coop/rates,read from the linked page; daily charges x 30.4,2026-12-28
 1009,CITY OF AUSTIN - (MN),13,11.3,2017,http://www.austinutilities.com/files/pdf/Electric%20Rates%202017.pdf,read from the linked page; daily charges x 30.4,2026-12-28

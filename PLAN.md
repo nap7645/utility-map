@@ -599,3 +599,28 @@ Then: merge_region.py --tag SE (programs/ic), alias fixes, --apply, verify live,
 - **Join audit:** all 251 name joins between programs and territories checked against EIA-861 states. No mismatches left.
 - **Gaps this exposes:** nothing on file for PacifiCorp WA and CA, KU Virginia, Idaho Power OR, Avista ID (solar only), Evergy Metro programs, OG&E AR.
 - **Next:** export credits for the ten pairs listed in (f), January rebate refresh.
+
+## 2026-12-28 (h) — Evergy programs, more state export credits
+
+- **Evergy Metro (MO and KS) and Evergy Missouri West** now have the thermostat program and Business Demand Response (six rows, also saved as `chunk_W_evergy_mo.csv`). The Missouri West BDR figure (about $60/kW-year) is from PSC staff testimony and is applied to Missouri Metro too. evergy.com shows a CAPTCHA to automated visits, so its program pages were not read.
+- **Export credits read from filed tariffs:** I&M Michigan 10.57 (power supply 11.831 less the July-December 2026 fuel factor; 12.02 in the first half), MidAmerican Illinois 4.05 (average of 5.695 summer and 2.705 winter supply charges, Medium), Montana-Dakota SD 3.416, Otter Tail SD 4.571, Black Hills SD 2.48 (February 2026 filing, final approval not read).
+- **SWEPCO Texas:** tariff read. Exports are credited at each month's avoided cost, two months in arrears, with a $9.42 monthly solar fee. The rate itself is not posted, so no value is shown.
+- **Still no export credit:** OG&E AR and Empire AR (avoided cost, only unsourced ~4-5 cent claims found), PacifiCorp CA, NSP Wisconsin's Michigan area.
+- **Next:** January rebate refresh.
+
+## (i) Deep audit, 2026-12-28
+Checked: every EIA price, bill and customer count recomputed from the 2025 final release; 741 rate documents opened and read; all 993 territories compared with EIA county lists; 58 city clicks; time-of-use gaps and export credits searched for in their source documents.
+
+Fixed
+- Prices: NSTAR (54913) used a price below its own delivery charge; now 36.16 cents (`price_override.csv`).
+- Documents: 15 links replaced, 18 cleared (wrong utility, wrong schedule or dead). Captcha pages no longer count as opened. Column `newest_date` flags old PDFs.
+- Territories: 21 shapes replaced (`boundary_fixes.geojson`, `apply_boundary_fixes.py`, run after `snapshot_boundaries.py`). Overlaps pick the denser utility with data.
+- Missing utilities: 9 added, all over 10,000 customers (Rockland Electric NJ is the largest).
+- Peak gaps: Dominion showed its North Carolina schedule (20.7, now 17.7); Eversource CT 15.0 to 9.2 and United Illuminating 24.8 to 12.0 after 2026 changes; SPS and Cleco removed (heating-only and closed schedules).
+- Rule: utility-wide peak gap comes from the largest state; heating or heat-pump-only schedules are used only when nothing else exists in that state.
+
+Not confirmed
+- Peak gaps: about half could not be matched automatically to the live tariff (blocked, summary page, or superseded PDF). ConEd, PSE&G, Georgia Power, Xcel MN, Evergy Metro, Rappahannock and Dominion were checked by hand.
+- Export credits: 25 of 237 have no URL; about 25 co-op values are from a February 2024 survey.
+- 101 rate documents sit behind bot checks; about 270 utilities have none.
+- 88 utilities have more than 100 net-metered homes but no solar rule on file.

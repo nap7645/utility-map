@@ -20,17 +20,17 @@ eia_id,state,structure,credit_basis,cents_per_kwh,low,high,note,confidence,sourc
 15270,DC,,,,,,,,,https://www.pepco.com/cdn/assets/v3/assets/bltbb7c204688a1a6a8/blt1592c0ff5185f738/6838a59f7476148e7ae7d25a/DC_PCA_SOS_Current_Tariff_Eff_6.1.2025.pdf?branch=prod_alias,Commission-filed tariff,Opened,2026-12-28
 15270,MD,,,,,,,,,https://azure-na-assets.contentstack.com/v3/assets/bltbb7c204688a1a6a8/blt73f2bb920dd418b6/Pepco_MD-Schedule-R-TM.pdf?branch=prod_alias,Commission-filed tariff,Opened,2026-12-28
 12341,IA,Net billing,"retail rate, measured every 15 minutes (Iowa inflow/outflow)",,,,,,,https://www.midamericanenergy.com/media/pdf/iowa-electric-tariffs.pdf,Commission-filed tariff,Opened,2026-12-28
-12341,IL,,,,,,,,,https://www.midamericanenergy.com/rates-tariffs,Rate page,Opened,2026-12-28
+12341,IL,,,4.05,2.705,5.695,"Supply charge: 5.695 June-September, 2.705 other months, weighted by solar output; riders not included",Medium,https://www.midamericanenergy.com/media/pdf/il-electric-tariffs.pdf,https://www.midamericanenergy.com/media/pdf/il-electric-tariffs.pdf,Commission-filed tariff,Opened,2026-12-28
 9191,ID,Net billing,avoided cost by season and time,3.1,2.9019,15.6836,Most solar hours are off-peak; 15.68 on summer evenings,Medium,https://docs.idahopower.com/pdfs/ServiceBilling/customerservice/billinserts/Brochure_ConsumerInfo_Idaho_CG_WEB.pdf,https://docs.idahopower.com/pdfs/aboutus/ratesregulatory/tariffs/156.pdf,Commission-filed tariff,Opened,2026-12-28
 9324,IN,,,5.466,5.466,5.466,"125% of wholesale, latest posted",Medium,https://solarunitedneighbors.org/?p=7219,https://www.indianamichiganpower.com/company/about/rates/in,Rate page,Opened,2026-12-28
-9324,MI,,,,,,,,,https://www.indianamichiganpower.com/company/about/rates/mi,Rate page,Opened,2026-12-28
+9324,MI,,,10.57,10.57,12.02,"Residential power-supply rate plus fuel factor, July-December 2026; 12.02 January-June",High,https://www.indianamichiganpower.com/lib/docs/ratesandtariffs/Michigan/IM_MI_TB_Bk_19_2026_09_18.pdf,https://www.indianamichiganpower.com/lib/docs/ratesandtariffs/Michigan/IM_MI_TB_Bk_19_2026_09_18.pdf,Commission-filed tariff,Opened,2026-12-28
 10000,MO,,,,,,,,,https://www.evergy.com/-/media/documents/billing/missouri/detailed_tariffs_mo/residential-service.pdf,Commission-filed tariff,Opened,2026-12-28
 10000,KS,,,,,,,,,https://www.evergy.com/-/media/documents/billing/kansas-metro/detailed-tariffs/residential-service.pdf,Commission-filed tariff,Opened,2026-12-28
 10171,KY,,,7.534,7.534,7.534,Rider NMS-2,High,https://psc.ky.gov/tariffs/Electric/Kentucky%20Utilities%20Company/Tariff.pdf,https://psc.ky.gov/tariffs/Electric/Kentucky%20Utilities%20Company/Tariff.pdf,Commission-filed tariff,Opened,2026-12-28
 10171,VA,,,,,,,,,https://lge-ku.com/regulatory/rates-and-tariffs,Rate page,Opened,2026-12-28
 17698,LA,,,3.656,3.656,3.656,"Avoided cost, April 2026",High,https://www.lpsc.louisiana.gov/docs/utilities/Avoided-Cost-Rates-2026.docx,https://www.swepco.com/company/about/rates/la,Rate page,Opened,2026-12-28
 17698,AR,,,3.656,3.656,3.656,"Arkansas avoided cost, March 2026-February 2027",High,https://www.swepco.com/lib/docs/ratesandtariffs/Arkansas/Arkansas_Rae_Book_08-11-26.pdf,https://www.swepco.com/lib/docs/ratesandtariffs/Arkansas/Arkansas_Rae_Book_08-11-26.pdf,Commission-filed tariff,Opened,2026-12-28
-17698,TX,Set by utility,terms not read,,,,,,,https://www.swepco.com/company/about/rates/tx,Rate page,Opened,2026-12-28
+17698,TX,Net billing,"monthly avoided cost, rate not posted; $9.42 monthly solar fee",,,,,,https://www.swepco.com/lib/docs/ratesandtariffs/Texas/TexasRatesChargesandFees_08-01-26.pdf,https://www.swepco.com/lib/docs/ratesandtariffs/Texas/TexasRatesChargesandFees_08-01-26.pdf,Commission-filed tariff,Opened,2026-12-28
 5027,DE,,,,,,,,,https://www.delmarva.com/cdn/assets/v3/assets/blt47b6e332b18fb457/blt62f3e22e86bbad0a/68bf19565c76c08916ee2704/2025.09.05_filing_DPL_DE_Electric_Primary_tar.pdf?branch=prod_alias,Commission-filed tariff,Opened,2026-12-28
 5027,MD,,,,,,,,,https://www.delmarva.com/my-account/my-dashboard/rates-tariffs/maryland-electric/current-tariffs,Rate page,Site blocks automated checks,2026-12-28
 5701,TX,Net metering,excess at fuel and purchased-power rate,,,,,,,https://www.epelectric.com/el-paso-electric/uploads/section-1-sheet-040-schedule-01-residential-service-rate.pdf,Commission-filed tariff,Opened,2026-12-28
@@ -44,13 +44,14 @@ eia_id,state,structure,credit_basis,cents_per_kwh,low,high,note,confidence,sourc
 5860,MO,,,,,,,,,https://central.libertyutilities.com/uploads/MO_ELE_1.2_TC-RG.pdf,Commission-filed tariff,Opened,2026-12-28
 12199,ND,,,,,,,,,https://www.montana-dakota.com/wp-content/uploads/PDFs/Rates-Tariffs/NorthDakota/Electric/NDElectric10-Interim.pdf,Commission-filed tariff,Opened,2026-12-28
 14232,MN,,,,,,,,,https://www.otpco.com/media/xigneadf/mn_0901.pdf,Commission-filed tariff,Opened,2026-12-28
-19545,SD,,,,,,,,,https://www.blackhillsenergy.com/rates,Rate page,Opened,2026-12-28
+19545,SD,Avoided-cost purchase,avoided cost,2.48,2.48,2.48,Generation credit in the tariff filed February 2026,Medium,https://puc.sd.gov/commission/dockets/electric/2026/EL26-003/TariffPages021926.pdf,https://www.blackhillsenergy.com/billing-and-payments/rates-and-regulatory-information/south-dakota-rates-and-regulatory-information,Rate page,Opened,2026-12-28
+14232,SD,Avoided-cost purchase,avoided cost,4.571,4.571,4.571,"Occasional Delivery Rate 12.01, approved for April 2026",High,https://puc.sd.gov/commission/dockets/electric/2026/EL26-001/StaffMemo.pdf,,,,2026-12-28
 19545,WY,,,,,,,,,https://blackhillsenergy.com/billing-and-payments/rates-and-regulatory-information/wyoming-rates-and-regulatory-information,Rate page,Opened,2026-12-28
 14354,WA,,,,,,,,,https://www.pacificpower.net/about/rates-regulation/washington-rates-tariffs.html,Rate page,Opened,2026-12-28
 9191,OR,,,,,,,,,https://www.idahopower.com/about-us/company-information/rates-and-regulatory/oregon/,Rate page,Opened,2026-12-28
+12199,SD,Avoided-cost purchase,avoided cost,3.416,3.416,3.416,"Occasional Power Purchase Rate 95, January 2026",High,https://www.montana-dakota.com/wp-content/uploads/PDFs/Rates-Tariffs/SouthDakota/Electric/SD_Electric95.pdf,https://www.montana-dakota.com/rates-services/rates-tariffs/,Rate page,Opened,2026-12-28
 12199,MT,,,,,,,,,https://www.montana-dakota.com/rates-services/rates-tariffs/,Rate page,Opened,2026-12-28
 12199,WY,,,,,,,,,https://www.montana-dakota.com/rates-services/rates-tariffs/,Rate page,Opened,2026-12-28
-12199,SD,,,,,,,,,https://www.montana-dakota.com/rates-services/rates-tariffs/,Rate page,Opened,2026-12-28
 14063,OK,,,,,,,,,https://www.oge.com/wps/portal/ord/residential/pricing-options,Rate page,Opened,2026-12-28
 3093,AR,,,2.85,2.5,2.85,Co-op avoided cost worked out from a December 2024 sample bill; reset each March,Low,https://www.carrollecc.com/upload/Electric%20Bill%20Graphic%20LEGACY%20and%20NON-LEGACY.pdf,,,,2026-12-28
 14289,AR,,,2.85,2.5,2.85,Co-op avoided cost worked out from a December 2024 sample bill; reset each March,Low,https://www.carrollecc.com/upload/Electric%20Bill%20Graphic%20LEGACY%20and%20NON-LEGACY.pdf,,,,2026-12-28

@@ -153,7 +153,7 @@ JACKSON ELECTRIC MEMBER,Jackson EMC,GA,Net billing,avoided cost,hand-read from i
 COBB ELECTRIC MEMBERSHIP,Cobb EMC,GA,Net billing,avoided cost,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
 GREYSTONE POWER,GreyStone Power Corporation,GA,Net billing,avoided cost,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
 ENERGYUNITED ELECTRIC MEMBER,EnergyUnited,NC,Net metering,retail rate (Option A) or avoided cost,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
-NASHVILLE ELECTRIC SERVICE,Nashville Electric Service,TN,Net billing,utility-set rate,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
+NASHVILLE ELECTRIC SERVICE,Nashville Electric Service,TN,Avoided-cost purchase,sold to TVA at avoided cost (Dispersed Power Production),hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
 MEMPHIS,"Memphis Light, Gas and Water Division",TN,No utility credit,exports only through TVA at avoided cost,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
 KNOXVILLE UTILITIES BOARD,Knoxville Utilities Board,TN,No utility credit,exports only through TVA at avoided cost,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26
 NEW HAMPSHIRE ELECTRIC COOPERATIVE,New Hampshire Electric Cooperative,NH,Net billing,co-op export rate,hand-read from interconnection_utility.csv; not re-checked against tariff,2026-12-26

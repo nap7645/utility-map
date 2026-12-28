@@ -47,3 +47,10 @@ eia_id,urdb_label,op,period,value,effective,source_url,note,confidence,last_veri
 733,,partial,,,,,base rate only; fuel and riders are extra,High,2026-12-28
 3249,69d3d2c1334726786f005c2a,drop,,,,,Delivery only; full-price version kept,High,2026-12-28
 3249,69d3d8841deee56aad09de79,drop,,,,,Delivery only; full-price version kept,High,2026-12-28
+4176,6969389492370159da017a0d,drop,,,,,Delivery-only copy of Rate 7,High,2026-12-28
+4176,696939b9fb146e845503108c,set,0,0.21073,2026-12-01,https://www.eversource.com/docs/default-source/rates-tariffs/ct-electric/rate-7-ct.pdf,"Sum of all lines on the December 2026 sheet",High,2026-12-28
+4176,696939b9fb146e845503108c,set,1,0.30301,2026-12-01,https://www.eversource.com/docs/default-source/rates-tariffs/ct-electric/rate-7-ct.pdf,"Sum of all lines on the December 2026 sheet",High,2026-12-28
+19497,69af13d3a9608156eb096f1c,drop,,,,,Delivery-only copy of Rate RT,High,2026-12-28
+19497,69af148be15fe96c780a955b,set,0,0.21774,2026-09-01,https://www.uinet.com/documents/d/uinet/11-rate-rt,"Sum of all lines on the September 2026 sheet",Medium,2026-12-28
+19497,69af148be15fe96c780a955b,set,1,0.33720,2026-09-01,https://www.uinet.com/documents/d/uinet/11-rate-rt,"Sum of all lines on the September 2026 sheet",Medium,2026-12-28
+3265,68a1125018cc45e4980c6e95,drop,,,,,Schedule closed to new customers,Medium,2026-12-28

@@ -61,6 +61,10 @@ def main():
         n = (t["eia_id"], t["rate_schedule"])
         new[n] = max(new.get(n, ""), t["effective_date"])
     tou = {k: t for k, t in tou.items() if t["effective_date"] == new[(t["eia_id"], t["rate_schedule"])]}
+    # Heat-pump-only and space-heating-only schedules are used only when the utility has no general one.
+    lim = lambda t: bool(re.search(r"heat pump|geothermal|space heating|heating service|water heating", t["rate_schedule"], re.I))
+    gen = {(t["eia_id"], row_state(t)) for t in tou.values() if not lim(t)}
+    tou = {k: t for k, t in tou.items() if not lim(t) or (t["eia_id"], row_state(t)) not in gen}
     MON = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
     def months(x):
         out = []
@@ -77,13 +81,13 @@ def main():
     for (k, m), v in grp.items(): best.setdefault(k, {})[m] = max(v) - min(v)
     for k, d2 in best.items():
         s, e = max(d2.values()), tou[k]["eia_id"]
+        ms = sorted(m for m, x in d2.items() if abs(x - s) < 1e-6)
+        lab = "all year" if len(ms) == 12 else MON[ms[0]] + "-" + MON[ms[-1]] if ms == list(range(ms[0], ms[-1] + 1)) and len(ms) > 1 else ", ".join(MON[m] for m in ms)
         if s > 0.002 and s > sp.get(e, {"s": 0})["s"]:
-            ms = sorted(m for m, x in d2.items() if abs(x - s) < 1e-6)
-            lab = "all year" if len(ms) == 12 else MON[ms[0]] + "-" + MON[ms[-1]] if ms == list(range(ms[0], ms[-1] + 1)) and len(ms) > 1 else ", ".join(MON[m] for m in ms)
             sp[e] = {"s": round(s, 4), "n": tou[k]["rate_schedule"][:70], "m": lab}
         w = (e, row_state(tou[k]))
         if s > 0.002 and s > sps.get(w, {"s": 0})["s"]:
-            sps[w] = {"s": round(s, 4), "n": tou[k]["rate_schedule"][:70], "m": MON[min(m for m, x in d2.items() if abs(x - s) < 1e-6)] + (" and others" if sum(abs(x - s) < 1e-6 for x in d2.values()) not in (1, 12) else "") if sum(abs(x - s) < 1e-6 for x in d2.values()) != 12 else "all year"}
+            sps[w] = {"s": round(s, 4), "n": tou[k]["rate_schedule"][:70], "m": lab}
     ev = {r["eia_id_or_key"]: {"v": float(r["cents_per_kwh"]), "lo": float(r["low"]), "hi": float(r["high"]), "n": r["note"], "cf": r["confidence"],
                               "u": r["source_url"] if r["source_url"].startswith("http") else ""} for r in rd("data/processed/export_value.csv")}
     # volumetric residential price = (revenue - fixed charges) / kWh, EIA-861 2025; median fixed charge where ours is missing
@@ -115,6 +119,9 @@ def main():
             if v > 2: rv[k] = [round(v, 1), 1 if k in fx else 0]
     for k in ("12390", "14711", "14716", "20387"):          # merged 2024 into FirstEnergy Pennsylvania Electric (66101)
         if "66101" in rv: rv[k] = [rv["66101"][0], 0]
+    if "66073" in rv: rv["14557"] = [rv["66073"][0], 0]     # Pee Dee and Marlboro (SC) merged into MPD Electric
+    ovr = {r["eia_id"]: r for r in rd("data/processed/price_override.csv")}   # EIA figure shown to be wrong; rate sheet used
+    for k, r in ovr.items(): rv[k] = [float(r["volumetric_c_kwh"]), 1]
     # Texas retail choice: the wires utility sells no energy, so use the average of all retailers (EIA-861 Part D, power marketers)
     tx = [0.0] * 3
     for r in list(openpyxl.load_workbook(P("data/raw/eia861/Sales_Ult_Cust_2025.xlsx"), read_only=True).worksheets[0].iter_rows(values_only=True))[3:]:
@@ -143,6 +150,9 @@ def main():
         if mwh > 500 and cust > 0: bill(k, rev, mwh, cust)
     if "66101" in agg:
         for k in ("12390", "14711", "14716", "20387"): bill(k, *agg["66101"])
+    if "66073" in agg: bill("14557", *agg["66073"])
+    for k, r in ovr.items():
+        u, fc = float(r["kwh_month"]), float(r["fixed_usd_month"]); bl[k] = {"b": round(fc + float(r["volumetric_c_kwh"]) * u / 100, 1), "u": round(u), "f": fc, "s": "tariff", "y": "", "ov": r["note"]}
     for k in rm: bill(k, *tx)
     # Audit: the first residential schedule on file against what homes actually paid in 2025
     part = {r["eia_id"]: r["note"] for r in rd("data/processed/schedule_fixes.csv") if r["op"] == "partial"}
@@ -162,7 +172,7 @@ def main():
     ms = {k: [[s, round(100 * v / sum(d.values()))] for s, v in sorted(d.items(), key=lambda x: -x[1]) if v / sum(d.values()) >= .01] for k, d in sc.items() if len(d) > 1 and sum(d.values()) and k in ids}
     ms = {k: v for k, v in ms.items() if len(v) > 1}
     cm = {r["state"]: [r["name"], r["url"]] for r in rd("data/processed/commission_links.csv")}
-    rdoc = {r["eia_id"]: [r["rate_document_url"], r["document_type"], r["link_check"], r["rate_authority"], r["authority_name"], r["commission_document_url"]] for r in rd("data/processed/rate_document.csv")}
+    rdoc = {r["eia_id"]: [r["rate_document_url"], r["document_type"], r["link_check"], r["rate_authority"], r["authority_name"], r["commission_document_url"], r["newest_date"]] for r in rd("data/processed/rate_document.csv")}
     # Utilities in more than one state: what changes when the reader picks a state
     terms, stf, stb = {(r["eia_id"], r["state"]): r for r in rd("data/processed/state_terms.csv")}, {}, {}
     for t in rd("data/processed/tariffs_merged.csv"):
@@ -175,6 +185,11 @@ def main():
             for i, c in enumerate((9, 10, 11)): o[i] += f(r[c])
     mx = {}
     for i, sts in ms.items():
+        # The utility-wide peak gap must come from its largest state, not from whichever state has the widest gap.
+        if i in sp:
+            h = sps.get((i, sts[0][0]))
+            if h: sp[i] = dict(sps[(i, sts[0][0])])
+            elif any(k[0] == i and k[1] for k in sps): sp.pop(i)
         for s, share in sts:
             T, o = terms.get((i, s)), {}
             rev, mwh, cust = stb.get((i, s), (0, 0, 0)); fc = stf.get((i, s))
@@ -200,11 +215,16 @@ def main():
             mx.setdefault(i, {})[s] = o
     print("multi-state", len(mx), "with a rate document in every state", sum(all(o["doc"][0] for o in v.values()) for v in mx.values()))
     print("bills", len(bl), "with fixed", sum("f" in v for v in bl.values()), "supply/delivery", sum("d" in v for v in bl.values()), "itemized", sum("e" in v for v in bl.values()), "rate documents", sum(bool(v[0]) for v in rdoc.values()))
+    # Customers with net-metered or net-billed solar, 2025 (EIA-861)
+    nm = {}
+    for r in list(openpyxl.load_workbook(P("data/raw/eia861/Net_Metering_2025.xlsx"), read_only=True).worksheets[0].iter_rows(values_only=True))[3:]:
+        if isinstance(r[2], (int, float)) and f(r[15]) > 0: nm[str(int(r[2]))] = nm.get(str(int(r[2])), 0) + round(f(r[11]))
+    nm = {k: v for k, v in nm.items() if k in ids and v}
     rb = {}
     for r in rd("data/processed/rebates.csv"):
         rb.setdefault(r["eia_id"], []).append({"n": r["program_name"], "cat": "Rebate", "struct": "upfront rebate", "val": r["incentive_value"], "seg": r["customer_segment"],
                                                "status": r["program_status"], "end": r["valid_through"], "url": r["source_url"], "tier": r["tier"], "tech": [r["technology"]], **({"st": r["states"]} if r["states"] else {})})
-    json.dump({"rb": rb, "ev": ev, "rv": rv, "rm": rm, "sus": sus, "bl": bl, "cm": cm, "ms": ms, "mx": mx, "doc": rdoc, "dg": dg, "st": st, "hc": hc, "dr": dr, "tou": sp}, open(P("docs/data/pane.json"), "w"), separators=(",", ":"))
+    json.dump({"rb": rb, "ev": ev, "rv": rv, "rm": rm, "sus": sus, "bl": bl, "cm": cm, "ms": ms, "mx": mx, "nm": nm, "avo": {k: round(bl[k]["b"] / bl[k]["u"] * 100, 1) for k in ovr}, "doc": rdoc, "dg": dg, "st": st, "hc": hc, "dr": dr, "tou": sp}, open(P("docs/data/pane.json"), "w"), separators=(",", ":"))
     print("dg", len(dg), "states", len(st), "hc", len(hc), "dr", len(dr), "tou", len(sp), "KB", os.path.getsize(P("docs/data/pane.json")) // 1024)
 if __name__ == "__main__":
     main()

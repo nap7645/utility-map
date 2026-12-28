@@ -3719,10 +3719,6 @@ urdb_label,eia_id,rate_schedule,day_type,months,hours,period,tier,tier_max_kwh,e
 68a0e45a5d08cbe7b70ed13a,3265,Residential Service,weekend,May-Oct,00-24,1,0,1000.0,0.13574
 68a0e45a5d08cbe7b70ed13a,3265,Residential Service,weekend,May-Oct,00-24,1,1,1500.0,0.15219
 68a0e45a5d08cbe7b70ed13a,3265,Residential Service,weekend,May-Oct,00-24,1,2,,0.17195
-68a1125018cc45e4980c6e95,3265,TOUCH Program Residential (TOU),weekday,"Jan-Apr,Oct-Dec",00-24,0,0,,0.1155
-68a1125018cc45e4980c6e95,3265,TOUCH Program Residential (TOU),weekday,May-Sep,"00-13,19-24",0,0,,0.1155
-68a1125018cc45e4980c6e95,3265,TOUCH Program Residential (TOU),weekday,May-Sep,13-19,1,0,,0.28019
-68a1125018cc45e4980c6e95,3265,TOUCH Program Residential (TOU),weekend,Jan-Dec,00-24,0,0,,0.1155
 68a112b5a6301ca89e08ed5d,3265,GSND - General Service Non Demand Secondary,weekday,Jan-Dec,00-24,0,0,5000.0,0.15564
 68a112b5a6301ca89e08ed5d,3265,GSND - General Service Non Demand Secondary,weekday,Jan-Dec,00-24,0,1,,0.17517
 68a112b5a6301ca89e08ed5d,3265,GSND - General Service Non Demand Secondary,weekend,Jan-Dec,00-24,0,0,5000.0,0.15564
@@ -5277,12 +5273,9 @@ urdb_label,eia_id,rate_schedule,day_type,months,hours,period,tier,tier_max_kwh,e
 696934bf04268b811f06df8e,4176,Rate 5 - Residential Electric Heating Service,weekend,Jan-Dec,00-24,0,0,,0.13779
 696938431bf1b1f57709a6dd,4176,Rate 5 - Residential Electric Heating Service,weekday,Jan-Dec,00-24,0,0,,0.2672
 696938431bf1b1f57709a6dd,4176,Rate 5 - Residential Electric Heating Service,weekend,Jan-Dec,00-24,0,0,,0.2672
-6969389492370159da017a0d,4176,Rate 7 - Residential Time-Of-Day Electric Service,weekday,Jan-Dec,"00-12,20-24",0,0,,0.12789
-6969389492370159da017a0d,4176,Rate 7 - Residential Time-Of-Day Electric Service,weekday,Jan-Dec,12-20,1,0,,0.24292
-6969389492370159da017a0d,4176,Rate 7 - Residential Time-Of-Day Electric Service,weekend,Jan-Dec,00-24,0,0,,0.12789
-696939b9fb146e845503108c,4176,Rate 7 - Residential Time-Of-Day Electric Service,weekday,Jan-Dec,"00-12,20-24",0,0,,0.24835
-696939b9fb146e845503108c,4176,Rate 7 - Residential Time-Of-Day Electric Service,weekday,Jan-Dec,12-20,1,0,,0.39838
-696939b9fb146e845503108c,4176,Rate 7 - Residential Time-Of-Day Electric Service,weekend,Jan-Dec,00-24,0,0,,0.24835
+696939b9fb146e845503108c,4176,Rate 7 - Residential Time-Of-Day Electric Service,weekday,Jan-Dec,"00-12,20-24",0,0,,0.21073
+696939b9fb146e845503108c,4176,Rate 7 - Residential Time-Of-Day Electric Service,weekday,Jan-Dec,12-20,1,0,,0.30301
+696939b9fb146e845503108c,4176,Rate 7 - Residential Time-Of-Day Electric Service,weekend,Jan-Dec,00-24,0,0,,0.21073
 696a91eb3e4571764c0d93bc,4176,Rate 18- Controlled Water Heating Electric Service,weekday,Jan-Dec,00-24,0,0,,0.10308
 696a91eb3e4571764c0d93bc,4176,Rate 18- Controlled Water Heating Electric Service,weekend,Jan-Dec,00-24,0,0,,0.10308
 696a92dd2d6f409daa088d2d,4176,Rate 18- Controlled Water Heating Electric Service,weekday,Jan-Dec,00-24,0,0,,0.22382
@@ -8609,12 +8602,9 @@ urdb_label,eia_id,rate_schedule,day_type,months,hours,period,tier,tier_max_kwh,e
 69af11280c671e7bff0d1bef,19497,Residential Service,weekend,Jan-Dec,00-24,0,0,,0.197948
 69af138baa74f99fce05780a,19497,Residential Service,weekday,Jan-Dec,00-24,0,0,,0.334898
 69af138baa74f99fce05780a,19497,Residential Service,weekend,Jan-Dec,00-24,0,0,,0.334898
-69af13d3a9608156eb096f1c,19497,Residential Service Time-of-Use,weekday,Jan-Dec,"00-12,20-24",0,0,,0.116315
-69af13d3a9608156eb096f1c,19497,Residential Service Time-of-Use,weekday,Jan-Dec,12-20,1,0,,0.328789
-69af13d3a9608156eb096f1c,19497,Residential Service Time-of-Use,weekend,Jan-Dec,00-24,0,0,,0.116315
-69af148be15fe96c780a955b,19497,Residential Service Time-of-Use,weekday,Jan-Dec,"00-12,20-24",0,0,,0.243933
-69af148be15fe96c780a955b,19497,Residential Service Time-of-Use,weekday,Jan-Dec,12-20,1,0,,0.491407
-69af148be15fe96c780a955b,19497,Residential Service Time-of-Use,weekend,Jan-Dec,00-24,0,0,,0.243933
+69af148be15fe96c780a955b,19497,Residential Service Time-of-Use,weekday,Jan-Dec,"00-12,20-24",0,0,,0.21774
+69af148be15fe96c780a955b,19497,Residential Service Time-of-Use,weekday,Jan-Dec,12-20,1,0,,0.33720
+69af148be15fe96c780a955b,19497,Residential Service Time-of-Use,weekend,Jan-Dec,00-24,0,0,,0.21774
 69af159058459c44d9021a9d,19497,General Service Unmetered,weekday,Jan-Dec,00-24,0,0,,0.185081
 69af159058459c44d9021a9d,19497,General Service Unmetered,weekend,Jan-Dec,00-24,0,0,,0.185081
 69af16dfaa74f99fce05780b,19497,General Service Non-Demand Metered,weekday,Jan-Dec,00-24,0,0,,0.182907

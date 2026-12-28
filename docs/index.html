@@ -578,7 +578,7 @@ function snapshotHTML(p, u, t, dg){
   const ex=paneSeg==='res'?exportOf(p,u,dg):null, m=paneSeg==='res'?metricsOf(p):null;
   const e=(t&&t.eia)||{}, res=paneSeg==='res', id=String(p.ID);
   const tile=(k,v,n)=>`<div class="tile"><div class="tk">${k}</div><div class="tv${v?'':' na'}">${v||'No data'}</div><div class="tn">${n||''}</div></div>`;
-  const mkt=res?(PANE.rm||{})[id]:null, mx=((PANE.mx||{})[id]||{})[SEL[id]], avg=mkt!=null?mkt:res?(mx&&mx.av||e.r):e.c, del=res?e.rd:e.cd;
+  const mkt=res?(PANE.rm||{})[id]:null, mx=((PANE.mx||{})[id]||{})[SEL[id]], avg=mkt!=null?mkt:res?(mx&&mx.av||(PANE.avo||{})[id]||e.r):e.c, del=res?e.rd:e.cd;
   const def=((t&&t.t)||[]).find(x=>x.s===(res?'R':'C') && x.fx!=null);
   const sp=res?PANE.tou[id]:null, d=PANE.dr[id];
   const n=d?(res?d.rc:d.c-d.rc):0, k=d?(res?d.ri:d.i-d.ri):0;
@@ -599,13 +599,15 @@ function ratebookHTML(p, u, t, rule, dg){
   let h=`<div class="sec"><h3>Ratebook &amp; DG billing</h3>`;
   h += dg ? `<div class="dgl"><b>${esc(dg.c)}</b>${dg.b?` · ${esc(dg.b)}`:''}</div><div class="pc-foot">For new ${res?'residential ':''}systems. From the ${esc(dg.src)}.${(()=>{const x=res&&exportOf(p,u,dg);return x&&x.u?' Export rate: '+lnk(x.u,'source')+'.':''})()}</div>`
     : `<div class="placeholder">Export billing not researched for this utility.${rule&&!rule.binds?` The ${esc(rule.s)} rule covers ${esc(rule.who)}, so it does not apply here.`:''}</div>`;
+  const nmc=(PANE.nm||{})[String(p.ID)];
   const cap = (d && d[res?'nem_cap_res_kw':'nem_cap_nonres_kw']) || (rule && rule.binds && rule.r[res?'nem_cap_res_kw':'nem_cap_nonres_kw']) || '';
   const rows=[]; const add=(k,v)=>{ if(v) rows.push(`<tr><th>${k}</th><td>${v}</td></tr>`); };
   if(cap && cap.length<=60) add('Size cap', esc(cap)+(/^[\d.,]+$/.test(cap)?' kW':''));
+  if(res&&nmc) add('Solar homes', `${nmc.toLocaleString()} <span class="na">on net metering or net billing, 2025 (EIA-861)</span>`);
   const urls=[]; ((t&&t.t)||[]).forEach(x=>{ const v=okUrl(x.u); if(v && !urls.some(y=>y[0]===v)) urls.push([v,x.s]); });
   urls.sort((a,b)=>(a[1]===(res?'R':'C')?0:1)-(b[1]===(res?'R':'C')?0:1));
   const doc=PANE.doc[String(p.ID)]||[], au=doc[3], cm=PANE.cm[s];
-  add('Sets the rates', okUrl(doc[0])?lnk(okUrl(doc[0]), doc[1]||'Rate document')+(doc[2]==='Opened'?'':`<div class="pc-names">${doc[2]==='Found by search'?'Found by search, not opened':'Not machine-checked: the site blocks automated visits'}</div>`):'<span class="na">No document found yet</span>');
+  add('Sets the rates', okUrl(doc[0])?lnk(okUrl(doc[0]), doc[1]||'Rate document')+(doc[2]==='Opened'?'':`<div class="pc-names">${doc[2]==='Found by search'?'Found by search, not opened':'Not machine-checked: the site blocks automated visits'}</div>`)+(doc[6]?`<div class="pc-names">Newest date inside: ${doc[6]}. May be out of date.</div>`:''):'<span class="na">No document found yet</span>');
   add('Approved by', au?esc(doc[4]):'');
   if(au!=='tva'&&au!=='city'&&(cm||okUrl(doc[5]))) add('Commission filing', okUrl(doc[5])?lnk(okUrl(doc[5]),'This utility’s filed tariff'):(au==='commission'||au==='filed')?lnk(okUrl(cm[1]),cm[0]):'<span class="na">None: rates are set locally, not by the state commission</span>');
   add('Other schedules', urls.length?urls.slice(0,3).map((x,i)=>lnk(x[0], i?`Rate document ${i+1}`:'Rate document')).join('<br>'):'<span class="na">No link on file</span>');
@@ -634,6 +636,7 @@ function billHTML(p){
   if(b.e!=null && t>b.b*1.03) h+=`<div class="pc-foot">The current schedule adds up to more than the 2025 average, so rates have likely risen since.</div>`;
   const q=(PANE.sus||{})[String(p.ID)];
   if(q) h+=`<div class="pc-foot">${q[3]?`The schedule stored below is not the full price (${esc(q[3])}). Homes paid about ${q[0]}¢/kWh for energy in 2025.`:`Check the linked document: homes paid about ${q[0]}¢/kWh for energy, but the schedule stored below shows ${q[1]===q[2]?q[1]:q[1]+'–'+q[2]}¢.`}</div>`;
+  if(b.ov) return h+`<div class="pc-foot">${esc(b.ov)}. Usage is a typical home.</div></div>`;
   return h+`<div class="pc-foot">${(PANE.rm||{})[String(p.ID)]!=null?'Average of all Texas retailers':'This utility’s home customers'}, 2025 (EIA-861).</div></div>`;
 }
 
@@ -728,7 +731,7 @@ function metricsOf(p){
   const batt = tou==null && !gapNem ? null : Math.max(gapNem||0, tou||0);   // 1:1 netting with no TOU rate on file = unknown, not zero
   const tech={}; TECH.forEach(([k])=>tech[k]=progsOf(p,u).length?progsOf(p,u).filter(x=>/Residential|\bAll\b/.test(x.seg||'')&&!isClosed(x)&&x.cat!=='Export-Comp'&&techsOf(x).includes(k)).length:0);
   return {id, p, name:p.NAME||'', st:stateOf(p,u)||'', own:ownerOf(p), cust:Number(custOf(p))>0?Number(custOf(p)):null,
-    avg:(PANE.rm||{})[id]!=null?PANE.rm[id]:(PANE.mx||{})[id]&&PANE.mx[id][SEL[id]].av!=null?PANE.mx[id][SEL[id]].av:t&&t.eia&&t.eia.r!=null?t.eia.r:null, ret, dg:dg?dg.c:'', dgb:dg?dg.b:'', ex:ex?ex.v:null, exo:ex, pct:ex&&ret?Math.round(100*ex.v/ret):null,
+    avg:(PANE.rm||{})[id]!=null?PANE.rm[id]:(PANE.mx||{})[id]&&PANE.mx[id][SEL[id]].av!=null?PANE.mx[id][SEL[id]].av:(PANE.avo||{})[id]||(t&&t.eia&&t.eia.r!=null?t.eia.r:null), ret, dg:dg?dg.c:'', dgb:dg?dg.b:'', ex:ex?ex.v:null, exo:ex, pct:ex&&ret?Math.round(100*ex.v/ret):null,
     tou, solar, batt, dr:d&&d.rc>0&&d.ri>0?d.ri*1000/d.rc:null, hc:PANE.hc[id]?1:0, tech, ntech:Object.values(tech).filter(Boolean).length};
 }
 
@@ -937,7 +940,7 @@ async function load(){
         offset += feats.length;
       }
     }
-    const STATE_FIX = {'20404':'TX','3278':'TX','56146':'CO','219':'AK','3461':'WY','10331':'TN','13206':'MA'};   // HIFLD STATE = HQ state
+    const STATE_FIX = {'20404':'TX','3278':'TX','56146':'CO','219':'AK','3461':'WY','10331':'TN','13206':'MA','23586':'MT','16213':'NJ'};   // HIFLD STATE = HQ state
     all.forEach(f=>{ const s=STATE_FIX[f.properties.ID]; if(s) f.properties.STATE=s; });
     allFeatures = all;
     window.BOUNDARY_SOURCE = source;
@@ -1020,6 +1023,14 @@ function pip(x,y,geom){
 
 /* A point commonly falls in several overlapping HIFLD polygons. Collect them all and
    prefer the one we actually have program data for. */
+function density(l){
+  if(l._dens==null){
+    const g=l.feature.geometry, ring=r=>{ let s=0; for(let i=0,j=r.length-1;i<r.length;j=i++) s+=(r[j][0]-r[i][0])*(r[j][1]+r[i][1]); return Math.abs(s/2); };
+    const a=(g.type==='MultiPolygon'?g.coordinates:[g.coordinates]).reduce((s,p)=>s+ring(p[0])-p.slice(1).reduce((t,h)=>t+ring(h),0),0);
+    l._dens=(Number(custOf(l.feature.properties))||0)/Math.max(a,1e-4);
+  }
+  return l._dens;
+}
 function findContaining(lat,lon){
   if(!layer) return [];
   const pt=L.latLng(lat,lon), hits=[];
@@ -1027,13 +1038,10 @@ function findContaining(lat,lon){
     if(!l.getBounds().contains(pt)) return;
     if(pip(lon,lat,l.feature.geometry)) hits.push(l);
   });
-  // Order: territories we have data for first (program rows, then scan answers), then smallest first.
-  // Overlaps are mostly big polygons drawn over the real local utility (HIFLD errors, G&T footprints),
-  // so the smallest researched polygon is usually the right answer.
-  const score=l=>{ const p=l.feature.properties, u=progsFor(p), pr=PRES[String(p.ID)];
-    return u ? 2 : (pr && [pr.rh,pr.rd,pr.ch,pr.cd].some(v=>v && v!=='Unknown') ? 1 : 0); };
-  const area=l=>{ const b=l.getBounds(); return (b.getNorth()-b.getSouth())*(b.getEast()-b.getWest()); };
-  hits.sort((a,b)=> score(b)-score(a) || area(a)-area(b));
+  // Order: utilities we cover first, then most customers per unit area. Where shapes overlap, a random home
+  // is most likely served by the denser utility (a city utility inside a co-op, UPPCO inside UMERC).
+  const known=l=>PRES[String(l.feature.properties.ID)]?1:0;
+  hits.sort((a,b)=> known(b)-known(a) || density(b)-density(a));
   return hits;
 }
 
