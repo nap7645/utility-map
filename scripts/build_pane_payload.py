@@ -42,11 +42,15 @@ def main():
     hc = {}
     for r in rd("data/processed/hosting_capacity.csv"): hc.setdefault(r["eia_id"], []).append({"k": r["use"], "u": r["url"], "nt": r["note"]})
     f = lambda x: float(x) if isinstance(x, (int, float)) else 0.0
-    dr = {}
+    dr, drs = {}, {}
     for r in list(openpyxl.load_workbook(P("data/raw/eia861/Demand_Response_2025.xlsx"), read_only=True).worksheets[0].iter_rows(values_only=True))[3:]:
         if not r or not isinstance(r[1], (int, float)): continue
-        o = dr.setdefault(str(int(r[1])), [0.0] * 5)
-        for i, c in enumerate((5, 9, 19, 25, 29)): o[i] += f(r[c])      # res cust, all cust, potential MW, res incentives k$, all incentives k$
+        for o in (dr.setdefault(str(int(r[1])), [0.0] * 5), drs.setdefault((str(int(r[1])), r[3]), [0.0] * 5)):
+          for i, c in enumerate((5, 9, 19, 25, 29)): o[i] += f(r[c])      # res cust, all cust, potential MW, res incentives k$, all incentives k$
+    pack = lambda v: {"rc": round(v[0]), "c": round(v[1]), "mw": round(v[2], 1), "ri": round(v[3], 1), "i": round(v[4], 1)}
+    dyn = {}
+    for r in list(openpyxl.load_workbook(P("data/raw/eia861/Dynamic_Pricing_2025.xlsx"), read_only=True).worksheets[0].iter_rows(values_only=True))[3:]:
+        if r and isinstance(r[1], (int, float)): dyn.setdefault((str(int(r[1])), r[4]), []).extend(l for l, c in (("TOU", 11), ("RTP", 15), ("Variable peak", 19), ("CPP", 23), ("PTR", 27)) if r[c] == "Y")
     dr = {k: {"rc": round(v[0]), "c": round(v[1]), "mw": round(v[2], 1), "ri": round(v[3], 1), "i": round(v[4], 1)} for k, v in dr.items() if v[1] > 0}
     key = lambda r: r["urdb_label"] or r["eia_id"] + "|" + r["rate_schedule"]
     tou = {key(t): t for t in rd("data/processed/tariffs_merged.csv") if t["sector"] == "Residential" and t["rate_type"] == "TOU" and t["scope"] in ("", "core")
@@ -191,13 +195,15 @@ def main():
             else:
                 home = next((x["state"] for x in rd("data/processed/rate_document.csv") if x["eia_id"] == i), "") == s
                 o["doc"] = [d[0] if home or d[3] not in ("commission",) else "", d[1], d[2], d[3], cm.get(s, [d[4]])[0] if d[3] in ("commission", "filed") else d[4], d[5] if home else ""]
+            if drs.get((i, s), [0, 0])[1] > 0: o["dr"] = pack(drs[(i, s)])
+            o["dyn"] = dyn.get((i, s), [])
             mx.setdefault(i, {})[s] = o
     print("multi-state", len(mx), "with a rate document in every state", sum(all(o["doc"][0] for o in v.values()) for v in mx.values()))
     print("bills", len(bl), "with fixed", sum("f" in v for v in bl.values()), "supply/delivery", sum("d" in v for v in bl.values()), "itemized", sum("e" in v for v in bl.values()), "rate documents", sum(bool(v[0]) for v in rdoc.values()))
     rb = {}
     for r in rd("data/processed/rebates.csv"):
         rb.setdefault(r["eia_id"], []).append({"n": r["program_name"], "cat": "Rebate", "struct": "upfront rebate", "val": r["incentive_value"], "seg": r["customer_segment"],
-                                               "status": r["program_status"], "end": r["valid_through"], "url": r["source_url"], "tier": r["tier"], "tech": [r["technology"]]})
+                                               "status": r["program_status"], "end": r["valid_through"], "url": r["source_url"], "tier": r["tier"], "tech": [r["technology"]], **({"st": r["states"]} if r["states"] else {})})
     json.dump({"rb": rb, "ev": ev, "rv": rv, "rm": rm, "sus": sus, "bl": bl, "cm": cm, "ms": ms, "mx": mx, "doc": rdoc, "dg": dg, "st": st, "hc": hc, "dr": dr, "tou": sp}, open(P("docs/data/pane.json"), "w"), separators=(",", ":"))
     print("dg", len(dg), "states", len(st), "hc", len(hc), "dr", len(dr), "tou", len(sp), "KB", os.path.getsize(P("docs/data/pane.json")) // 1024)
 if __name__ == "__main__":

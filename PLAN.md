@@ -589,3 +589,13 @@ Then: merge_region.py --tag SE (programs/ic), alias fixes, --apply, verify live,
 - **No export credit:** SWEPCO TX, I&M MI, MidAmerican IL, OG&E AR, Empire AR, Montana-Dakota SD, Otter Tail SD, Black Hills SD, PacifiCorp CA, NSP Wisconsin MI.
 - 43 of 64 have a rate document in every state.
 - **Next:** those export credits, state tags on programs and rebates, January rebate refresh.
+
+## 2026-12-28 (g) — programs, rebates and demand response by state
+
+- **Programs** now carry the state they were researched for (`st`, from the `state` column of `programs.csv`, previously dropped in the build). In a multi-state utility the pane lists the picked state's programs and counts the rest ("Also on file: 7 for UT"). Comparison counts follow.
+- **Rebates** have a `states` column for multi-state utilities. `*` = every state (TVA programs). Blank = the source does not say; the pane tells the reader. Only MidAmerican's water heater rebate is blank.
+- **Demand response** customers, MW and pay, and time-varying rate flags, are per state from EIA-861 2025.
+- Duke's Power Manager and EnergyWise Home (AC and thermostat) and Smart Saver are marked for SC as well as NC. SC amounts rose in August 2025 and are not captured.
+- **Join audit:** all 251 name joins between programs and territories checked against EIA-861 states. No mismatches left.
+- **Gaps this exposes:** nothing on file for PacifiCorp WA and CA, KU Virginia, Idaho Power OR, Avista ID (solar only), Evergy Metro programs, OG&E AR.
+- **Next:** export credits for the ten pairs listed in (f), January rebate refresh.

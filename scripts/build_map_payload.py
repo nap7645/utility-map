@@ -72,6 +72,11 @@ def load_kv(path, a="key", b="value"):
     with open(path, newline="", encoding="utf-8") as fh:
         return {r[a].strip(): r[b].strip() for r in csv.DictReader(fh) if r.get(a, "").strip()}
 
+# Programs researched under one state and confirmed in another (Duke's SC versions: PSCSC-approved increases, August 2025)
+ALSO_IN = {("Duke Energy Carolinas", "Power Manager Smart Thermostat"): "SC", ("Duke Energy Carolinas", "Power Manager (AC"): "SC",
+           ("Duke Energy Progress", "EnergyWise Home"): "SC"}
+
+
 def main():
     aliases = load_kv(P("data", "crosswalk", "aliases.csv"), "utility_name", "hifld_name")
     scope_ovr = load_kv(P("data", "crosswalk", "scope_overrides.csv"), "utility_name", "scope")
@@ -84,7 +89,7 @@ def main():
         name, rto = r["utility_name"], r["rto"]
         scope = scope_ovr.get(name) or infer_scope(name, rto)
         prog = {
-            "n": r["program_name"], "cat": r["program_category"], "seg": r["customer_segment"],
+            "st": ";".join([r["state"]] + [s for (u0, n0), s in ALSO_IN.items() if name.startswith(u0) and r["program_name"].startswith(n0) and s != r["state"]]), "n": r["program_name"], "cat": r["program_category"], "seg": r["customer_segment"],
             "assets": r["eligible_assets"], "enroll": r["enrollment_basis"],
             "struct": r["incentive_structure"], "val": r["incentive_value_usd"],
             "limits": r["event_limits"], "tariff": r["tariff_schedule"],

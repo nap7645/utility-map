@@ -284,7 +284,18 @@ let matchStats = {matched:0, total:0, unmatchedPayload:[]};
    3726 Clay Electric Coop (IL) vs Clay Electric Cooperative (FL)
    57483 Liberty Utilities CalPeco (CA) vs Liberty's New Hampshire utility */
 const JOIN_EXCLUDE = new Set(['11788','3726','57483']);
+/* A multi-state utility shows the programs researched for the picked state. Others are counted, not listed. */
+const inState = (x,s) => !x.st || x.st==='*' || x.st.split(';').includes(s);
 function progsFor(p){
+  const u=joinFor(p), s=SEL[p.ID]; if(!u || !s) return u;
+  return {...u, programs:u.programs.filter(x=>inState(x,s))};
+}
+function otherStates(p){
+  const u=joinFor(p), s=SEL[p.ID], c={}; if(!s) return '';
+  (u?u.programs:[]).concat((PANE.rb||{})[String(p.ID)]||[]).filter(x=>!inState(x,s)&&!isClosed(x)&&segRe().test(x.seg||'')).forEach(x=>x.st.split(';').forEach(a=>c[a]=(c[a]||0)+1));
+  return Object.entries(c).sort((a,b)=>b[1]-a[1]).map(([a,n])=>`${n} for ${a}`).join(', ');
+}
+function joinFor(p){
   if(JOIN_EXCLUDE.has(String(p.ID))) return null;
   const u = DATA.utilities[norm(p.NAME)];
   if(!u) return null;
@@ -531,9 +542,10 @@ const SEL = {}, TAR_ALL = {};
 function setState(id, st){
   const o=((PANE.mx||{})[id]||{})[st]; if(!o) return;
   SEL[id]=st;
-  ['rv','bl','tou','doc'].forEach(k=>{ if(o[k]) PANE[k][id]=o[k]; else delete PANE[k][id]; });
+  ['rv','bl','tou','doc','dr'].forEach(k=>{ if(o[k]) PANE[k][id]=o[k]; else delete PANE[k][id]; });
   PANE.dg[id]=o.dg||{skip:1}; PANE.ev[id]=o.ev||{skip:1}; if(PANE.sus) delete PANE.sus[id];
   const t=TAR[id]; if(t&&t.t){ const all=TAR_ALL[id]||(TAR_ALL[id]=t.t); t.t=all.filter(x=>!x.w||x.w===st); }
+  if(t&&t.eia) t.eia.dyn=o.dyn;
 }
 const STN={AR:'Arkansas',DC:'District of Columbia|DC',DE:'Delaware',IA:'Iowa',ID:'Idaho',IL:'Illinois',IN:'Indiana(?! Michigan)',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',MD:'Maryland',MI:'(?<!Indiana )Michigan',MN:'Minnesota',MO:'Missouri',MT:'Montana',NC:'North Carolina',ND:'North Dakota',NM:'New Mexico',OK:'Oklahoma',OR:'Oregon',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VA:'(?<!West )Virginia',WA:'Washington',WI:'Wisconsin',WV:'West Virginia',WY:'Wyoming'};
 const namesState = (n,a) => new RegExp(`\\b(?:${STN[a]?STN[a]+'|':''}${a})\\b`).test(n||'');
@@ -629,7 +641,7 @@ function pricingHTML(p, u, t){
   const id=String(p.ID), pr=presenceOf(p), res=paneSeg==='res', dyn=(res&&t&&t.eia&&t.eia.dyn)||[];
   const ps=u?u.programs.filter(x=>segRe().test(x.seg||'') && !isClosed(x)):[], sc=((t&&t.t)||[]).filter(x=>x.s===(res?'R':'C'));
   const has=c=>ps.some(x=>c.includes(x.cat)), st=re=>sc.some(x=>re.test(x.ty||''));
-  const habit=pr?(res?pr.rh:pr.ch):'Unknown';
+  const habit=pr&&(!SEL[id]||!u||SEL[id]===u.state)?(res?pr.rh:pr.ch):'Unknown';   // the yes/no scan covered the researched state
   const row=(name,yes)=>`<span class="pz ${yes?'y':habit==='No'?'n':'u'}">${yes?'✓':habit==='No'?'✕':'?'} ${name}</span>`;
   let h=`<div class="sec"><h3>Pricing &amp; public data</h3><div class="pzs">`+
     row('Time of use', has(['TOU-Rate'])||st(/TOU/)||dyn.includes('TOU'))+
@@ -659,7 +671,7 @@ function pricingHTML(p, u, t){
 
 /* ---- technology ---- */
 const TECH=[['solar','Solar'],['storage','Storage'],['ev','EV'],['heat','Heat pump & water heater'],['tstat','Smart thermostat & AC']];
-const progsOf = (p,u) => (u?u.programs:[]).concat((PANE.rb||{})[String(p.ID)]||[]);
+const progsOf = (p,u) => (u?u.programs:[]).concat(((PANE.rb||{})[String(p.ID)]||[]).filter(x=>!SEL[p.ID]||inState(x,SEL[p.ID])));
 function techsOf(x){
   if(x.tech) return x.tech;
   const n=(x.n||'').toLowerCase(), a=(x.assets||'').toLowerCase(), ctl=/^(DR-|VPP)/.test(x.cat), out=[];
@@ -690,8 +702,9 @@ function techHTML(p, u){
     h+=`<details class="pg tech"><summary><b>${esc(label)}</b> <span class="ct">${open} open${m.length>open?`, ${m.length-open} closed`:''}</span></summary><div class="kv">`+
       m.map(x=>`<div class="tp${isClosed(x)?' closed':''}"><span class="kd ${kindOf(x)}">${kindOf(x)}</span> ${okUrl(x.url)?lnk(okUrl(x.url),x.n):esc(x.n)}`+
         `${isClosed(x)?' <i>(closed)</i>':/proposed|pending|pilot/i.test(x.status||'')?` <i>(${esc(x.status.toLowerCase())})</i>`:''}`+
-        `<div class="pc-names">${esc(clip(x.val||x.export||x.struct,170))}${x.end?` <span class="na">Listed through ${esc(x.end)}.</span>`:''}${x.tier==='Secondary'&&x.cat==='Rebate'?' <span class="na">Third-party source.</span>':''}</div></div>`).join('')+`</div></details>`;
+        `<div class="pc-names">${esc(clip(x.val||x.export||x.struct,170))}${x.end?` <span class="na">Listed through ${esc(x.end)}.</span>`:''}${x.tier==='Secondary'&&x.cat==='Rebate'?' <span class="na">Third-party source.</span>':''}${(PANE.ms||{})[p.ID]&&!x.st?' <span class="na">Source does not say which states qualify.</span>':''}${/;/.test(x.st||'')?` <span class="na">Offered in ${esc(x.st.replace(/;/g,', '))}; amounts may differ by state.</span>`:''}</div></div>`).join('')+`</div></details>`;
   });
+  const os=otherStates(p); if(os) h+=`<div class="pc-foot">Also on file: ${esc(os)}. Some may be offered in ${esc(stateOf(p,u))} too; only the listed state was checked.</div>`;
   return h+`<div class="pc-foot">“Nothing on file” does not mean none exists. Purchase rebates are researched for the larger utilities and regional programs only and change every program year; check the link.</div></div>`;
 }
 
@@ -812,7 +825,7 @@ function openDrawer(p){
   let h=`<div class="seg small pseg" role="radiogroup" aria-label="Customer type for this pane">`+
     [['res','Residential'],['ci','C&I']].map(([v,l])=>`<label><input type="radio" name="pseg" value="${v}"${paneSeg===v?' checked':''}><span>${esc(l)}</span></label>`).join('')+`</div>`;
   const ms=(PANE.ms||{})[String(p.ID)];
-  if(ms) h+=`<div class="stsw"><label>State <select id="stSel">${ms.map(m=>`<option value="${m[0]}"${m[0]===SEL[p.ID]?' selected':''}>${m[0]}, ${m[1]}% of customers</option>`).join('')}</select></label><div class="pc-foot">Changes rates, bills and solar billing. Programs below cover all states; check each one's terms.</div></div>`;
+  if(ms) h+=`<div class="stsw"><label>State <select id="stSel">${ms.map(m=>`<option value="${m[0]}"${m[0]===SEL[p.ID]?' selected':''}>${m[0]}, ${m[1]}% of customers</option>`).join('')}</select></label><div class="pc-foot">Changes rates, bills, solar billing and programs below.</div></div>`;
   if(PRES[String(p.ID)]) h+=`<div class="cmpadd"><button id="cmpAdd"></button><button id="cmpGo">Open comparison</button></div>`;
   if(pr && !IN_FOOTPRINT(pr.rto)) h+=`<div class="warn">Outside the researched area (${esc(pr.rto)}). Data may be incomplete.</div>`;
   h += snapshotHTML(p,u,t,dg)+ratebookHTML(p,u,t,rule,dg)+billHTML(p)+pricingHTML(p,u,t)+techHTML(p,u);
