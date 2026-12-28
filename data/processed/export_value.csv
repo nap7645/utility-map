@@ -24,52 +24,52 @@ eia_id_or_key,cents_per_kwh,low,high,note,confidence,source_url,last_verified
 14328,3.9,3.9,3.9,"Average over the year, 2026 applicants, before 9-year adder",Medium,https://nrgcleanpower.com/learning-center/nem-3-0-is-final/,2026-12-26
 17609,4.6,4.6,4.6,"Average over the year, 2026 applicants, before 9-year adder",Medium,https://nrgcleanpower.com/learning-center/nem-3-0-is-final/,2026-12-26
 16609,3.7,3.7,3.7,"Average over the year, 2026 applicants",Medium,https://nrgcleanpower.com/learning-center/nem-3-0-is-final/,2026-12-26
-AMES,3.191,3.191,3.191,"3-year wholesale average, 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-GREAT LAKES ENERGY COOPERATIVE,5.6,5.6,6.5,Fixed export rate,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-HOLLAND,6.25,5.24,7.25,Seasonal value of energy,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-LANSING,7.5,7.5,7.5,Fixed outflow credit,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-ENTERGY MISSISSIPPI,6.1,6.1,6.1,"Avoided cost plus DG adder, Feb 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+AMES,3.191,3.191,3.191,"Three-year wholesale average, systems connected since September 2025",High,https://www.cityofames.org/My-Government/Departments/Electric-Department/Electric-Rates,2026-12-28
+GREAT LAKES ENERGY COOPERATIVE,5.6,5.6,6.5,Fixed credit; 6.5 cents under the buy-all plan,High,https://www.gtlakes.com/wp-content/uploads/2026/03/DRE-Tariff-begins-12-1-25.pdf,2026-12-28
+HOLLAND,4.86,3.83,5.89,"Distributed energy value: 5.89 May-October, 3.83 November-April",High,https://www.hollandbpw.com/en/customer-service/rates/residential,2026-12-28
+LANSING,7.5,7.5,7.5,Energy and capacity value; the tariff resets it with market prices,Medium,https://lbwl.com/documents/distributed-generation-tariff,2026-12-28
+ENTERGY MISSISSIPPI,6.1,6.1,6.1,3.6 avoided cost plus 2.5 distributed generation adder,High,https://www.entergymississippi.com/wp-content/uploads/eml_nem.pdf,2026-12-28
 MISSISSIPPI POWER,5.73,5.59,6.01,2026 solar avoided energy cost 3.09-3.51 plus 2.5 cent adder,High,https://www.mississippipower.com/content/dam/mississippi-power/business/pricing-and-rates/2026/rate-adjustment-factors/BASIC%20AVOIDED%20ENERGY%20COST%20BULLETIN.pdf,2026-12-28
-ENTERGY TEXAS,3.7,3.587,3.866,"Avoided cost, 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+ENTERGY TEXAS,3.7,3.587,3.866,"2026 avoided cost: 3.87 May-September, 3.59 October-April",High,https://www.entergytexas.com/net-metering,2026-12-28
 DUKE ENERGY KENTUCKY,7.481,7.481,7.481,"Rider NM II, effective July 10, 2026",High,https://psc.ky.gov/tariffs/Electric/Duke%20Energy%20Kentucky/Tariff.pdf,2026-12-28
 KENTUCKY POWER,9.746,9.746,9.746,"Tariff N.M.S. II, residential",High,https://psc.ky.gov/tariffs/Electric/Kentucky%20Power%20Company/Tariff.pdf,2026-12-28
 KENTUCKY UTILITIES,7.534,7.534,7.534,"Rider NMS-2, issued March 2026",High,https://psc.ky.gov/tariffs/Electric/Kentucky%20Utilities%20Company/Tariff.pdf,2026-12-28
 LOUISVILLE GAS AND ELECTRIC,7.089,7.089,7.089,"Rider NMS-2, issued March 2026",High,https://psc.ky.gov/tariffs/Electric/Louisville%20Gas%20and%20Electric%20Company/Tariff.pdf,2026-12-28
 MONONGAHELA POWER,9.343,9.343,9.343,New customers since January 2025,Medium,https://ecogenamerica.com/solar-incentives/west-virginia/,2026-12-28
 WHEELING POWER,12.41,12.41,12.41,"New customers, commission order August 28, 2025",Medium,https://ecogenamerica.com/solar-incentives/west-virginia/,2026-12-28
-SACRAMENTO MUNICIPAL UTILITIES DIST,9.6,9.6,9.6,"Flat rate, Jun 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-ANAHEIM,4.5,3.75,9.38,Hourly; most solar hours are off-peak,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+SACRAMENTO MUNICIPAL UTILITIES DIST,9.6,9.6,9.6,"Flat rate, June 2026",High,https://www.smud.org/Rate-Information/Solar-and-Storage-Rate,2026-12-28
+ANAHEIM,5.0,4.77,11.94,Hourly through June 2027; most solar hours pay 4.77,High,https://www.anaheim.net/5768/NEM-20-Rates,2026-12-28
 GEORGIA POWER,7.2188,7.2188,7.2188,2026 solar avoided cost 3.2188 plus 4 cent adder,Medium,https://palmetto.com/local/georgia/,2026-12-28
 ALABAMA POWER,5.2,4.41,7.69,"Rate PAE, April 2023 sheet, averaged over solar hours; may have been revised. A $5.41 per kW monthly charge on solar owners (Rider RGB) offsets most of it",Low,https://www.alabamapower.com/content/dam/alabama-power/pdfs-docs/Rates/Rate_PAE.pdf,2026-12-28
 SOUTH CAROLINA PUBLIC SERVICE AUTHORITY,4.15,4.15,4.15,Rider DG-25; a 2027 replacement is pending,High,https://santeecooper.com/Rates/_pdfs/Adjustments/DG-25.pdf,2026-12-28
-JACKSON ELECTRIC MEMBER,4.32,4.32,4.32,"Avoided cost, 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+JACKSON ELECTRIC MEMBER,4.32,4.32,4.32,2026 avoided cost,High,https://www.jacksonemc.com/my-cooperative/rates/commercial-rates/net-metering-rider,2026-12-28
 COBB ELECTRIC MEMBERSHIP,5.121,5.121,5.121,"Schedule DG-1, February 2026",High,https://www.cobbemc.com/sites/default/files/documents/rates/residential/2026/0226_DG_Rate_Schedule.pdf,2026-12-28
-GREYSTONE POWER,2.855,2.855,2.855,"DG-2, 2021 rate, may be updated",Low,see DG tariff row in programs.csv / interconnection_utility.csv,
-WALTON ELECTRIC MEMBER,4.247,4.247,4.247,Rate through 2025; 2026 not published,Low,see DG tariff row in programs.csv / interconnection_utility.csv,
-BERKELEY ELECTRIC COOPERATIVE,6.03,6.03,6.03,2026,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-GREEN MOUNTAIN POWER,15.71,15.71,15.71,Blended rate less 5¢ siting adjustment,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-VERMONT ELECTRIC COOPERATIVE,15.71,15.71,15.71,Blended rate less 5¢ siting adjustment,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-BURLINGTON ELECTRIC,11.75,11.75,11.75,Blended rate less 4¢ siting adjustment,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-NEW HAMPSHIRE ELECTRIC COOPERATIVE,14.662,11.765,20.115,"First 2,000 kWh, Aug 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-HOLYOKE,6.3,6.3,6.3,"Credit on all output, approximate",Low,see DG tariff row in programs.csv / interconnection_utility.csv,
+GREYSTONE POWER,2.855,2.855,2.855,DG-2 sheet dated 2021; still the one posted,Low,https://www.greystonepower.com/sites/default/files/PDF/Rates/010522/Distributed%20Generation%20Service.pdf,2026-12-28
+WALTON ELECTRIC MEMBER,2.6,2.6,2.6,2026 avoided cost; was 4.247 through 2025,High,https://www.waltonemc.com/solar/rooftop-solar/selling-your-solar-power/,2026-12-28
+BERKELEY ELECTRIC COOPERATIVE,6.03,6.03,6.03,"2026, updated yearly",High,https://www.berkeleyelectric.coop/solar-energy,2026-12-28
+GREEN MOUNTAIN POWER,15.71,15.71,15.71,"20.71 statewide blended rate less 5 cent siting adjustment, 2026 order",High,https://puc.vermont.gov/sites/psbnew/files/documents/2026-biennial-final.pdf,2026-12-28
+VERMONT ELECTRIC COOPERATIVE,15.71,15.71,15.71,"20.71 statewide blended rate less 5 cent siting adjustment, 2026 order",High,https://puc.vermont.gov/sites/psbnew/files/documents/2026-biennial-final.pdf,2026-12-28
+BURLINGTON ELECTRIC,11.59,11.59,11.59,"16.59 blended rate less 5 cent siting adjustment, August 2026",High,https://www.burlingtonelectric.com/wp-content/uploads/2026_6_15-clean-BED-net_metering-tariff.pdf,2026-12-28
+NEW HAMPSHIRE ELECTRIC COOPERATIVE,14.662,11.765,20.115,"First 2,000 kWh a month, August 2026; 12.18 after that",High,https://www.nhec.com/wp-content/uploads/2026/06/Schedule_of_Rates_202608.pdf,2026-12-28
+HOLYOKE,6.3,6.3,6.3,"Wholesale credit on all output, approximate",Low,https://www.hged.com/residential/solar-energy-for-residential-customers.aspx,2026-12-28
 AUSTIN ENERGY,12.89,12.89,12.89,"Value of solar on all output, effective October 1, 2026",High,https://austinenergy.com/green-power/solar-solutions/value-of-solar-rate,2026-12-28
 PEDERNALES ELECTRIC COOPERATIVE,7.192,4.348,16.184,"Sustainable Power Credit, March 2026; time-of-use option in range",High,https://mypec.com/?p=11367,2026-12-28
 DENTON COUNTY ELECTRIC COOPERATIVE,8.53,8.35,8.53,August 2026; varies monthly,High,https://www.coserv.com/energy-solutions/solar/solar-installations/,2026-12-28
 ARIZONA PUBLIC SERVICE,5.554,5.554,5.554,"Applicants September 2026-August 2027, locked 10 years",High,https://netmeteringbystate.com/states/arizona/,2026-12-28
-SALT RIVER PROJECT,3.45,3.45,3.45,E-13 export plan,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+SALT RIVER PROJECT,3.45,3.45,3.45,E-13 export plan,High,https://www.srpnet.com/price-plans/residential-electric/solar/compare-solar-plans,2026-12-28
 TUCSON ELECTRIC POWER,4.62,4.62,4.62,"Applicants October 2026-September 2027, locked 10 years",Medium,https://electricrates.org/arizona/,2026-12-28
-UNS ELECTRIC,6.8,6.8,6.8,Oct 2024-Sep 2025 rate,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-SULPHUR SPRINGS VALLEY E C,7.117,7.117,7.117,"Proposed first-year rate, not confirmed final",Low,see DG tariff row in programs.csv / interconnection_utility.csv,
+UNS ELECTRIC,5.51,5.51,5.51,Applicants October 2026-September 2027,High,https://docs.uesaz.com/wp-content/uploads/801-UNSE-Statement-of-Charges.pdf,2026-12-28
+SULPHUR SPRINGS VALLEY E C,7.117,7.117,7.117,Proposed first-year rate; the approved rate was not found,Low,https://blog.netzerosolar.net/solar-policy/ssvecs-proposals-mean-solar/,2026-12-28
 PACIFICORP,4.36,4.033,4.855,"Utah Schedule 137, March 2026: 4.855 June-September, 4.033 October-May",High,https://netmeteringbystate.com/states/utah/,2026-12-28
 IDAHO POWER,3.1,2.9019,15.6836,Most solar hours are off-peak; 15.68 on summer evenings,Medium,https://docs.idahopower.com/pdfs/ServiceBilling/customerservice/billinserts/Brochure_ConsumerInfo_Idaho_CG_WEB.pdf,2026-12-28
 HAWAIIAN ELECTRIC,13.5,13.5,32.9,Oahu daytime rate; evening peak is the high end,High,https://www.hawaiianelectric.com/products-and-services/smart-renewable-energy-programs/smart-renewable-energy-export,2026-12-28
 HAWAII ELECTRIC LIGHT,10.6,10.6,23.1,Hawaii Island daytime rate; evening peak is the high end,High,https://www.hawaiianelectric.com/products-and-services/smart-renewable-energy-programs/smart-renewable-energy-export,2026-12-28
 MAUI ELECTRIC,6.6,6.6,18.2,Maui daytime rate; evening peak is the high end,High,https://www.hawaiianelectric.com/products-and-services/smart-renewable-energy-programs/smart-renewable-energy-export,2026-12-28
-KAUAI ISLAND UTILITIES COOPERATIVE,18.8,18.8,18.8,"2025 average, oil-indexed",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-LONGMONT,9.05,9.05,9.05,Generation credit,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-NASHVILLE ELECTRIC SERVICE,3.2,3.069,3.244,Plus monthly TVA fuel charge,Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-GAINESVILLE REGIONAL UTILITIES,3.5,3.5,3.5,"Fuel adjustment rate, 2024, varies monthly",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
-EUGENE,3.99,3.99,3.99,"Monthly excess, 2026",Medium,see DG tariff row in programs.csv / interconnection_utility.csv,
+KAUAI ISLAND UTILITIES COOPERATIVE,18.8,18.8,18.8,"2025 filing average, tied to oil prices",Medium,https://kiuc.coop/sites/default/files/2025-05/2-2025-schedule-q.pdf,2026-12-28
+LONGMONT,9.05,9.05,9.05,Generation credit,High,https://longmontcolorado.gov/longmont-power-communications/powering-our-community/residential-rates/,2026-12-28
+NASHVILLE ELECTRIC SERVICE,3.2,3.069,3.244,Plus monthly TVA fuel charge; October 2024 guidelines,Medium,https://www.nespower.com/-/media/project/nes/common/pdfs/nesolar-savings/nesolar-guidelines---102024.pdf,2026-12-28
+GAINESVILLE REGIONAL UTILITIES,4.5,3.5,4.5,"Fuel adjustment, worked out from the November 2026 price; varies monthly",Medium,https://callmepower.com/fl/utility/gainesville-regional-utilities,2026-12-28
+EUGENE,3.99,2.67,3.99,2026; falls to 2.67 in February 2027,High,https://www.eweb.org/environment-and-climate/solar-electric/solar-generation-rates,2026-12-28
 2248,2.854,2.51,3.401,"TVA standard price, December 2026; changes monthly",Medium,https://energyright.com/wp-content/uploads/2026/12/December-2026-DPP-Guidelines-for-Publish.pdf,2026-12-28
 14724,2.854,2.51,3.401,"TVA standard price, December 2026; changes monthly",Medium,https://energyright.com/wp-content/uploads/2026/12/December-2026-DPP-Guidelines-for-Publish.pdf,2026-12-28
 20130,2.854,2.51,3.401,"TVA standard price, December 2026; changes monthly",Medium,https://energyright.com/wp-content/uploads/2026/12/December-2026-DPP-Guidelines-for-Publish.pdf,2026-12-28
@@ -173,24 +173,24 @@ EUGENE,3.99,3.99,3.99,"Monthly excess, 2026",Medium,see DG tariff row in program
 947,2.854,2.51,3.401,"TVA standard price, December 2026; changes monthly",Medium,https://energyright.com/wp-content/uploads/2026/12/December-2026-DPP-Guidelines-for-Publish.pdf,2026-12-28
 9612,2.854,2.51,3.401,"TVA standard price, December 2026; changes monthly",Medium,https://energyright.com/wp-content/uploads/2026/12/December-2026-DPP-Guidelines-for-Publish.pdf,2026-12-28
 9777,2.854,2.51,3.401,"TVA standard price, December 2026; changes monthly",Medium,https://energyright.com/wp-content/uploads/2026/12/December-2026-DPP-Guidelines-for-Publish.pdf,2026-12-28
-1892,6.16,6.16,6.16,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
+1892,6.6962,6.6962,6.6962,"Member production credit, updated yearly",High,https://bluebonnet.coop/renewable-rate-information,2026-12-28
 7752,8.5,8.5,8.5,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
-6182,6.6,6.6,6.6,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
-18976,7.68,7.68,7.68,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
+6182,6.0,6.0,6.0,"About 6 cents, from the co-op",Medium,https://farmerselectric.coop/energy-solutions/renewable-generation/,2026-12-28
+18976,5.1889,5.1889,5.1889,"Avoided cost, prior-year average",High,https://www.tvec.net/der/,2026-12-28
 2409,5.66,5.66,5.66,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
 13830,6.25,6.25,6.25,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
 3940,5.49,5.49,5.49,"Avoided cost, re-read December 2026 by a third party",Medium,https://theday.company/tx/solar-buyback-plans,2026-12-28
 4975,4.39,4.39,4.39,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
 1175,3.43,3.43,3.43,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
 20927,9.1,9.1,9.1,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
-12268,4.99,4.99,4.99,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
-16638,6.55,6.55,6.55,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
-7129,6.28,6.28,6.28,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
+12268,4.165,4.046,4.223,2026 average; set monthly,High,https://medinaec.org/avoidedcost,2026-12-28
+16638,6.87,6.2,7.1,2026 average; set monthly,High,https://sbec.org/distributed-generation-credit,2026-12-28
+7129,6.276,6.276,6.276,"Received credit, reviewed yearly; posting date unclear",Medium,https://gus.georgetown.org/?p=3905,2026-12-28
 19806,4.0,4.0,4.0,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
-28604,7.3,7.3,7.3,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
-55982,4.81,4.81,4.81,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
+28604,7.045,7.045,7.045,Power supply charge only,High,https://www.kpub.com/save-energy-money/solar-energy/,2026-12-28
+55982,4.81,4.81,4.81,Avoided cost,High,https://www.hotec.coop/solar-energy-faqs,2026-12-28
 11364,4.6,4.6,4.6,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
-16461,6.6,6.6,6.6,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
+16461,6.6,6.6,6.6,Wholesale rate,High,https://www.rcelectric.org/solar/,2026-12-28
 8898,5.9,5.9,5.9,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
 10009,1.5,1.5,1.5,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
 14424,5.73,5.73,5.73,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
@@ -204,7 +204,7 @@ EUGENE,3.99,3.99,3.99,"Monthly excess, 2026",Medium,see DG tariff row in program
 4146,6.0,6.0,6.0,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
 6183,4.28,4.28,4.28,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
 16057,5.5,5.5,5.5,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
-1591,5.67,5.67,5.67,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
+1591,5.6669,5.6669,5.6669,"Excess generation offset, 2026",High,https://bigcountry.coop/sites/default/files/PDF/Rates%2C%20Charges%2C%20and%20Fees%20as%20of%202026.pdf,2026-12-28
 10649,6.0,6.0,6.0,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
 10625,4.0,4.0,4.0,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28
 6173,7.19,7.19,7.19,"Avoided cost, February 2024 survey; may have changed",Low,https://www.citizen.org/article/eclipsing-progress/,2026-12-28

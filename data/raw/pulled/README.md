@@ -1,0 +1,136 @@
+# Documents to pull by hand
+
+Open the link in your browser, save as the name shown, put it in this folder. Largest utilities first.
+
+- [ ] **DUKE ENERGY CAROLINAS, LLC**, NC (1,961,108 homes): Residential rate sheet. [Link](https://www.duke-energy.com/-/media/pdfs/for-your-home/rates/electric-sc/scschedulees.pdf?rev=774439a477a144c7bf4a5fb2c8929de1) · save as `5416.pdf`
+- [ ] **DUKE ENERGY FLORIDA, LLC**, FL (1,819,962 homes): Residential rate sheet. [Link](https://www.duke-energy.com/-/media/pdfs/for-your-home/rates/rates-fl/pe-rates-rs-1.pdf?rev=7013e7ad661a4cf0ae54c7b1170112c4) · save as `6455.pdf`
+- [ ] **Progress Energy Carolinas Inc**, NC (1,383,941 homes): Peak and off-peak prices: Residential Time of Use (R-TOU) Single Phase; Residential rate sheet. [Link](https://www.duke-energy.com/-/media/pdfs/for-your-home/rates/dep-nc/leaf-no-502-schedule-r-tou.pdf) · [Second link](https://www.duke-energy.com/-/media/pdfs/for-your-home/rates/dep-sc/leaf-no-500-schedule-res.pdf?rev=056644a5009a43279c85415e1db39add) · save as `3046.pdf` and `3046-2.pdf`
+- [ ] **Northern States Power Co - Minnesota**, MN (1,243,236 homes): Peak and off-peak prices: Residential TOD Overhead Standard (A02). [Link](https://xcelnew.my.salesforce.com/sfc/p/#1U0000011ttV/a/8b000002fjAV/BD4.UWYqhUeD9gdYeItnN3efY8274cNpjireIfBgkU8) · save as `13781.pdf`
+- [ ] **PUGET SOUND ENERGY INC**, WA (1,104,338 homes): Residential rate sheet. [Link](https://www.pse.com/-/media/Project/PSE/Portal/Rate-documents/Summary/summ_elec_prices_2025_02_01.pdf?rev=02ceb6b0d96f438bb444f3f1c1486bd0&sc_lang=en) · save as `15500.pdf`
+- [ ] **Appalachian Power (Virginia)**, VA (815,235 homes): Peak and off-peak prices: R.S.-T.O.D. Residential Time-of-Day. [Link](https://www.appalachianpower.com/company/about/rates/va/rate-plans) · save as `733.pdf`
+- [ ] **Duke Energy Indiana Inc**, IN (808,572 homes): Peak and off-peak prices: RS - Residential Service TOU; Residential rate sheet. [Link](https://www.duke-energy.com/-/media/pdfs/for-your-home/rates/electric-in/iurc-16/tariff-no-06-5-optional-rate-rs-time-of-use-svc.pdf) · [Second link](https://www.duke-energy.com/-/media/pdfs/for-your-home/rates/electric-in/iurc-16/tariff-no-06-rate-rs-residential-electric-svc.pdf?rev=48de7abbf11143eb9eb47ea57e028603) · save as `15470.pdf` and `15470-2.pdf`
+- [ ] **Oklahoma Gas & Electric Co**, OK (716,295 homes): Peak and off-peak prices: Residential Service Time-Of-Use(R-TOU). [Link](https://www.oge.com/wps/portal/ord/residential/pricing-options/smart-hours) · save as `14063.pdf`
+- [ ] **DUQUESNE LIGHT CO**, PA (553,124 homes): Residential rate sheet. [Link](https://duquesnelight.com/docs/default-source/default-document-library/currenttariff_95_25.pdf) · save as `5487.pdf`
+- [ ] **ENTERGY TEXAS INC.**, TX (469,094 homes): Residential rate sheet. [Link](http://www.entergy-texas.com/your_home/tariffs.aspx) · save as `55937.pdf`
+- [ ] **WISCONSIN POWER & LIGHT CO**, WI (440,746 homes): Residential rate sheet. [Link](https://www.alliantenergy.com/-/media/alliant/documents/accountandbilling/ratesandtariffs/wplresidentialratesummary.pdf?la=en&hash=333E7E05440DFBE1326467A6D92B98BC) · save as `20856.pdf`
+- [ ] **INTERSTATE POWER AND LIGHT CO**, IA (419,451 homes): Residential rate sheet. [Link](https://www.alliantenergy.com/-/media/alliant/documents/accountandbilling/ratesandtariffs/iowaelectricrates/electricresidentialserviceusage.pdf?la=en&hash=F3163B2E54C59E38081D56681A0FF49F) · save as `9417.pdf`
+- [ ] **Westar Energy Inc**, KS (343,712 homes): Peak and off-peak prices: TOU (Time of Use). [Link](https://www.evergy.com/-/media/documents/billing/kansas-central/residential/time-of-use-12212023.pdf) · save as `22500.pdf`
+- [ ] **Central Hudson Gas & Elec Corp**, NY (270,607 homes): Peak and off-peak prices: S.C. No. 6 Residential Time-of-Use (initiated after 12/1/17). [Link](https://www.cenhud.com/rates) · save as `3249.pdf`
+- [ ] **JACKSON ELECTRIC MEMBER CORP - (GA)**, GA (245,849 homes): Residential rate sheet. [Link](https://www.jacksonemc.com/assets/uploads/pdfs/rates/2026/A-26.pdf) · save as `9601.pdf`
+- [ ] **SOUTHWESTERN PUBLIC SERVICE CO**, TX (223,685 homes): Solar buyback (avoided cost) rate. [Link](https://www.xcelenergy.com/staticfiles/xe-responsive/Company/Rates%20&%20Regulations/Rate%201,%20Rev.%2016%20-%20Residential%20Service%20(Oct%2019,%202023).pdf) · save as `17718.pdf`
+- [ ] **IMPERIAL IRRIGATION DISTRICT**, CA (142,916 homes): Residential rate sheet. [Link](https://www.iid.com/power/rates-regulations/rate-update) · save as `9216.pdf`
+- [ ] **City of Anaheim (Anaheim Public Utilities)**, CA (107,148 homes): Peak and off-peak prices: TOU-2 - Domestic Time-of-Use; Residential rate sheet. [Link](https://www.anaheim.gov/DocumentCenter/View/25947/Developmental-Schedule-D-TOU-2-050119) · save as `590.pdf`
+- [ ] **GUADALUPE VALLEY ELEC COOP INC**, TX (95,358 homes): Solar buyback (avoided cost) rate. [Link](https://www.gvec.org/wp-content/uploads/2025/05/GVECTariffEffective1112025.pdf) · save as `7752.pdf`
+- [ ] **JONES-ONSLOW ELEC MEMBER CORP**, NC (81,070 homes): Residential rate sheet. [Link](https://starw1.ncuc.gov/NCUC/ViewFile.aspx?Id=869ebcf9-53c0-4161-8aaa-89a53e63bbe7) · save as `9837.pdf`
+- [ ] **CITY OF GLENDALE - (CA)**, CA (78,071 homes): Residential rate sheet. [Link](http://www.glendalewaterandpower.com/rates/electric_residential.aspx) · save as `7294.pdf`
+- [ ] **CITY OF FORT COLLINS - (CO)**, CO (71,804 homes): Residential rate sheet. [Link](https://www.fortcollins.gov/Services/Utilities/Pay-My-Bill/Rates) · save as `6604.pdf`
+- [ ] **CITY OF GARLAND - (TX)**, TX (70,627 homes): Residential rate sheet. [Link](http://www.gpltexas.org/residential/residential-rates) · save as `6958.pdf`
+- [ ] **UNITIL ENERGY SYSTEMS**, NH (69,081 homes): Residential rate sheet. [Link](https://unitil.com/sites/default/files/2024-01/NH-Residential-Electric-Rates.pdf) · save as `24590.pdf`
+- [ ] **CITY OF DENTON - (TX)**, TX (63,757 homes): Residential rate sheet. [Link](http://www.cityofdenton.com/Home/ShowDocument?id=17274) · save as `5063.pdf`
+- [ ] **PEACE RIVER ELECTRIC COOP, INC**, FL (62,018 homes): Residential rate sheet. [Link](http://www.preco.org/default.aspx) · save as `14606.pdf`
+- [ ] **MOUNTAIN VIEW ELEC ASSN, INC**, CO (61,343 homes): Residential rate sheet. [Link](http://www.mvea.coop/residence/electric-rates/) · save as `13058.pdf`
+- [ ] **CITY OF PASADENA - (CA)**, CA (58,602 homes): Residential rate sheet. [Link](http://cityofpasadena.net/waterandpower/electric-rates/) · save as `14534.pdf`
+- [ ] **CITY OF NAPERVILLE - (IL)**, IL (57,225 homes): Residential rate sheet. [Link](https://library.municode.com/index.aspx?clientId=14853&stateId=13&stateName=Illinois) · save as `13208.pdf`
+- [ ] **CITY OF SANTA CLARA - (CA)**, CA (54,000 homes): Residential rate sheet. [Link](http://www.siliconvalleypower.com/for-residents/rates||http://santaclaraca.gov/government/departments/finance/my-utilities-account/help-paying-my-bill) · save as `16655.pdf`
+- [ ] **CARROLL ELECTRIC MEMBER CORP - (GA)**, GA (53,707 homes): Residential rate sheet. [Link](http://www.cemc.com/mainNav/myHome/pricing.aspx) · save as `3081.pdf`
+- [ ] **NUECES ELECTRIC COOPERATIVE**, TX (49,903 homes): Solar buyback (avoided cost) rate. [Link](https://nueceselectric.org/rates-fees) · save as `13830.pdf`
+- [ ] **BROWNSVILLE PUBLIC UTILITIES BOARD**, TX (48,500 homes): Solar buyback (avoided cost) rate. [Link](https://www.brownsville-pub.com) · save as `2409.pdf`
+- [ ] **CITY OF COLLEGE STATION - (TX)**, TX (42,531 homes): Residential rate sheet. [Link](http://library.municode.com/HTML/15047/level2/CD_ORD_CH11UT.html#CD_ORD_CH11UT_S11-4ELSE) · save as `3940.pdf`
+- [ ] **MOHAVE ELECTRIC COOPERATIVE, INC.**, AZ (41,741 homes): Residential rate sheet. [Link](https://www.mohaveelectric.com/wp-content/uploads/Revised-Standard-OfferTariffs-06-16-23.pdf) · save as `21538.pdf`
+- [ ] **DEEP EAST TEXAS ELEC COOP INC**, TX (40,593 homes): Solar buyback (avoided cost) rate. [Link](https://www.deepeast.com) · save as `4975.pdf`
+- [ ] **DIXIE ELECTRIC POWER ASSN**, MS (37,963 homes): Residential rate sheet. [Link](http://www.dixieepa.com/myBusiness/rateSchedule.aspx) · save as `5175.pdf`
+- [ ] **CITY OF LOVELAND - (CO)**, CO (37,387 homes): Residential rate sheet. [Link](http://www.cityofloveland.org/modules/showdocument.aspx?documentid=18009) · save as `11256.pdf`
+- [ ] **CITY OF ROCK HILL - (SC)**, SC (36,786 homes): Residential rate sheet. [Link](http://www.cityofrockhill.com/dynSubPageSub.aspx?deptID=9999&pLinkID=441&parentID=19) · save as `16195.pdf`
+- [ ] **WOOD COUNTY ELECTRIC COOP, INC**, TX (36,173 homes): Solar buyback (avoided cost) rate. [Link](https://www.wcec.org/your-account/rates-line-extension-charges/) · save as `20927.pdf`
+- [ ] **FRENCH BROAD ELEC MEMBER CORP**, NC (36,049 homes): Residential rate sheet. [Link](http://www.frenchbroademc.com/rateschedule.cfm) · save as `6784.pdf`
+- [ ] **BANDERA ELECTRIC COOP, INC**, TX (35,906 homes): Solar buyback (avoided cost) rate. [Link](http://www.banderaelectric.com/rates) · save as `1175.pdf`
+- [ ] **PENINSULA LIGHT COMPANY**, WA (35,595 homes): Residential rate sheet. [Link](http://www.penlight.org/memberServices/myCooperative/rateSchedule.aspx) · save as `14668.pdf`
+- [ ] **SOUTH CENTRAL INDIANA REMC**, IN (35,216 homes): Residential rate sheet. [Link](http://www.sciremc.com/documents/RateScheduleRS-TOU2010.pdf) · save as `12929.pdf`
+- [ ] **CORN BELT ENERGY CORPORATION**, IL (34,952 homes): Residential rate sheet. [Link](http://www.cornbeltenergy.com/images/pdfs/701-01%20northern%20rate%201%20effective%2004-07.pdf) · save as `4362.pdf`
+- [ ] **CITY OF TAUNTON**, MA (34,952 homes): Residential rate sheet. [Link](https://www.tmlp.com/pdf/2022_Residential_Rates_Update.pdf) · save as `18488.pdf`
+- [ ] **PUD NO 3 OF MASON COUNTY**, WA (34,378 homes): Residential rate sheet. [Link](http://www.masonpud3.org/rates/residential.aspx) · save as `15419.pdf`
+- [ ] **ELECTRICAL DIST NO3 PINAL COUNTY**, AZ (32,951 homes): Residential rate sheet. [Link](http://www.ed3online.org/view/70) · save as `30518.pdf`
+- [ ] **CITY OF WILSON**, NC (32,472 homes): Residential rate sheet. [Link](http://www.wilsonnc.org/departments/wilsonenergy/electricdistribution/electricrates/) · save as `20785.pdf`
+- [ ] **Randolph Electric Member Corp**, NC (31,531 homes): Peak and off-peak prices: Residential A28TOU - SINGLE-PHASE TIME OF USE SERVICE. [Link](https://www.randolphemc.com/sites/default/files/documents/My%20ACCOUNT/My%20Usage/RATES/2025/Rates/A28_0525.pdf) · save as `15671.pdf`
+- [ ] **CONWAY CORPORATION**, AR (31,376 homes): Residential rate sheet. [Link](http://www.conwaycorp.com/Services/Electric/RatesServices.aspx#NIGHTTIMEOUTDOORLIGHTINGSERVICEEffectiveDateJanuary2006Ordinance005143) · save as `4280.pdf`
+- [ ] **PUD NO 1 OF CLALLAM COUNTY**, WA (30,934 homes): Residential rate sheet. [Link](http://www.clallampud.net/electric/electric_rates_info.asp) · save as `3644.pdf`
+- [ ] **BLACK RIVER ELECTRIC COOP, INC - (SC)**, SC (30,874 homes): Residential rate sheet. [Link](http://www.blackriver.coop/residential.aspx) · save as `1763.pdf`
+- [ ] **BLUE RIDGE MOUNTAIN EMC - (GA)**, GA (30,863 homes): Residential rate sheet. [Link](http://www.brmemc.com/Electric_Rate_Sheet.aspx) · save as `1891.pdf`
+- [ ] **PIEDMONT ELECTRIC MEMBER CORP**, NC (30,640 homes): Residential rate sheet. [Link](http://www.pemc.coop/rateSchedules.aspx) · save as `15023.pdf`
+- [ ] **CITY OF DOTHAN - (AL)**, AL (26,932 homes): Residential rate sheet. [Link](http://library.municode.com/index.aspx?clientId=10658) · save as `5309.pdf`
+- [ ] **CITY OF RICHLAND - (WA)**, WA (26,340 homes): Residential rate sheet. [Link](http://www.ci.richland.wa.us/DocumentCenter/View/5946) · save as `15979.pdf`
+- [ ] **CITY OF PALO ALTO - (CA)**, CA (25,672 homes): Residential rate sheet. [Link](http://www.cityofpaloalto.org/gov/depts/utl/residents/rates.asp) · save as `14401.pdf`
+- [ ] **CITY OF AMES - (IA)**, IA (25,123 homes): Residential rate sheet. [Link](http://www.cityofames.org/index.aspx?page=113) · save as `554.pdf`
+- [ ] **CITY OF ROCKY MOUNT - (NC)**, NC (24,395 homes): Residential rate sheet. [Link](http://www.rockymountnc.gov/utilities/rates.html) · save as `16226.pdf`
+- [ ] **CITY OF GALLATIN - (TN)**, TN (23,744 homes): Residential rate sheet. [Link](http://www.gallatinelectric.com/gallatin-electric-rates.php) · save as `6923.pdf`
+- [ ] **BROAD RIVER ELECTRIC COOP, INC**, SC (23,660 homes): Residential rate sheet. [Link](http://www.broadriverelectric.com/content/retail-rate-schedules) · save as `2212.pdf`
+- [ ] **BEAR VALLEY ELECTRIC SERVICE**, CA (23,395 homes): Residential rate sheet. [Link](http://www.aswater.com/Organization/Rates_and_Regulations/Bear_Valley_Electric/SchD.pdf) · save as `17612.pdf`
+- [ ] **WIREGRASS ELECTRIC COOP, INC**, AL (22,857 homes): Residential rate sheet. [Link](http://www.wiregrass.coop/myHome/aboutrates/rates.aspx) · save as `20841.pdf`
+- [ ] **HOUSTON COUNTY ELEC COOP INC**, TX (21,761 homes): Solar buyback (avoided cost) rate. [Link](https://www.houstoncountyelec.com) · save as `8898.pdf`
+- [ ] **VICTORIA ELECTRIC COOP, INC**, TX (21,716 homes): Solar buyback (avoided cost) rate. [Link](https://www.victoriaelectric.coop) · save as `19806.pdf`
+- [ ] **CITY OF ORANGEBURG - (SC)**, SC (20,682 homes): Residential rate sheet. [Link](http://www.orbgdpu.com/PDF%20files/Electric%20-%20Code%202X%20-%20Interdepartmental%20Interruptible.pdf) · save as `14164.pdf`
+- [ ] **HAMILTON COUNTY ELEC COOP ASSN**, TX (19,876 homes): Residential rate sheet; Solar buyback (avoided cost) rate. [Link](https://www.hamiltonelectric.coop/new-service/rates-fees/) · save as `7979.pdf`
+- [ ] **MARYVILLE UTILITIES**, TN (19,485 homes): Residential rate sheet. [Link](http://www.maryvillegov.com/uploads/8/2/6/7/8267180/electric_rates.pdf) · save as `11789.pdf`
+- [ ] **PEE DEE ELECTRIC MEMBER CORP**, NC (19,435 homes): Residential rate sheet. [Link](http://www.pdemc.com/Services/RatesandFees/tabid/73/Default.aspx) · save as `14717.pdf`
+- [ ] **TAYLOR ELECTRIC COOP INC - (TX)**, TX (19,215 homes): Solar buyback (avoided cost) rate. [Link](https://taylorelectric.org/sites/default/files/RATES%201-1-2026.pdf) · save as `27369.pdf`
+- [ ] **NAVARRO COUNTY ELEC COOP, INC**, TX (19,029 homes): Solar buyback (avoided cost) rate. [Link](https://navarroec.com) · save as `13332.pdf`
+- [ ] **KANKAKEE VALLEY RURAL E M C**, IN (19,027 homes): Residential rate sheet. [Link](http://www.kvremc.com/allrates.aspx) · save as `9999.pdf`
+- [ ] **CITY OF LEXINGTON - (NC)**, NC (18,282 homes): Residential rate sheet. [Link](http://www.lexingtonnc.net/modules/showdocument.aspx?documentid=1887) · save as `10966.pdf`
+- [ ] **TRI-COUNTY RURAL ELEC COOP INC (PA)**, PA (18,214 homes): Residential rate sheet. [Link](http://www.tri-countyrec.com/content/rates-electric-service) · save as `40290.pdf`
+- [ ] **CITY OF LEXINGTON - (TN)**, TN (17,991 homes): Residential rate sheet. [Link](http://www.lexingtonnc.net/publicutilities/downloads/Current%20Electric%20Rates.pdf) · save as `10968.pdf`
+- [ ] **SOUTH LOUISIANA ELEC COOP ASSN**, LA (17,335 homes): Residential rate sheet. [Link](http://www.sleca.com/BusDevelopment/Rate%20Information.ASP) · save as `17565.pdf`
+- [ ] **CITY OF FOUNTAIN**, CO (17,088 homes): Residential rate sheet. [Link](http://www.fountaincolorado.org/egov/documents/1485878813_48533.pdf) · save as `6638.pdf`
+- [ ] **SOUTH ALABAMA ELEC COOP, INC**, AL (16,940 homes): Residential rate sheet. [Link](http://www.southaec.com/content.cfm?id=2024) · save as `17534.pdf`
+- [ ] **PUD NO 1 OF DOUGLAS COUNTY**, WA (16,909 homes): Residential rate sheet. [Link](http://www.douglaspud.org/Documents/Current%20Rates.pdf) · save as `5326.pdf`
+- [ ] **OSAGE VALLEY ELEC COOP ASSN**, MO (16,710 homes): Residential rate sheet. [Link](http://www.osagevalley.com/rate_schedule.php) · save as `14192.pdf`
+- [ ] **CITY OF EAST POINT - (GA)**, GA (16,204 homes): Residential rate sheet. [Link](http://www.eastpointcity.org/DocumentView.aspx?DID=2148) · save as `5582.pdf`
+- [ ] **COOKE COUNTY ELEC COOP ASSN**, TX (16,192 homes): Solar buyback (avoided cost) rate. [Link](https://pentex.com) · save as `4262.pdf`
+- [ ] **CITY OF FLORESVILLE**, TX (16,149 homes): Solar buyback (avoided cost) rate. [Link](https://www.felps.us/rate-tariffs/) · save as `6427.pdf`
+- [ ] **CITY OF GREENVILLE - (TX)**, TX (16,117 homes): Solar buyback (avoided cost) rate. [Link](https://www.geus.org) · save as `7634.pdf`
+- [ ] **OVERTON POWER DISTRICT NO 5**, NV (15,852 homes): Residential rate sheet. [Link](http://www.opd5.com/Rates.aspx) · save as `14245.pdf`
+- [ ] **CITY OF WESTERVILLE - (OH)**, OH (15,791 homes): Residential rate sheet. [Link](https://www.westerville.org/services/electric/rates) · save as `20477.pdf`
+- [ ] **CITY OF MESA - (AZ)**, AZ (15,507 homes): Residential rate sheet. [Link](http://www.mesaaz.gov/custserv/pdf/UtilityRatebook.pdf) · save as `12351.pdf`
+- [ ] **Lorain-Medina R E C, Inc**, OH (15,298 homes): Peak and off-peak prices: Residential Rate TOD. [Link](https://www.lmre.org/rates) · save as `11200.pdf`
+- [ ] **CITY OF MARQUETTE - (MI)**, MI (15,202 homes): Residential rate sheet. [Link](https://www.mblp.org/residential.php?rates) · save as `11701.pdf`
+- [ ] **TRI-COUNTY ELECTRIC COOP, INC (OK)**, OK (15,072 homes): Residential rate sheet. [Link](http://tri-countyelectric.coop/rates.aspx) · save as `19160.pdf`
+- [ ] **TOWN OF MIDDLEBOROUGH - (MA)**, MA (14,978 homes): Residential rate sheet. [Link](http://www.mged.com/sites/mge/files/rate_schedules_total_book_current.pdf) · save as `12473.pdf`
+- [ ] **CITY OF ST CHARLES - (IL)**, IL (14,901 homes): Residential rate sheet. [Link](http://www.stcharlesil.gov/sites/default/files/city_code/t13-ch08.pdf) · save as `17860.pdf`
+- [ ] **FAYETTE ELECTRIC COOP, INC**, TX (14,439 homes): Solar buyback (avoided cost) rate. [Link](https://fayette.coop/understanding-fecs-latest-rate-adjustment) · save as `6183.pdf`
+- [ ] **CITY OF FREMONT - (NE)**, NE (14,170 homes): Residential rate sheet. [Link](http://www.fremontne.gov/DocumentCenter/View/2443) · save as `6779.pdf`
+- [ ] **CITY OF GILLETTE - (WY)**, WY (14,134 homes): Residential rate sheet. [Link](http://www.gillettewy.gov/Modules/ShowDocument.aspx?documentid=430) · save as `7222.pdf`
+- [ ] **CITY OF PONCA CITY - (OK)**, OK (13,907 homes): Residential rate sheet. [Link](http://www.poncacityok.gov/DocumentCenter/Home/View/820) · save as `15202.pdf`
+- [ ] **KARNES ELECTRIC COOP INC**, TX (13,599 homes): Solar buyback (avoided cost) rate. [Link](https://www.karnesec.org/service/residential-rates/) · save as `10009.pdf`
+- [ ] **CITY OF GRIFFIN - (GA)**, GA (13,584 homes): Residential rate sheet. [Link](http://www.cityofgriffin.com/LinkClick.aspx?fileticket=Wvm4ql_kS3U%3d&tabid=330&mid=808) · save as `7679.pdf`
+- [ ] **NORTH ALABAMA ELECTRIC COOP**, AL (13,121 homes): Residential rate sheet. [Link](http://www.naecoop.com/RatesSchedule.asp) · save as `13669.pdf`
+- [ ] **LAMAR COUNTY ELEC COOP ASSN**, TX (13,121 homes): Solar buyback (avoided cost) rate. [Link](https://www.lamarelectric.coop) · save as `10649.pdf`
+- [ ] **ALBEMARLE ELECTRIC MEMBER CORP**, NC (12,810 homes): Residential rate sheet. [Link](http://aemc.coop/Services/Charges.aspx) · save as `240.pdf`
+- [ ] **TOWN OF NORTH ATTLEBOROUGH - (MA)**, MA (12,650 homes): Residential rate sheet. [Link](http://www.naelectric.com/index.php/rates-billing/residential-rates) · save as `13679.pdf`
+- [ ] **CITY OF STATESVILLE - (NC)**, NC (12,442 homes): Residential rate sheet. [Link](http://www.ci.statesville.nc.us/Portals/0/Repository/7/SCHEDULE%20RT%20-%20RESIDENTIAL%20TIME-OF-USE%20SERVICE.c3f5e7b3-169c-47eb-ad27-63ec267d5132.pdf) · save as `18022.pdf`
+- [ ] **UNION RURAL ELECTRIC COOP, INC**, OH (12,392 homes): Residential rate sheet. [Link](http://ure.com/wp-content/uploads/2010/11/Rate-A_2013.pdf) · save as `19501.pdf`
+- [ ] **CONCHO VALLEY ELEC COOP INC**, TX (12,230 homes): Solar buyback (avoided cost) rate. [Link](https://cvec.coop/services/electric/rates) · save as `4146.pdf`
+- [ ] **FANNIN COUNTY ELECTRIC COOP**, TX (11,962 homes): Residential rate sheet; Solar buyback (avoided cost) rate. [Link](http://fcec.coop/RATECHANGE.HTM) · save as `6173.pdf`
+- [ ] **CITY OF ELK RIVER**, MN (11,935 homes): Residential rate sheet. [Link](http://www.elkriverutilities.com/rates.php) · save as `5773.pdf`
+- [ ] **CITY OF NEWARK - (DE)**, DE (11,925 homes): Residential rate sheet. [Link](http://library.municode.com/HTML/10128/level1/CH11EL.html) · save as `13519.pdf`
+- [ ] **MERCED IRRIGATION DISTRICT**, CA (11,850 homes): Residential rate sheet. [Link](http://www.mercedid.org/_images/224_mef_2011%20flat%20rate%20service.pdf) · save as `12312.pdf`
+- [ ] **WYANDOTTE MUNICIPAL SERV COMM**, MI (11,746 homes): Residential rate sheet. [Link](http://www.wyan.org/Electric/PDF/ElectricRatesEffective100112.aspx) · save as `21048.pdf`
+- [ ] **GREENWOOD CPW**, SC (11,676 homes): Residential rate sheet. [Link](http://www.greenwoodcpw.com/utility-rates) · save as `7646.pdf`
+- [ ] **SEMO ELECTRIC COOPERATIVE**, MO (10,798 homes): Residential rate sheet. [Link](http://www.semoelectric.coop/rates.asp) · save as `16805.pdf`
+- [ ] **HENDERSON CITY UTILITY COMM**, KY (10,505 homes): Residential rate sheet. [Link](http://www.hmpl.com/forms/resrate.pdf) · save as `8449.pdf`
+- [ ] **BOROUGH OF CHAMBERSBURG**, PA (9,952 homes): Residential rate sheet. [Link](http://www.chambersburgpa.gov/documents.php) · save as `3329.pdf`
+- [ ] **CITY OF KIRKWOOD - (MO)**, MO (9,522 homes): Residential rate sheet. [Link](http://www.kirkwoodmo.org/mm/files/CODEofORDINANCES/Chapter%2023%20-10-11.pdf) · save as `10370.pdf`
+- [ ] **PANOLA-HARRISON ELEC COOP, INC**, TX (9,432 homes): Solar buyback (avoided cost) rate. [Link](https://www.phec.us/wp-content/uploads/PHEC-LPSC-Electric-Tariff-No-2.pdf) · save as `14424.pdf`
+- [ ] **RIO GRANDE ELECTRIC COOP, INC**, TX (9,371 homes): Solar buyback (avoided cost) rate. [Link](https://www.riogrande.coop/my-account/rates/) · save as `16057.pdf`
+- [ ] **LYNTEGAR ELECTRIC COOP, INC**, TX (9,163 homes): Solar buyback (avoided cost) rate. [Link](https://www.lyntegar.coop) · save as `11364.pdf`
+- [ ] **CITY OF CENTRALIA - (WA)**, WA (9,118 homes): Residential rate sheet. [Link](http://www.cityofcentralia.com/SIB/files/Rate_sheet_electrical_3_1_14.pdf) · save as `3295.pdf`
+- [ ] **CITY OF GENEVA- (IL)**, IL (8,675 homes): Residential rate sheet. [Link](https://library.municode.com/index.aspx?clientId=14841) · save as `7096.pdf`
+- [ ] **ALASKA VILLAGE ELEC COOP, INC**, AK (7,853 homes): Residential rate sheet. [Link](http://www.avec.org/customer-service.php#rates) · save as `221.pdf`
+- [ ] **COMANCHE COUNTY ELEC COOP ASSN**, TX (7,487 homes): Solar buyback (avoided cost) rate. [Link](https://ceca.coop) · save as `4295.pdf`
+- [ ] **PIONEER ELECTRIC COOP, INC - (KS)**, KS (5,038 homes): Residential rate sheet. [Link](http://www.southernpioneer.net/yourHome/rates.aspx) · save as `15073.pdf`
+- [ ] **LAMB COUNTY ELECTRIC COOP, INC**, TX (2,799 homes): Solar buyback (avoided cost) rate. [Link](https://www.lcec.coop) · save as `10625.pdf`
+- [ ] **Duke Energy Carolinas (South Carolina)** (0 homes): Peak and off-peak prices: Residential Time-of-Use RT. [Link](https://www.duke-energy.com/home/billing/rates) · save as `5416-SC.pdf`
+- [ ] **CITY OF LOMPOC - (CA)**, CA (0 homes): Residential rate sheet. [Link](http://www.cityoflompoc.com/utilities/rateinfo-electric.htm) · save as `11148.pdf`
+- [ ] **CLEARWATER POWER COMPANY**, ID (0 homes): Residential rate sheet. [Link](http://www.clearwaterpower.com/DrawOnePage.aspx?PageID=27) · save as `3739.pdf`
+- [ ] **TOWN OF ESTES PARK**, CO (0 homes): Residential rate sheet. [Link](http://www.colorado.gov/cs/Satellite?blobcol=urldata&blobheadername1=Content-Disposition&blobheadername2=Content-Type&blobheadervalue1=inline%3B+filename%3D%22Electric+Rate+Summary.pdf%22&blobheadervalue2=application%2Fpdf&blobkey=id&blobtable=MungoBlobs&blobwhere=1251813665377&ssbinary=true) · save as `5997.pdf`
+- [ ] **MORA-SAN MIGUEL ELEC COOP**, NM (0 homes): Residential rate sheet. [Link](http://www.moraelectric.org/Services/rates.cfm) · save as `12901.pdf`
+- [ ] **AEP TEXAS NORTH COMPANY**, TX (0 homes): Residential rate sheet. [Link](https://signup.greenmountain.com/files/0901751881b038ed.pdf) · save as `20404.pdf`
+- [ ] **AEP TEXAS CENTRAL COMPANY**, TX (0 homes): Residential rate sheet. [Link](https://signup.greenmountain.com/files/0901751881b038e7.pdf) · save as `3278.pdf`

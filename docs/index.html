@@ -608,6 +608,8 @@ function ratebookHTML(p, u, t, rule, dg){
   urls.sort((a,b)=>(a[1]===(res?'R':'C')?0:1)-(b[1]===(res?'R':'C')?0:1));
   const doc=PANE.doc[String(p.ID)]||[], au=doc[3], cm=PANE.cm[s];
   add('Sets the rates', okUrl(doc[0])?lnk(okUrl(doc[0]), doc[1]||'Rate document')+(doc[2]==='Opened'?'':`<div class="pc-names">${doc[2]==='Found by search'?'Found by search, not opened':'Not machine-checked: the site blocks automated visits'}</div>`)+(doc[6]?`<div class="pc-names">Newest date inside: ${doc[6]}. May be out of date.</div>`:''):'<span class="na">No document found yet</span>');
+  const tr=res?PANE.tou[String(p.ID)]:null;
+  if(tr) add('Peak pricing', `${okUrl(tr.u)?lnk(okUrl(tr.u), tr.n):esc(tr.n)}<div class="pc-names">${!tr.k?'Price not confirmed against a tariff yet.':tr.k==='Rate database'?'Checked against an independent rate database; the utility’s own site blocks automated visits.':`Checked against the ${tr.k==='Commission filing'?'commission filing':'utility’s own document'}, December 2026.`}${tr.x?' '+esc(tr.x)+'.':''}</div>`);
   add('Approved by', au?esc(doc[4]):'');
   if(au!=='tva'&&au!=='city'&&(cm||okUrl(doc[5]))) add('Commission filing', okUrl(doc[5])?lnk(okUrl(doc[5]),'This utility’s filed tariff'):(au==='commission'||au==='filed')?lnk(okUrl(cm[1]),cm[0]):'<span class="na">None: rates are set locally, not by the state commission</span>');
   add('Other schedules', urls.length?urls.slice(0,3).map((x,i)=>lnk(x[0], i?`Rate document ${i+1}`:'Rate document')).join('<br>'):'<span class="na">No link on file</span>');
@@ -704,7 +706,7 @@ function techHTML(p, u){
     if(!m.length){ h+=`<div class="tnone"><b>${esc(label)}</b><span>Nothing on file</span></div>`; return; }
     h+=`<details class="pg tech"><summary><b>${esc(label)}</b> <span class="ct">${open} open${m.length>open?`, ${m.length-open} closed`:''}</span></summary><div class="kv">`+
       m.map(x=>`<div class="tp${isClosed(x)?' closed':''}"><span class="kd ${kindOf(x)}">${kindOf(x)}</span> ${okUrl(x.url)?lnk(okUrl(x.url),x.n):esc(x.n)}`+
-        `${isClosed(x)?' <i>(closed)</i>':/proposed|pending|pilot/i.test(x.status||'')?` <i>(${esc(x.status.toLowerCase())})</i>`:''}`+
+        `${isClosed(x)?(/2027 not posted/.test(x.val||'')?' <i>(2026 terms ended; ask about 2027)</i>':' <i>(closed)</i>'):/proposed|pending|pilot/i.test(x.status||'')?` <i>(${esc(x.status.toLowerCase())})</i>`:''}`+
         `<div class="pc-names">${esc(clip(x.val||x.export||x.struct,170))}${x.end?` <span class="na">Listed through ${esc(x.end)}.</span>`:''}${x.tier==='Secondary'&&x.cat==='Rebate'?' <span class="na">Third-party source.</span>':''}${(PANE.ms||{})[p.ID]&&!x.st?' <span class="na">Source does not say which states qualify.</span>':''}${/;/.test(x.st||'')?` <span class="na">Offered in ${esc(x.st.replace(/;/g,', '))}; amounts may differ by state.</span>`:''}</div></div>`).join('')+`</div></details>`;
   });
   const os=otherStates(p); if(os) h+=`<div class="pc-foot">Also on file: ${esc(os)}. Some may be offered in ${esc(stateOf(p,u))} too; only the listed state was checked.</div>`;

@@ -213,6 +213,15 @@ def main():
             if drs.get((i, s), [0, 0])[1] > 0: o["dr"] = pack(drs[(i, s)])
             o["dyn"] = dyn.get((i, s), [])
             mx.setdefault(i, {})[s] = o
+    # Every peak gap was checked by hand or against the live tariff; this file holds the result and its source.
+    for r in rd("data/processed/tou_check.csv"):
+        t = {"s": float(r["gap_usd_per_kwh"]), "n": r["schedule"][:70], "m": r["months"], "u": r["source_url"], "k": r["source_type"], "c": r["status"] != "Not confirmed", "x": r["note"]}
+        if ":" in r["eia_id"]:
+            i, s = r["eia_id"].split(":"); mx[i][s]["tou"] = t
+        elif r["eia_id"] in sp:
+            sp[r["eia_id"]] = t
+            h = ms.get(r["eia_id"])
+            if h and h[0][0] in mx.get(r["eia_id"], {}): mx[r["eia_id"]][h[0][0]]["tou"] = t
     print("multi-state", len(mx), "with a rate document in every state", sum(all(o["doc"][0] for o in v.values()) for v in mx.values()))
     print("bills", len(bl), "with fixed", sum("f" in v for v in bl.values()), "supply/delivery", sum("d" in v for v in bl.values()), "itemized", sum("e" in v for v in bl.values()), "rate documents", sum(bool(v[0]) for v in rdoc.values()))
     # Customers with net-metered or net-billed solar, 2025 (EIA-861)
