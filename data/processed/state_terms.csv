@@ -13,7 +13,7 @@ eia_id,state,structure,credit_basis,cents_per_kwh,low,high,note,confidence,sourc
 13781,MN,,,,,,,,,https://www.xcelenergy.com/staticfiles/xe-responsive/Company/Rates%20&%20Regulations/Me_Section_5.pdf,Commission-filed tariff,Opened,2026-12-28
 13781,SD,Avoided-cost purchase,avoided cost,3.16,2.72,3.97,"Occasional delivery payment, filed June 2025 (docket EL25-025)",Medium,https://puc.sd.gov/commission/dockets/electric/2025/EL25-025/DR1-1.pdf,https://www.xcelenergy.com/staticfiles/xe/Regulatory/Regulatory%20PDFs/rates/SD/Se_Section_5.pdf,Commission-filed tariff,Opened,2026-12-28
 13781,ND,Net metering,monthly netting; excess at 3.646 cents (proposed for 2026),,,,,,,https://www.xcelenergy.com/staticfiles/xe/Regulatory/Regulatory%20PDFs/rates/ND/Ne_Section_05.pdf,Commission-filed tariff,Opened,2026-12-28
-13780,WI,,,,,,,,,https://www.xcelenergy.com/staticfiles/xe-responsive/Archive/2We_Section_2New.pdf,Commission-filed tariff,Opened,2026-12-28
+13780,WI,Net metering,"retail with monthly banking, up to 100 kW; year-end surplus paid at the wholesale tariff",,,,,,,https://www.xcelenergy.com/staticfiles/xe-responsive/Archive/2We_Section_2New.pdf,Commission-filed tariff,Opened,2026-12-28
 13780,MI,,,,,,,,,https://www.xcelenergy.com/company/rates_and_regulations/rates/rate_books,Rate page,Opened,2026-12-28
 733,VA,,,,,,,,,https://www.appalachianpower.com/company/about/rates/va,Rate page,Opened,2026-12-28
 733,WV,Net billing,fixed export rate,12.41,12.41,12.41,"New customers, commission order August 28, 2025",Medium,https://ecogenamerica.com/solar-incentives/west-virginia/,https://www.appalachianpower.com/company/about/rates/wv,Rate page,Opened,2026-12-28
