@@ -104,6 +104,7 @@
   .warn{font-size:11px;background:#fff8e1;border:1px solid #ffe082;border-radius:4px;
     padding:6px 8px;margin-bottom:10px;color:#6d4c00}
   a{color:#1462b3}
+  .blt{font-size:13px;margin:4px 0 6px}.blt b{font-size:18px}.blb{display:flex;height:12px;border-radius:3px;overflow:hidden;gap:1px;margin-bottom:4px}.bl i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}.bl td span{color:#666;margin-left:8px}
   .cmpadd{display:flex;gap:6px;margin:8px 0}.cmpadd button{flex:1;padding:6px;font-size:12px}.cmpadd button:disabled{opacity:.55}.cmpadd [hidden]{display:none}
   .cmpbtn{width:100%;margin-top:8px;padding:7px;background:#1f4a7a;border-color:#1f4a7a;color:#fff;font-weight:600}
   #cmpv{position:fixed;inset:0;z-index:1300;background:#fff;display:flex;flex-direction:column}
@@ -577,12 +578,36 @@ function ratebookHTML(p, u, t, rule, dg){
   if(cap && cap.length<=60) add('Size cap', esc(cap)+(/^[\d.,]+$/.test(cap)?' kW':''));
   const urls=[]; ((t&&t.t)||[]).forEach(x=>{ const v=okUrl(x.u); if(v && !urls.some(y=>y[0]===v)) urls.push([v,x.s]); });
   urls.sort((a,b)=>(a[1]===(res?'R':'C')?0:1)-(b[1]===(res?'R':'C')?0:1));
-  add('Ratebook', urls.length?urls.slice(0,3).map((x,i)=>lnk(x[0], i?`Rate document ${i+1}`:'Rate document')).join('<br>'):'<span class="na">No link on file</span>');
+  const doc=PANE.doc[String(p.ID)]||[], au=doc[3], cm=PANE.cm[s];
+  add('Sets the rates', okUrl(doc[0])?lnk(okUrl(doc[0]), doc[1]||'Rate document')+(doc[2]==='Opened'?'':`<div class="pc-names">${doc[2]==='Found by search'?'Found by search, not opened':'Not machine-checked: the site blocks automated visits'}</div>`):'<span class="na">No document found yet</span>');
+  add('Approved by', au?esc(doc[4]):'');
+  if(au!=='tva'&&au!=='city'&&(cm||okUrl(doc[5]))) add('Commission filing', okUrl(doc[5])?lnk(okUrl(doc[5]),'This utility’s filed tariff'):(au==='commission'||au==='filed')?lnk(okUrl(cm[1]),cm[0]):'<span class="na">None: rates are set locally, not by the state commission</span>');
+  add('Other schedules', urls.length?urls.slice(0,3).map((x,i)=>lnk(x[0], i?`Rate document ${i+1}`:'Rate document')).join('<br>'):'<span class="na">No link on file</span>');
   const ex=u?u.programs.filter(x=>x.cat==='Export-Comp' && !isClosed(x) && segRe().test(x.seg||'')):[];
   add('DG tariff', ex.slice(0,4).map(x=>{ const v=okUrl(x.url); return v?lnk(v, clip(x.n,60)):esc(clip(x.n,60)); }).join('<br>') || (d&&okUrl(d.source_url)?lnk(okUrl(d.source_url),'Utility DG rule'):'<span class="na">No link on file</span>'));
   if(rule && rule.binds){ add('State rule', okUrl(rule.r.source_url)?lnk(okUrl(rule.r.source_url), clip(rule.r.rule_citation,80)||'Commission rule'):''); add('Regulator', esc(clip(rule.r.jurisdiction_body,70))); }
   add('Incentive list', lnk('https://programs.dsireusa.org/system/program/'+String(s||'').toLowerCase(), `DSIRE: ${s}`));
   return h+`<table class="lk">${rows.join('')}</table></div>`;
+}
+
+/* Average home bill, 2025. Pieces only where a source supports them. */
+function billHTML(p){
+  const b=(PANE.bl||{})[String(p.ID)]; if(paneSeg!=='res') return '';
+  let h=`<div class="sec"><h3>Average home bill</h3>`;
+  if(!b) return h+`<div class="placeholder">No 2025 home sales reported to EIA for this utility.</div></div>`;
+  const R=[], c=v=>(v/b.u*100).toFixed(1)+'¢/kWh', add=(k,v,n,col)=>{ if(v>0.5) R.push([k,v,n,col]); };
+  const src={tariff:'Current rate schedule',page:`Read from the rate page${b.y?', '+b.y:''}`,dated:`${b.y} schedule, may have changed`,delivery:'Wires utility charge, November 2026'}[b.s]||'';
+  if(b.f!=null) add('Fixed charge', b.f, src, '#1f4a7a');
+  if(b.d!=null){ const w=b.d-(b.f||0); if(w>0) add('Delivery', w, c(w), '#6a9bc9'); add('Supply', b.b-Math.max(b.d,b.f||0), c(b.b-Math.max(b.d,b.f||0)), '#e0a458'); }
+  else if(b.e!=null){ add('Base energy', b.e, c(b.e), '#e0a458'); add('Riders and fuel', b.a, c(b.a), '#c96f4a'); add('Not itemized', b.b-b.f-b.e-b.a, 'Taxes, fees and rate changes', '#b8b8b8'); }
+  else add(b.f!=null?'Energy, riders and taxes':'Whole bill', b.b-(b.f||0), c(b.b-(b.f||0))+(b.f==null?'. Fixed charge not on file':''), '#e0a458');
+  const t=R.reduce((s,r)=>s+r[1],0);
+  h+=`<div class="blt"><b>$${b.b.toFixed(0)}</b> a month for ${b.u.toLocaleString()} kWh</div><div class="blb" aria-hidden="true">${R.map(r=>`<span style="width:${(r[1]/t*100).toFixed(1)}%;background:${r[3]}"></span>`).join('')}</div>`;
+  h+=`<table class="lk bl">${R.map(r=>`<tr><th><i style="background:${r[3]}"></i>${r[0]}</th><td><b>$${r[1].toFixed(0)}</b><span>${esc(r[2])}</span></td></tr>`).join('')}</table>`;
+  if(b.e!=null && t>b.b*1.03) h+=`<div class="pc-foot">The current schedule adds up to more than the 2025 average, so rates have likely risen since.</div>`;
+  const q=(PANE.sus||{})[String(p.ID)];
+  if(q) h+=`<div class="pc-foot">Check the linked document: homes paid about ${q[0]}¢/kWh for energy, but the schedule stored here shows ${q[1]===q[2]?q[1]:q[1]+'–'+q[2]}¢. It may be ${q[0]>q[2]?'delivery only or outdated':'double-counting a charge'}.</div>`;
+  return h+`<div class="pc-foot">${(PANE.rm||{})[String(p.ID)]!=null?'Average of all Texas retailers':'This utility’s home customers'}, 2025 (EIA-861).</div></div>`;
 }
 
 function pricingHTML(p, u, t){
@@ -609,7 +634,7 @@ function pricingHTML(p, u, t){
   const hc=PANE.hc[id], d=PANE.dr[id], l=t&&t.lmp;
   const r2=(k,v,c)=>`<tr><th>${k}</th><td class="${c||''}">${v}</td></tr>`;
   h+=`<div class="subh">What this utility publishes</div><table class="lk">`+
-    r2('Rate documents', ((t&&t.t)||[]).some(x=>okUrl(x.u))?'Yes, linked above':'Not confirmed', ((t&&t.t)||[]).some(x=>okUrl(x.u))?'':'na')+
+    r2('Rate documents', (((t&&t.t)||[]).some(x=>okUrl(x.u))||okUrl((PANE.doc[String(p.ID)]||[])[0]))?'Yes, linked above':'Not confirmed', (((t&&t.t)||[]).some(x=>okUrl(x.u))||okUrl((PANE.doc[String(p.ID)]||[])[0]))?'':'na')+
     r2('Hosting capacity', hc?hc.map(x=>lnk(x.u, x.k)+(x.nt?` <span class="na">${esc(x.nt)}</span>`:'')).join('<br>'):'Not on the DOE list (July 2025)', hc?'':'na')+
     r2('DR results', d?`${d.c.toLocaleString()} customers, ${d.mw.toLocaleString()} MW potential (${lnk('https://www.eia.gov/electricity/data/eia861/','EIA-861')})`:'None reported to EIA for 2025', d?'':'na')+
     (l?r2('Wholesale prices',`Hourly, via ${esc(l.mk)} ${esc(l.z)}`):'')+`</table>`;
@@ -710,7 +735,7 @@ function sideRender(){
   cmpSync(); const b=document.getElementById('cside'), rs=[...cmp.pick].map(i=>cmp.rows.find(r=>r.id===i)).filter(Boolean);
   b.hidden=!rs.length; if(!rs.length){ b.innerHTML=''; return; }
   const num={ret:1,ex:1,pct:1,tou:1,solar:1,batt:1,dr:1};
-  const L=[['State',r=>esc(r.st)],['Type',r=>esc(r.own)],['Customers',r=>r.cust?r.cust.toLocaleString():''],['Retail price',r=>fc(r.ret),'ret'],
+  const L=[['State',r=>esc(r.st)],['Type',r=>esc(r.own)],['Customers',r=>r.cust?r.cust.toLocaleString():''],['Average bill',r=>{const b=(PANE.bl||{})[r.id]; return b?`$${b.b.toFixed(0)}/mo<div class="pc-names">${b.u.toLocaleString()} kWh${b.f!=null?`, $${b.f.toFixed(0)} fixed`:''}</div>`:'<span class="na">–</span>';}],['Rate document',r=>{const d=(PANE.doc||{})[r.id]||[]; return okUrl(d[0])?lnk(okUrl(d[0]),d[1]):'<span class="na">None found</span>';}],['Retail price',r=>fc(r.ret),'ret'],
     ['DG billing',r=>r.dg?`${esc(r.dg)}<div class="pc-names">${esc(r.dgb)}</div>`:'<span class="na">Not researched</span>'],
     ['Export credit',r=>fc(r.ex)+(r.exo?`<div class="pc-names">${esc(r.exo.n)}</div>`:''),'ex'],['Export vs retail',r=>r.pct==null?f1(null):r.pct+'%','pct'],['Peak gap',r=>fc(r.tou),'tou'],
     ['Solar value',r=>fc(r.solar),'solar'],['Battery value',r=>fc(r.batt),'batt'],['DR pay per home',r=>r.dr==null?f1(null):'$'+Math.round(r.dr)+'/yr','dr'],
@@ -752,8 +777,8 @@ function cmpInit(){
     else if(t.dataset.id){ if(t.checked&&cmp.pick.size>=4){ t.checked=false; document.getElementById('cn').textContent='Compare up to 4 at a time'; return; } t.checked?cmp.pick.add(t.dataset.id):cmp.pick.delete(t.dataset.id); sideRender(); }
   });
   document.getElementById('ccsv').onclick=()=>{ const q=s=>{ s=String(s??''); return /[",\n]/.test(s)?'"'+s.split('"').join('""')+'"':s; };
-    const H=['eia_id','utility','state','type','customers','retail_c_per_kwh','avg_all_in_c_per_kwh','dg_billing','credit_basis','export_c_per_kwh','export_low','export_high','export_note','export_confidence','export_pct_of_retail','peak_gap_c_per_kwh','solar_value_c_per_kwh','battery_value_c_per_kwh','dr_usd_per_home_yr','hosting_map',...TECH.map(x=>x[0]+'_programs')];
-    const out=[H,...cmpFiltered().map(r=>[r.id,r.name,r.st,r.own,r.cust,r.ret,r.avg,r.dg,r.dgb,r.ex,r.exo&&r.exo.lo,r.exo&&r.exo.hi,r.exo&&r.exo.n,r.exo&&r.exo.cf,r.pct,r.tou&&r.tou.toFixed(2),r.solar&&r.solar.toFixed(2),r.batt&&r.batt.toFixed(2),r.dr&&r.dr.toFixed(0),r.hc,...TECH.map(x=>r.tech[x[0]])])];
+    const H=['eia_id','utility','state','type','customers','retail_c_per_kwh','avg_all_in_c_per_kwh','dg_billing','credit_basis','export_c_per_kwh','export_low','export_high','export_note','export_confidence','export_pct_of_retail','peak_gap_c_per_kwh','solar_value_c_per_kwh','battery_value_c_per_kwh','dr_usd_per_home_yr','hosting_map','avg_home_bill_usd_2025','avg_home_kwh_month','fixed_charge_usd_month','rates_set_by','rate_document_url',...TECH.map(x=>x[0]+'_programs')];
+    const out=[H,...cmpFiltered().map(r=>[r.id,r.name,r.st,r.own,r.cust,r.ret,r.avg,r.dg,r.dgb,r.ex,r.exo&&r.exo.lo,r.exo&&r.exo.hi,r.exo&&r.exo.n,r.exo&&r.exo.cf,r.pct,r.tou&&r.tou.toFixed(2),r.solar&&r.solar.toFixed(2),r.batt&&r.batt.toFixed(2),r.dr&&r.dr.toFixed(0),r.hc,...(b=>[b.b,b.u,b.f])((PANE.bl||{})[r.id]||{}),...(d=>[d[4],d[0]])((PANE.doc||{})[r.id]||[]),...TECH.map(x=>r.tech[x[0]])])];
     const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([out.map(r=>r.map(q).join(',')).join('\n')],{type:'text/csv'})); a.download='utility_comparison.csv'; a.click(); };
 }
 /* map layers for the same metrics */
@@ -773,7 +798,7 @@ function openDrawer(p){
     [['res','Residential'],['ci','C&I']].map(([v,l])=>`<label><input type="radio" name="pseg" value="${v}"${paneSeg===v?' checked':''}><span>${esc(l)}</span></label>`).join('')+`</div>`;
   if(PRES[String(p.ID)]) h+=`<div class="cmpadd"><button id="cmpAdd"></button><button id="cmpGo">Open comparison</button></div>`;
   if(pr && !IN_FOOTPRINT(pr.rto)) h+=`<div class="warn">Outside the researched area (${esc(pr.rto)}). Data may be incomplete.</div>`;
-  h += snapshotHTML(p,u,t,dg)+ratebookHTML(p,u,t,rule,dg)+pricingHTML(p,u,t)+techHTML(p,u);
+  h += snapshotHTML(p,u,t,dg)+ratebookHTML(p,u,t,rule,dg)+billHTML(p)+pricingHTML(p,u,t)+techHTML(p,u);
   const mkt=DATA.market.filter(m=>m.rto.startsWith(rtoOf(p).split('/')[0]));
   h+=`<div class="sec"><h3>More</h3>`;
   if(mkt.length) h+=`<details class="pg"><summary>Wholesale market products, ${esc(rtoOf(p))} <span class="ct">${mkt.length}</span></summary><div class="in">${mkt.map(programHTML).join('')}</div></details>`;

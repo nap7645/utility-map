@@ -85,6 +85,15 @@ def main():
             v = float(t["fixed_monthly_usd"]) * (30.4 if t["fixed_units"] == "$/day" or (t["eia_id"] in ("7140", "16609", "20860") and float(t["fixed_monthly_usd"]) < 2) else 1)
             if 0 < v < 80 and (t["is_default"] == "Yes" or t["eia_id"] not in fx): fx[t["eia_id"]] = v
     med = sorted(fx.values())[len(fx) // 2]
+    # Fixed charge, best source first: current tariff file, charge read from the rate page, then a dated URDB schedule (2018 or later)
+    rs = {r["eia_id"]: r for r in rd("data/processed/res_schedule.csv")}
+    fsrc = {k: ("tariff", "") for k in fx}
+    for r in rd("data/processed/res_charge_read.csv"):
+        if r["eia_id"] not in fx: fx[r["eia_id"]] = float(r["fixed_usd_month"]); fsrc[r["eia_id"]] = ("page", r["document_year"])
+    for k, r in rs.items():
+        if k not in fx and r["fixed"] and r["effective"] >= "2018":
+            v = float(r["fixed"]) * (30.4 if "day" in r["fixed_units"] else 1)
+            if 0 < v < 90: fx[k] = v; fsrc[k] = ("dated", r["effective"][:4])
     agg = {}
     for r in list(openpyxl.load_workbook(P("data/raw/eia861/Sales_Ult_Cust_2025.xlsx"), read_only=True).worksheets[0].iter_rows(values_only=True))[3:]:
         if not r or r[1] is None or r[4] != "Bundled": continue
@@ -102,14 +111,48 @@ def main():
     for r in list(openpyxl.load_workbook(P("data/raw/eia861/Sales_Ult_Cust_2025.xlsx"), read_only=True).worksheets[0].iter_rows(values_only=True))[3:]:
         if r and r[6] == "TX" and r[3] == "D" and r[7] == "Retail Power Marketer":
             for i, c in enumerate((9, 10, 11)): tx[i] += f(r[c])
-    rm = {k: round(tx[0] / tx[1] * 100, 1) for k in ("44372", "8901", "3278", "20404", "40051")}
+    rm = {k: round(tx[0] / tx[1] * 100, 1) for k in ("44372", "8901", "3278", "20404", "40051", "11292")}
     for k in rm: rv[k] = [round((tx[0] * 1000 - 12 * med * tx[2]) / (tx[1] * 1000) * 100, 1), 0]
     print("export values", len(ev), "volumetric prices", len(rv), "median fixed", med)
+    # Average home bill, 2025: EIA-861 revenue, sales and customers, split with the fixed charge and the delivery price where known
+    TDU = {"44372": (4.06, 6.8673), "8901": (4.90, 6.5611), "3278": (3.24, 5.6898), "20404": (3.24, 5.5751), "40051": (7.56, 7.7710), "11292": (2.50, 6.0080)}  # Nov 2026
+    dl = {r["eia_id"]: float(r["delivery_res_cents_kwh"]) for r in rd("data/processed/eia861_rates.csv") if r["delivery_res_cents_kwh"] and float(r["delivery_res_customers"] or 0) > .03 * float(r["bundled_res_customers"] or 0)}  # a handful of delivery-only homes is not a delivery price
+    bl = {}
+    def bill(k, rev, mwh, cust):
+        u, b = mwh * 1000 / cust / 12, rev * 1000 / cust / 12
+        if not (200 < u < 3500 and 25 < b < 900): return
+        o = {"b": round(b, 1), "u": round(u)}
+        if k in TDU: o.update(f=TDU[k][0], s="delivery", y="2026", d=round(TDU[k][0] + TDU[k][1] * u / 100, 1))
+        elif k in fx and fx[k] < b * .75: o.update(f=round(fx[k], 2), s=fsrc[k][0], y=fsrc[k][1])
+        if k in dl and k not in TDU and dl[k] * u / 100 < b * .95: o["d"] = round(dl[k] * u / 100, 1)
+        r = rs.get(k)
+        if r and r["effective"] >= "2025" and r["base_c_kwh"] and "f" in o and "d" not in o and fsrc.get(k, ("",))[0] == "tariff":
+            e, a = float(r["base_c_kwh"]) * u / 100, float(r["adj_c_kwh"] or 0) * u / 100
+            if .4 < (e + a + o["f"]) / b < 1.2: o.update(e=round(e, 1), a=round(a, 1), n=r["schedule"][:60])
+        bl[k] = o
+    for k, (rev, mwh, cust) in agg.items():
+        if mwh > 500 and cust > 0: bill(k, rev, mwh, cust)
+    if "66101" in agg:
+        for k in ("12390", "14711", "14716", "20387"): bill(k, *agg["66101"])
+    for k in rm: bill(k, *tx)
+    # Audit: the first residential schedule on file against what homes actually paid in 2025
+    sus, seen = {}, set()
+    for i, u in json.load(open(P("docs/data/tariffs.json"))).items():
+        t = next((x for x in u.get("t", []) if x["s"] == "R"), None)
+        if not t or t["lo"] is None or i not in bl or i in rm: continue
+        fc = (t["fx"] or 0) * (30.4 if t["fu"] == "$/day" else 1)
+        paid = (bl[i]["b"] - (fc if fc < bl[i]["b"] * .5 else fx.get(i, med))) / bl[i]["u"] * 100
+        if paid > t["hi"] * 160 or paid < t["lo"] * 75: sus[i] = [round(paid, 1), round(t["lo"] * 100, 1), round(t["hi"] * 100, 1)]
+    print("schedule price does not match bills:", len(sus))
+    ids = {r["eia_id"] for r in rd("data/processed/presence.csv")}; bl = {k: v for k, v in bl.items() if k in ids}
+    cm = {r["state"]: [r["name"], r["url"]] for r in rd("data/processed/commission_links.csv")}
+    rdoc = {r["eia_id"]: [r["rate_document_url"], r["document_type"], r["link_check"], r["rate_authority"], r["authority_name"], r["commission_document_url"]] for r in rd("data/processed/rate_document.csv")}
+    print("bills", len(bl), "with fixed", sum("f" in v for v in bl.values()), "supply/delivery", sum("d" in v for v in bl.values()), "itemized", sum("e" in v for v in bl.values()), "rate documents", sum(bool(v[0]) for v in rdoc.values()))
     rb = {}
     for r in rd("data/processed/rebates.csv"):
         rb.setdefault(r["eia_id"], []).append({"n": r["program_name"], "cat": "Rebate", "struct": "upfront rebate", "val": r["incentive_value"], "seg": r["customer_segment"],
                                                "status": r["program_status"], "end": r["valid_through"], "url": r["source_url"], "tier": r["tier"], "tech": [r["technology"]]})
-    json.dump({"rb": rb, "ev": ev, "rv": rv, "rm": rm, "dg": dg, "st": st, "hc": hc, "dr": dr, "tou": sp}, open(P("docs/data/pane.json"), "w"), separators=(",", ":"))
+    json.dump({"rb": rb, "ev": ev, "rv": rv, "rm": rm, "sus": sus, "bl": bl, "cm": cm, "doc": rdoc, "dg": dg, "st": st, "hc": hc, "dr": dr, "tou": sp}, open(P("docs/data/pane.json"), "w"), separators=(",", ":"))
     print("dg", len(dg), "states", len(st), "hc", len(hc), "dr", len(dr), "tou", len(sp), "KB", os.path.getsize(P("docs/data/pane.json")) // 1024)
 if __name__ == "__main__":
     main()

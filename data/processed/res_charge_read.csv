@@ -1,0 +1,164 @@
+eia_id,utility_name,fixed_usd_month,first_block_c_kwh,document_year,source_url,method,last_verified
+16868,CITY OF SEATTLE - (WA),11.99,13.38,,https://www.seattle.gov/city-light/residential-services/billing-information/rates,read from the linked page; daily charges x 30.4,2026-12-28
+13780,NORTHERN STATES POWER CO,17,12.5,2020,https://www.xcelenergy.com/staticfiles/xe/Regulatory/Regulatory%20PDFs/rates/WI/2We_Section_2New.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+12686,MISSISSIPPI POWER CO,37.39,,2022,https://www.mississippipower.com/content/dam/mississippi-power/pdfs/residential/pricing-and-rates/standard-application-rates/2022/R-60.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+6182,"FARMERS ELECTRIC COOP, INC - (TX)",35,15.9,2026,https://fec-co.com/rates-1,read from the linked page; daily charges x 30.4,2026-12-28
+14398,PALMETTO ELECTRIC COOP INC,30.10,11.49,2025,https://palmetto.coop/rates,read from the linked page; daily charges x 30.4,2026-12-28
+7559,"GRAYSON-COLLIN ELEC COOP, INC",25,13.7,,https://www.gcec.net/rates,read from the linked page; daily charges x 30.4,2026-12-28
+11843,MAUI ELECTRIC CO LTD,11.5,,2022,https://www.mauielectric.com/Documents/my_account/rates/maui_electric_rates_lanai/lanai_rates_sch_r.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+20130,WARREN RURAL ELEC COOP CORP,27.86,8.424,2018,http://www.wrecc.com/residential-electric-rates/,read from the linked page; daily charges x 30.4,2026-12-28
+17828,CITY OF SPRINGFIELD - (IL),16.17,9.88,2026,https://www.cwlp.com/Departments/ElectricDeptHome/ElectricInformation/ElectricRates.aspx,read from the linked page; daily charges x 30.4,2026-12-28
+17561,SOUTH PLAINS ELECTRIC COOP INC,34,10.046,2026,https://www.spec.coop/sites/default/files/2026-09/master-tariff-2026-final-9-10-26_1.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+3248,CENTRAL GEORGIA EL MEMBER CORP,43,9.61,,https://www.cgemc.com/rates,read from the linked page; daily charges x 30.4,2026-12-28
+2442,CITY OF BRYAN - (TX),12,5.38,,https://btutilities.com/sites/default/files/rural-residential-rate-nov-2026.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+3502,"CHOCTAWHATCHE ELEC COOP, INC",35,,,https://www.chelco.com/rates-residential,read from the linked page; daily charges x 30.4,2026-12-28
+8773,"HOLY CROSS ELECTRIC ASSN, INC",16,11,,https://www.holycross.com/current-rates,read from the linked page; daily charges x 30.4,2026-12-28
+20996,WRIGHT-HENNEPIN COOP ELEC ASSN,22.4,11.295,2026,https://www.whe.org/rates,read from the linked page; daily charges x 30.4,2026-12-28
+1579,PUD NO 1 OF BENTON COUNTY,20.06,7.22,2026,https://www.bentonpud.org/Services/Energy/View-Rates,read from the linked page; daily charges x 30.4,2026-12-28
+6491,FOLEY BOARD OF UTILITIES,17,10.1,2014,https://www.rivierautilities.com/pdf/rates/rate_600_2015_01.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+14624,PUD NO 2 OF GRANT COUNTY,18.85,2.548,,https://www.grantpud.org/rates-fees,read from the linked page; daily charges x 30.4,2026-12-28
+562,AMICALOLA ELECTRIC MEMBER CORP,25,11.6,2025,https://www.amicalolaemc.com/member-services/rates,read from the linked page; daily charges x 30.4,2026-12-28
+19574,UPPER CUMBERLAND E M C,38.13,11.243,,https://www.ucemc.com/wp-content/uploads/2026/11/UCEMC-RS-AND-LS-RATES-1.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+4442,PUD NO 1 OF COWLITZ COUNTY,24.62,7.66,2025,https://www.cowlitzpud.org/wp-content/uploads/Schedule-1-Residential-Service-Rate-Schedule.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+4045,CITY OF COLUMBIA - (MO),22.44,9.97,2026,https://www.como.gov/utilities/utility-rates/,read from the linked page; daily charges x 30.4,2026-12-28
+15257,"POUDRE VALLEY REA, INC",24.5,9.108,,https://pvrea.coop/for-members/account-management/rates-fees-charges/,read from the linked page; daily charges x 30.4,2026-12-28
+19579,UPSHUR RURAL ELEC COOP CORP,23.5,,2023,https://urecc.coop/wp-content/uploads/2026/12/6-URECC-Rate-Schedules-and-Riders-Section-S-Revised-12152026.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+4618,"CULLMAN ELECTRIC COOP, INC",42.54,12.956,,https://cullmanec.com/rates-fees-and-regulations,read from the linked page; daily charges x 30.4,2026-12-28
+4577,CROW WING COOPERATIVE POWER & LIGHT COMP,39.5,12.25,,https://www.cwpower.com/rates,read from the linked page; daily charges x 30.4,2026-12-28
+3222,CENTRAL ALABAMA ELECTRIC COOP,63.54,12.731,,http://caec.coop/electric-service/rates-availability/,read from the linked page; daily charges x 30.4,2026-12-28
+12651,MINNESOTA VALLEY ELECTRIC COOP,45,16.18,,https://www.mnvalleyrec.com/office-billing-rates/rates,read from the linked page; daily charges x 30.4,2026-12-28
+8699,INLAND POWER & LIGHT COMPANY,37.09,8.66,2026,http://www.inlandpower.com/residential-rates/,read from the linked page; daily charges x 30.4,2026-12-28
+27238,"SOUTHWEST ELECTRIC COOP, INC",32,10.5,2026,https://www.swec.org/rate-structure-fees,read from the linked page; daily charges x 30.4,2026-12-28
+13734,NORTHEAST OKLAHOMA ELECTRIC CO,35,10.29,,https://www.noec.coop/member-services/rates-fees/,read from the linked page; daily charges x 30.4,2026-12-28
+14285,OZARK BORDER ELECTRIC COOP,39.06,10.15,2026,https://www.ozarkborder.org/rates.php,read from the linked page; daily charges x 30.4,2026-12-28
+19791,"VERMONT ELECTRIC COOPERATIVE, INC",22.97,11.635,2026,https://vermontelectric.coop/rates-and-tariffs,read from the linked page; daily charges x 30.4,2026-12-28
+1175,"BANDERA ELECTRIC COOP, INC",30,,2023,http://www.banderaelectric.com/rates,read from the linked page; daily charges x 30.4,2026-12-28
+20927,"WOOD COUNTY ELECTRIC COOP, INC",20,11.506,,https://www.wcec.org/your-account/rates-line-extension-charges/,read from the linked page; daily charges x 30.4,2026-12-28
+2049,"BOWIE-CASS ELECTRIC COOP, INC",31.5,10.9613,2026,https://www.bcec.com/account/rates-fees/residential-rates-fees/,read from the linked page; daily charges x 30.4,2026-12-28
+19785,VERDIGRIS VALLEY ELEC COOP INC,40,8.279,,https://www.vvec.com/rates,read from the linked page; daily charges x 30.4,2026-12-28
+5148,CITY OF DICKSON,29.64,10.388,,https://www.dicksonelectric.com/wp-content/uploads/Power-Rates-November-2025-Summary.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+3436,CHERRYLAND ELECTRIC COOP INC,36.5,13.1,,https://cherrylandelectric.coop/billing/,read from the linked page; daily charges x 30.4,2026-12-28
+3240,CENTRAL ELECTRIC COOP INC - (OR),35,9.6,2026,https://www.cec.coop/customer-service/rate-schedules/,read from the linked page; daily charges x 30.4,2026-12-28
+5598,EAST CENTRAL OKLAHOMA ELEC COOP INC,35,7.078,2021,https://ecoec.com/rates-and-pricing,read from the linked page; daily charges x 30.4,2026-12-28
+7887,HABERSHAM ELECTRIC MEMBERSHIP CORP,30,10.54,,https://www.habershamemc.com/member-services/rates/,read from the linked page; daily charges x 30.4,2026-12-28
+6608,FORT LOUDOUN ELECTRIC COOP,27.5,10.678,2026,https://www.flec.org/my-account/rates,read from the linked page; daily charges x 30.4,2026-12-28
+636,CITY OF ANDERSON - (IN),9.86,10.2243,,http://www.cityofanderson.com/455/Residential-Service,read from the linked page; daily charges x 30.4,2026-12-28
+14288,OZARK ELECTRIC COOP INC - (MO),35,10.6,,https://www.ozarkelectric.com/rates,read from the linked page; daily charges x 30.4,2026-12-28
+2001,BOONE ELECTRIC COOP,39.25,11,,https://booneelectric.coop/my-account/rates/,read from the linked page; daily charges x 30.4,2026-12-28
+2247,CITY OF BRISTOL - (TN),13.48,,,http://www.btes.net/index.php/electric/residential-rates/,read from the linked page; daily charges x 30.4,2026-12-28
+3855,COLUMBIA POWER SYSTEM,22.14,10.741,2026,https://www.cpws.com/wp-content/uploads/Power-Rates-Thru-202612.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+17839,CITY OF SPRINGFIELD - (OR),21.6,6.62,2026,https://www.subutil.com/customer-service/rates-policies/electric-rates/,read from the linked page; daily charges x 30.4,2026-12-28
+16638,"SAN BERNARD ELECTRIC COOP, INC",34,,,https://www.sbec.org/rate-schedules,read from the linked page; daily charges x 30.4,2026-12-28
+9331,INTERCOUNTY ELECTRIC COOP ASSN,48.34,9.79,,https://www.ieca.coop/rates,read from the linked page; daily charges x 30.4,2026-12-28
+4509,CRAIGHEAD ELECTRIC COOP CORP,31.5,11.076,2026,http://www.craigheadelectric.coop/content/rates,read from the linked page; daily charges x 30.4,2026-12-28
+9187,CITY OF IDAHO FALLS - (ID),24.5,7.85,,https://www.ifpower.org/accounts-and-services/rates-and-policies,read from the linked page; daily charges x 30.4,2026-12-28
+9605,JACKSON PURCHASE ENERGY CORPORATION,26,11.896,2026,https://psc.ky.gov/tariffs/Electric/Jackson%20Purchase%20Electric%20Coop%20Corp/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+40165,"DIXIE ESCALANTE R E A, INC",29,6.75,2025,https://www.dixiepower.com/wp-content/uploads/2026/02/March-2025-Utah-Rate-Tariffs.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+18940,TIPMONT RURAL ELEC MEMBER CORP,38,,2026,https://tipmont.com/electric/rates/,read from the linked page; daily charges x 30.4,2026-12-28
+8333,HAYWOOD ELECTRIC MEMBER CORP,32.5,15.9,2026,https://www.haywoodemc.com/wp-content/uploads/HEMC-Rate-Schedules_10_01_2026.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+18360,SUWANNEE VALLEY ELEC COOP INC,50.16,13.1,,https://www.svec-coop.com/my-account/rates-fees-deposits/,read from the linked page; daily charges x 30.4,2026-12-28
+9292,INTER COUNTY ENERGY COOP CORP,16.16,11.058,2026,https://psc.ky.gov/tariffs/Electric/Inter-County%20Energy%20Cooperative%20Corporation/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+2911,"CANADIAN VALLEY ELEC COOP, INC",35,,,https://www.mycvec.coop/account-services/rate-information/,read from the linked page; daily charges x 30.4,2026-12-28
+4683,CITY OF CUYAHOGA FALLS - (OH),14.25,11.954,,https://www.cityofcf.com/departments/electric/residential-rates,read from the linked page; daily charges x 30.4,2026-12-28
+14268,CITY OF OWENSBORO - (KY),18,9.86,,http://omu.org/electric-rates/,read from the linked page; daily charges x 30.4,2026-12-28
+3477,CITY OF CHICOPEE - (MA),5.6,,2026,https://www.celd.com/_files/ugd/82859a_8ccc842d2bac4a218c0447b0b22b8a99.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+19856,CITY OF VINELAND - (NJ),7,13.028,2026,https://utilities.vinelandcity.org/rate-tariffs/,read from the linked page; daily charges x 30.4,2026-12-28
+11124,CITY OF LODI - (CA),19.5,14.28,2024,https://www.lodi.gov/DocumentCenter/View/7612/Residential-Rates,read from the linked page; daily charges x 30.4,2026-12-28
+9576,JACKSON COUNTY RURAL E M C - (IN),45,11.075,2026,https://www.jacksonremc.com/wp-content/uploads/2026/04/R11_Rate-A-2026-04.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+1775,BLACK RIVER ELECTRIC COOP - (MO),43,10.2,2026,https://www.brec.coop/rates,read from the linked page; daily charges x 30.4,2026-12-28
+3641,"CLAIBORNE ELECTRIC COOP, INC",60,1.68,2025,https://our.coop/wp-content/uploads/2026/08/All_Tariffs_FRP-Updated_080426.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+16751,THREE RIVERS ELECTRIC COOP,35,10.612,,https://www.threeriverselectric.com/rates,read from the linked page; daily charges x 30.4,2026-12-28
+55982,HEART OF TEXAS ELECTRIC COOP,25,10.66,,https://www.hotec.coop/rates,read from the linked page; daily charges x 30.4,2026-12-28
+14468,PEOPLE'S COOPERATIVE SERVICES,41,10.8,2026,https://peoplesenergy.coop/rates,read from the linked page; daily charges x 30.4,2026-12-28
+40222,VALLEY RURAL ELECTRIC COOP INC,35,13.5,2026,http://www.valleyrec.com/content/rates,read from the linked page; daily charges x 30.4,2026-12-28
+3226,"CENTRAL RURAL ELECTRIC COOPERATIVE, INC",35,12.38,,https://mycentral.coop/rates,read from the linked page; daily charges x 30.4,2026-12-28
+10579,CITY OF LAFOLLETTE,28.79,9.373,,https://www.lub.org/rates/electric-rates/,read from the linked page; daily charges x 30.4,2026-12-28
+3843,COASTAL ELECTRIC MEMBER CORP,37.5,,2026,https://coastalelectric.coop/download/time-of-use-plug-in-electric-vehicle-rate-tou-pev-2-pdf/?tmstv=1774371432,read from the linked page; daily charges x 30.4,2026-12-28
+20997,YELLOWSTONE VALLEY ELEC CO-OP,27,12.35,,https://www.yvec.com/your-account/electrical-rates/,read from the linked page; daily charges x 30.4,2026-12-28
+2678,C & L ELECTRIC COOP CORP,25,11.298,,https://www.clelectric.com/member-services/rates-fees-deposits/,read from the linked page; daily charges x 30.4,2026-12-28
+18917,TILLAMOOK PEOPLES UTILITY DIST,45,8.99,2026,http://www.tpud.org/service-billing/rate-schedules/residential-service/,read from the linked page; daily charges x 30.4,2026-12-28
+14055,PUD NO 1 OF OKANOGAN COUNTY,42,6.568,2025,https://www.okanoganpud.org/account/electric-policies-rates/electric-rates/,read from the linked page; daily charges x 30.4,2026-12-28
+2548,CITY OF BURLINGTON ELECTRIC - (VT),10.97,14.4424,,https://www.burlingtonelectric.com/rates/,read from the linked page; daily charges x 30.4,2026-12-28
+407,ALTAMAHA ELECTRIC MEMBER CORP,25,,2026,https://www.altamahaemc.com/services/rate-changes.html,read from the linked page; daily charges x 30.4,2026-12-28
+19293,SOUTHEASTERN ELECTRIC COOP INC - (SD),33,13.21,,https://southeasternelectric.com/about/rates-policies/,read from the linked page; daily charges x 30.4,2026-12-28
+17603,SOUTHEASTERN ELECTRIC COOP INC - (OK),33,13.21,,https://southeasternelectric.com/about/rates-policies/,read from the linked page; daily charges x 30.4,2026-12-28
+6708,CITY OF FRANKFORT - (KY),10.75,8.899,,https://static1.squarespace.com/static/509ac5d5e4b011ec8327ecea/t/57e29dc6893fc048350426bb/1474469320934/Electric+Tariff+9-21-2016.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+15016,PICKWICK ELECTRIC COOP,41.46,10.415,2026,https://pickwickec.com/pec-electric-rates/,read from the linked page; daily charges x 30.4,2026-12-28
+4524,"CRAWFORD ELECTRIC COOP, INC",37.42,10.846,2026,https://crawfordelec.com/RatesCharges,read from the linked page; daily charges x 30.4,2026-12-28
+10624,SOUTHERN RIVERS ENERGY,30,13.58,2023,https://www.southernriversenergy.com/sites/default/files/pdfs/Residential%20Rate%20Schedule_Revised%202023.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+14424,"PANOLA-HARRISON ELEC COOP, INC",12.5,9.9685,,https://www.phec.us/wp-content/uploads/PHEC-LPSC-Electric-Tariff-No-2.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+18643,TENNESSEE VALLEY ELECTRIC COOP,18,9.431,2014,https://www.tvec.com/download/rates/2014/may_2014_rates.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+12894,CITY OF MOORHEAD - (MN),18,9.3,,https://www.mpsutility.com/images/Electric/2026%20Rate%20Brochure%20from%20The%20Forum%20-%20FINAL%201-30-2026-1.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+9246,"INDIAN ELECTRIC COOP, INC",40,10.008,2026,https://www.iecok.com/sites/default/files/documents/2026%20Rate%20Book%202.19.26.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+27369,TAYLOR ELECTRIC COOP INC - (TX),49.95,11.71,2026,https://taylorelectric.org/sites/default/files/RATES%201-1-2026.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+3203,CEDAR FALLS UTILITIES,23.75,,,https://www.cfu.net/utilities/rate-and-service-policies/electric-rates,read from the linked page; daily charges x 30.4,2026-12-28
+19667,UTILITIES DIST-WESTERN IN REMC,31.55,13.134,2026,http://www.udwiremc.com/content/rates,read from the linked page; daily charges x 30.4,2026-12-28
+6169,FALL RIVER RURAL ELEC COOP INC,39,,2025,https://www.fallriverelectric.com/rates-fees,read from the linked page; daily charges x 30.4,2026-12-28
+6234,CITY OF FAYETTEVILLE,28.46,7.606,2026,https://fpu-tn.com/electric-rates,read from the linked page; daily charges x 30.4,2026-12-28
+3478,CIMARRON ELECTRIC COOP,30,9.329,2024,https://cimarronelectric.com/home/member-center/rates/,read from the linked page; daily charges x 30.4,2026-12-28
+4296,"COOKSON HILLS ELEC COOP, INC",40,12.0984,,https://www.cooksonhills.com/rates,read from the linked page; daily charges x 30.4,2026-12-28
+10019,FREESTATE ELECTRIC COOP,41,13.128,,https://freestate.coop/rates,read from the linked page; daily charges x 30.4,2026-12-28
+10448,KOSCIUSKO COUNTY RURAL E M C,29.5,9.22,,https://kremc.com/service/rates/,read from the linked page; daily charges x 30.4,2026-12-28
+20413,MOUNTRAIL-WILLIAMS ELEC COOP,12,8.9,2026,https://www.mwec.com/rates,read from the linked page; daily charges x 30.4,2026-12-28
+4317,"COOS-CURRY ELECTRIC COOP, INC",39.66,11.58,2026,https://ccec.coop/member-services/account-billing/rate-schedule/,read from the linked page; daily charges x 30.4,2026-12-28
+20481,CITY OF WESTFIELD - (MA),12.25,,,https://www.wgeld.org/pages/residential/rates/residential-rates/,read from the linked page; daily charges x 30.4,2026-12-28
+59505,HEARTLAND REMC,20,11.05,2015,https://www.heartlandremc.com/s/2015_210RF_Rate.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+8774,CITY OF HOLYOKE - (MA),5.55,16.682,,https://www.hged.com/residential/res-rates/res-electric-rates.aspx,read from the linked page; daily charges x 30.4,2026-12-28
+8761,HOLMES-WAYNE ELECTRIC COOP INC,22.75,13.965,,https://www.hwecoop.com/sites/default/files/farm%20residential%202023.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+60839,SOUTHERN PIONEER ELECTRIC COMPANY,16.67,11.601,2026,https://www.southernpioneer.net/wp-content/uploads/SPEC-FBR-YE2025-2026-Tariffs-Final-Board-Approved-20260624.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+10817,"LEA COUNTY ELECTRIC COOP, INC",23.5,8.5371,,https://www.lcecnet.com/rates,read from the linked page; daily charges x 30.4,2026-12-28
+12692,"MISSOULA ELECTRIC COOP, INC",32,7.12,2026,http://missoulaelectric.com/Rates,read from the linked page; daily charges x 30.4,2026-12-28
+13227,NATCHEZ TRACE ELEC POWER ASSN,25.46,12.722,,https://www.ntepa.com/account/rates-fees-charges/,read from the linked page; daily charges x 30.4,2026-12-28
+4146,CONCHO VALLEY ELEC COOP INC,29.75,11.973,,https://cvec.coop/services/electric/rates,read from the linked page; daily charges x 30.4,2026-12-28
+5832,ELMHURST MUTUAL POWER & LIGHT CO,30,6.9,2025,http://www.elmhurstmutual.org/content/rates-fees,read from the linked page; daily charges x 30.4,2026-12-28
+19273,CITY OF TUPELO - (MS),11.56,8.43,2026,https://www.tupeloms.gov/wp-content/uploads/2026/09/Residential-Electric-Rates-Effective-2026-09.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+16223,CITY OF ROCKWOOD - (TN),27.68,11.208,,https://rockwoodelectric.com/rates/,read from the linked page; daily charges x 30.4,2026-12-28
+6775,VILLAGE OF FREEPORT - (NY),9.16,11.676,2026,http://www.freeportelectric.com/2180/Electric-Rates,read from the linked page; daily charges x 30.4,2026-12-28
+20363,WEST CENTRAL ELECTRIC COOP INC - (MO),41.65,11.3,,https://westcentralelectric.coop/electric-rates-and-billing,read from the linked page; daily charges x 30.4,2026-12-28
+7483,CITY OF GRAND HAVEN - (MI),20,11.57,2026,http://www.ghblp.org/residential-services/rates,read from the linked page; daily charges x 30.4,2026-12-28
+19229,TRUCKEE DONNER P U D,32.62,19.76,2026,https://www.tdpud.org/electric-rates,read from the linked page; daily charges x 30.4,2026-12-28
+11740,CITY OF MARSHFIELD - (WI),13,9.07,2023,https://marshfieldutilities.org/bill-payment-information/electric-rates.php,read from the linked page; daily charges x 30.4,2026-12-28
+8566,HIGH PLAINS POWER INC,34,10.366,2026,https://www.highplainspower.org/sites/default/files/Rules_Regs/High%20Plains%20Power%20-%20Rate%20Tariff_0.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+12087,MCKENZIE ELECTRIC COOP INC,25,8.054,,https://mckenzieelectric.com/rate-design,read from the linked page; daily charges x 30.4,2026-12-28
+6181,"FARMERS ELECTRIC COOP, INC - (MO)",35,15.9,2026,https://www.fec-co.com/rates-1,read from the linked page; daily charges x 30.4,2026-12-28
+4433,CITY OF COVINGTON - (GA),20.5,10.3748,2026,https://cityofcovington.org/index.php?section=residential_electric_rates,read from the linked page; daily charges x 30.4,2026-12-28
+16603,"SAN LUIS VALLEY R E C, INC",42.86,10.4,2026,https://www.slvrec.com/electric-rates-rate-classes,read from the linked page; daily charges x 30.4,2026-12-28
+5609,EASTERN MAINE ELECTRIC COOP,25.6,8.0551,2024,https://emec.com/seasonal-residential-rate,read from the linked page; daily charges x 30.4,2026-12-28
+8846,CITY OF HOPKINSVILLE,35.46,7.118,2026,https://hop-electric.com/electric/your-rate-explained/,read from the linked page; daily charges x 30.4,2026-12-28
+9431,IRWIN ELECTRIC MEMBERSHIP CORP,35,15.45,,https://www.irwinemc.com/sites/default/files/documents/Irwin%20EMC%20Rates%202026%20for%20website_0.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+16382,"RURAL ELECTRIC COOP, INC",17,8.868,,https://recok.coop/rates,read from the linked page; daily charges x 30.4,2026-12-28
+18895,THUMB ELECTRIC COOP OF MICH,30,13.5,2024,https://www.tecmi.coop/rates-tariffs,read from the linked page; daily charges x 30.4,2026-12-28
+16627,SAN PATRICIO ELECTRIC COOP INC,26.5,,2026,https://sanpatricioelectric.org/residential-rates,read from the linked page; daily charges x 30.4,2026-12-28
+5632,EAU CLAIRE ELECTRIC COOP,38,11.9,,https://www.ecec.com/my_account/services/rates,read from the linked page; daily charges x 30.4,2026-12-28
+14246,CITY OF OWATONNA - (MN),15.5,12.4,2026,http://www.owatonnautilities.com/residential-customers/rates-fees/electric-rates,read from the linked page; daily charges x 30.4,2026-12-28
+4715,DAHLBERG LIGHT & POWER CO,8.5,11.98,2013,http://dahlberglightandpower.com/wp-content/uploads/2013/06/Power-Cost-Adjustment-Clause.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+1283,BARTHOLOMEW COUNTY RURAL E M C,35,10.942,2026,https://www.bcremc.com/member-services/rates/,read from the linked page; daily charges x 30.4,2026-12-28
+18047,STEELE-WASECA COOPERATIVE ELECTRIC,30,13.024,,https://swce.coop/rates,read from the linked page; daily charges x 30.4,2026-12-28
+1009,CITY OF AUSTIN - (MN),13,11.3,2017,http://www.austinutilities.com/files/pdf/Electric%20Rates%202017.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+2285,CITY OF BROOKINGS - (SD),21,8.5,2026,https://www.brookingsutilities.com/customer-care/rates,read from the linked page; daily charges x 30.4,2026-12-28
+13143,BOARD OF WATER ELECTRIC & COMMUNICATIONS,23.27,11.229,2026,https://mpw.org/wp-content/uploads/MPW-Electric-Rates-07-01-2026.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+5656,EDGECOMBE-MARTIN COUNTY E M C,30,12.95,2026,https://www.ememc.com/sites/default/files/EMCEMC_Rate_Schedules_072026_ncuc.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+13647,NOBLE COUNTY R E M C,30,9.48,,https://www.nobleremc.com/rates-overview,read from the linked page; daily charges x 30.4,2026-12-28
+11463,MACON ELECTRIC COOP,42,11.53,,https://www.maconelectric.com/rates,read from the linked page; daily charges x 30.4,2026-12-28
+16267,ROLLING HILLS ELECTRIC COOP,45,13.484,,https://www.rollinghills.coop/2025-rate-study,read from the linked page; daily charges x 30.4,2026-12-28
+8147,CITY OF HARRIMAN - (TN),31.01,9.102,2026,https://www.hub-tn.com/wp-content/uploads/2026/12/Residential-Dec-2026UPDATED.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+3400,CITY OF CHASKA - (MN),13.4,12.306,,http://www.chaskamn.com/292/Rate-Schedule,read from the linked page; daily charges x 30.4,2026-12-28
+10724,LASSEN MUNICIPAL UTILITY DISTRICT,30,19,2018,http://www.lmud.org/about/rates/,read from the linked page; daily charges x 30.4,2026-12-28
+13547,"NEWNAN WTR, SEWER & LIGHT COMM",15,10.55,2025,https://newnanutilities.org/electric/electric-rates/,read from the linked page; daily charges x 30.4,2026-12-28
+13788,NORTHERN WASCO COUNTY PUD,28,6.292,2026,https://www.nwascopud.org/residential/residential-rates/,read from the linked page; daily charges x 30.4,2026-12-28
+13964,OCONTO ELECTRIC COOPERATIVE,44.5,9.9,,https://www.ocontoelectric.com/rates,read from the linked page; daily charges x 30.4,2026-12-28
+8796,CITY OF HINGHAM - (MA),14.86,9.273,,https://www.hmlp.com/rates/residential-rates/,read from the linked page; daily charges x 30.4,2026-12-28
+5780,ELKHORN RURAL PUBLIC PWR DIST,20,6.25,2013,http://erppd.com/wp-content/uploads/residential-rate45.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+10171,KENTUCKY UTILITIES CO,17.63,11.396,2024,https://psc.ky.gov/tariffs/Electric/Kentucky%20Utilities%20Company/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+11249,LOUISVILLE GAS & ELECTRIC CO,14.59,11.499,2022,https://psc.ky.gov/tariffs/Electric/Louisville%20Gas%20and%20Electric%20Company/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+1886,BLUE GRASS ENERGY COOP CORP,19.28,9.128,2026,https://psc.ky.gov/tariffs/Electric/Bluegrass%20Energy%20Coop.%20Corp/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+4622,"CUMBERLAND VALLEY ELECTRIC, INC.",23,10.134,2026,https://psc.ky.gov/tariffs/Electric/Cumberland%20Valley%20Electric/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+6442,FLEMING-MASON ENERGY COOP INC,19.65,10.083,2026,https://psc.ky.gov/tariffs/Electric/Fleming-Mason%20RECC/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+7558,GRAYSON RURAL ELECTRIC COOP CORP,22.42,12.434,2026,https://psc.ky.gov/tariffs/Electric/Grayson%20RECC/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+9575,JACKSON ENERGY COOP CORP - (KY),31.42,10.93,2026,https://psc.ky.gov/tariffs/Electric/Jackson%20Energy%20Coop.%20Corp/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+9964,KENERGY CORP,22,11.0529,2026,https://psc.ky.gov/tariffs/Electric/Kenergy%20Corp/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+11011,LICKING VALLEY RURAL E C C,28.27,11.2718,2026,https://psc.ky.gov/tariffs/Electric/Licking%20Valley%20RECC/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+14251,OWEN ELECTRIC COOP INC,16.91,8.059,2026,https://psc.ky.gov/tariffs/Electric/Owen%20Electric%20Cooperative%2C%20Inc/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+17564,SOUTH KENTUCKY RURAL E C C,24.04,10.82,2026,https://psc.ky.gov/tariffs/Electric/South%20Kentucky%20RECC/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+18498,TAYLOR COUNTY RURAL E C C,17.58,10.828,2026,https://psc.ky.gov/tariffs/Electric/Taylor%20County%20RECC/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28
+19446,DUKE ENERGY KENTUCKY,14.75,12.8121,2026,https://psc.ky.gov/tariffs/Electric/Duke%20Energy%20Kentucky/Tariff.pdf,read from the linked page; daily charges x 30.4,2026-12-28

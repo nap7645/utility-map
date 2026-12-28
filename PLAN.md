@@ -557,3 +557,13 @@ Then: merge_region.py --tag SE (programs/ic), alias fixes, --apply, verify live,
 - **Arkansas co-ops:** 2.85c from a Dec 2024 sample bill, Low. The real number is AECC's yearly filing in APSC docket 81-071-F.
 - **Export value coverage 82.9% -> 91.9% of customers (562 territories).**
 - **Next:** SECO, Clay, NOVEC, Connexus, 3CE, Unitil and Liberty NH export values; NC, IN, MS co-op terms; January rebate refresh.
+
+## 2026-12-28 (d) — rate documents, commission filings, average bills, audit
+
+- **Rate document per territory** (`data/processed/rate_document.csv`): 735 of 993, 96% of customers. 636 opened, 90 on sites that block automated checks, 9 found by search only. Where none is found the pane says so. ~258 small co-ops and munis remain.
+- **Who sets the rates:** commission 230, filed with a commission 93, local board 565, TVA 104, city 1. Only commission-set and commission-filed utilities show a commission link. 31 go to the utility's own filing; the rest go to the state's tariff page (`commission_links.csv`).
+- **Average home bill** (pane, comparison, CSV): 937 territories, 99% of customers, from EIA-861 2025. Fixed charge split for 396 (89% of customers), supply/delivery for 45, itemized energy and riders for 82. Fixed charge sources, in order: current tariff file, `res_charge_read.csv`, dated schedule from 2018 or later (`res_schedule.csv`, built by `scripts/urdb_bill.py` from the local `data/usurdb.csv`).
+- **Audit, export credits changed:** Georgia Power 6.7 -> 7.219, TEP 5.13 -> 4.62, Alabama Power 3.0 -> 5.2 (Low: 2023 sheet; $5.41/kW-month Rider RGB charge not modeled), Mississippi Power 6.0 -> 5.73, PacifiCorp UT 4.44 -> 4.36, CoServ 8.5 -> 8.53. Lubbock moved from net metering to retail choice. Confirmed: APS, Idaho Power, Hawaiian Electric x3, Pedernales, Santee Cooper, Wheeling, Mon Power.
+- **Audit, not verified:** Entergy MS, Entergy TX, UNS, Walton, GreyStone, Holyoke, Anaheim, Lansing, Holland, Great Lakes Energy, NHEC, KIUC, Berkeley, Gainesville, Longmont, Eugene, Ames, Sulphur Springs, Green Mountain, VEC, Burlington.
+- **Audit, schedule prices:** 22 of ~220 stored schedules disagree with 2025 bills (`pane.json` key `sus`, warning in the pane). Too low = delivery only (Ohio x5, TECO, APCo, Penn Power, O&R, UI). Too high = double-counted charges (Mass Electric, Central Hudson, KU, Ohio Edison, Ameren IL, Idaho Power). Retail price, solar value and rankings use EIA revenue, so they are unaffected; the peak gap can be affected.
+- **Next:** repair those 22 schedules, find the missing rate documents, January rebate refresh.
