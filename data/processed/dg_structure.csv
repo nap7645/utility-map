@@ -330,23 +330,23 @@ CHICOPEE,Chicopee Electric Light,MA,Net metering,"retail rate, on all output",ha
 12462,MID-CAROLINA ELECTRIC COOP INC,SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
 13524,"NEWBERRY ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
 14175,"TRI-COUNTY ELECTRIC COOP, INC (SC)",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
-14398,PALMETTO ELECTRIC COOP INC,SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+14398,PALMETTO ELECTRIC COOP INC,SC,Net billing,"the co-op's value of renewable generation, reset each July",utility program page or tariff,2026-12-28,https://palmetto.coop/net-billing
 14557,"PEE DEE ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
 162,AIKEN ELECTRIC COOP INC,SC,Net billing,the co-op's value of renewable generation,utility program page or tariff,2026-12-28,https://www.aikenco-op.org/sites/default/files/scheduleder.pdf
-16606,"SANTEE ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+16606,"SANTEE ELECTRIC COOP, INC",SC,Net metering,"1:1 in kWh; bank resets June 1, no payout",utility program page or tariff,2026-12-28,https://santee.org/sites/default/files/documents/Rider%20for%20Net%20Metering%20of%20Res%20%20and%20Gen%20Serv%20Rates%20-%20Rider%20NM%208-2023_0.pdf
 1763,"BLACK RIVER ELECTRIC COOP, INC - (SC)",SC,Net metering,"retail, 1:1; leftover energy is not paid for",utility program page or tariff,2026-12-28,https://blackriver.coop/wp-content/uploads/2025/12/BREC-NET-METERING-RIDER-FOR-RESIDENTIAL-AND-COMMERCIAL-RATES.pdf
-1890,BLUE RIDGE ELECTRIC COOP INC - (SC),SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
+1890,BLUE RIDGE ELECTRIC COOP INC - (SC),SC,Net metering,netted monthly; surplus at 6.5¢; $7.50 per kW monthly fee on rates with no peak charge,utility program page or tariff,2026-12-28,https://blueridge.coop/sites/default/files/documents/Energy%20Services/Hybrid%20Net%20Metering-Billing%20Rider%20EFF%20SEPT%201%202025_FINAL.pdf
 21002,YORK ELECTRIC COOP INC,SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
 2212,"BROAD RIVER ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
 3844,"COASTAL ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
 5644,"EDISTO ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
 5929,"FAIRFIELD ELECTRIC COOP, INC",SC,Set by utility,state law requires a net metering policy; credit set by each co-op's board,SC Code 58-40-10,2026-12-28,
-10226,"UTILITY BOARD OF THE CITY OF KEY WEST, F",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+10226,"UTILITY BOARD OF THE CITY OF KEY WEST, F",FL,Net billing,buys back exports; average credit from the state report,utility program page or tariff,2026-12-28,https://keysenergy.com/keys-renewable-energy-net-metering
 10376,KISSIMMEE UTILITY AUTHORITY,FL,Net billing,"wholesale energy rate, reset quarterly, plus a demand credit",utility program page or tariff,2026-12-28,https://kua.com/wp-content/uploads/2024/01/Information-Packet-revised.pdf
-10620,CITY OF LAKE WORTH BEACH - (FL),FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+10620,CITY OF LAKE WORTH BEACH - (FL),FL,Net billing,credit set each year by the city,utility program page or tariff,2026-12-28,https://utilities.lakeworthbeachfl.gov/resources/net-metering-program
 10868,CITY OF LEESBURG - (FL),FL,Net billing,wholesale rate set by the Florida Municipal Power Agency,utility program page or tariff,2026-12-28,https://www.leesburgflorida.gov/services/electric/solar.php
-1300,CITY OF BARTOW - (FL),FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
-13485,NEW SMYRNA BEACH CITY OF,FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+1300,CITY OF BARTOW - (FL),FL,Net metering,exports reduce billed kWh; small yearly payout for surplus,utility program page or tariff,2026-12-28,https://www.psc.state.fl.us/library/filings/2009/09741-2009/09741-2009.pdf
+13485,NEW SMYRNA BEACH CITY OF,FL,Net metering,"kWh credits carry forward 12 months, then surplus is paid out",utility program page or tariff,2026-12-28,https://www.nsbufl.com/DocumentCenter/View/509/resno_2021-07exec
 13955,CITY OF OCALA,FL,Net billing,wholesale rate,utility program page or tariff,2026-12-28,https://www.ocalafl.gov/Services/Ocala-Electric-Utility/Solar-Net-Metering
 14606,"PEACE RIVER ELECTRIC COOP, INC",FL,Net billing,wholesale power cost for every kWh exported,utility program page or tariff,2026-12-28,https://www.preco.coop/energy/solar/
 18360,SUWANNEE VALLEY ELEC COOP INC,FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
@@ -355,13 +355,13 @@ CHICOPEE,Chicopee Electric Light,MA,Net metering,"retail rate, on all output",ha
 20371,"WEST FLORIDA EL COOP ASSN, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
 3245,"CENTRAL FLORIDA ELEC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
 3502,"CHOCTAWHATCHE ELEC COOP, INC",FL,Net billing,wholesale energy cost plus the monthly power cost adjustment,utility program page or tariff,2026-12-28,https://www.chelco.com/sites/chelco/files/Net%20metering/Net%20metering%20tarriffs%20Residential%20and%20General.pdf
-58124,CITY OF WINTER PARK - (FL),FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+58124,CITY OF WINTER PARK - (FL),FL,Net metering,retail,utility program page or tariff,2026-12-28,https://cityofwinterpark.org/docs/departments/natural-resources-sustainability/sustainability-division/sustainability-action-plan/sustainability-action-plan-annual-report-2023.pdf
 5964,"ESCAMBIA RIVER ELEC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
-6443,"FLORIDA KEYS EL COOP ASSN, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
-6616,FORT PIERCE UTILITIES AUTHORITY,FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
-7264,"GLADES ELECTRIC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
-7785,"GULF COAST ELECTRIC COOP, INC",FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
-8795,CITY OF HOMESTEAD - (FL),FL,Set by utility,net metering program required by state law; credit for surplus set locally,s. 366.91(6) F.S.; Florida PSC 2025 net metering report,2026-12-28,
+6443,"FLORIDA KEYS EL COOP ASSN, INC",FL,Net metering,retail: every per-kWh charge is credited,utility program page or tariff,2026-12-28,https://www.fkec.com/energy-efficiency/green-power/solar-net-metering/
+6616,FORT PIERCE UTILITIES AUTHORITY,FL,Net billing,wholesale rate set quarterly by the Florida Municipal Power Agency,utility program page or tariff,2026-12-28,https://fpua.com/net-metering/
+7264,"GLADES ELECTRIC COOP, INC",FL,Net billing,bill credit for exports (Rider NM); average from the state report,utility program page or tariff,2026-12-28,https://www.gladeselectric.com/member-services/considering-solar/
+7785,"GULF COAST ELECTRIC COOP, INC",FL,Net billing,credit for kWh sold back; average from the state report,utility program page or tariff,2026-12-28,https://www.gcec.com/news-releases/rate-adjustment-in-effect-october-31/
+8795,CITY OF HOMESTEAD - (FL),FL,Net metering,kWh credits offset later use; no cash paid in 2025,utility program page or tariff,2026-12-28,https://www.homesteadfl.gov/528/Net-Metering
 9616,BEACHES ENERGY SERVICES,FL,Net billing,credited at the energy price plus the power cost adjustment,utility program page or tariff,2026-12-28,https://beachesenergy.com/my-account/residential/residential-rates
 16295,CITY OF ROSEVILLE - (CA),CA,Net billing,flat rate for energy sent to the grid (Solar 2.0),utility website,2026-12-28,
 1708,BIG SANDY RURAL ELEC COOP CORP,KY,Net metering,"retail, monthly; surplus kWh carry forward, no cash out",tariff on file with the Kentucky PSC,2026-12-28,
@@ -436,3 +436,11 @@ CHICOPEE,Chicopee Electric Light,MA,Net metering,"retail rate, on all output",ha
 12377,MIDWEST ENERGY COOPERATIVE,MI,Net billing,"fixed credit, 10-year agreement",utility program page or tariff,2026-12-28,https://www.teammidwest.com/distributed-renewable-energy-generation
 17845,CITY OF SPRINGVILLE - (UT),UT,Net billing,credit in the city's fee schedule; full net metering closed in 2018,utility program page or tariff,2026-12-28,https://www.springville.org/power/net-metering/
 2010,CITY OF BOUNTIFUL,UT,Net billing,feed-in credit; full net metering closed in 2017,utility program page or tariff,2026-12-28,https://www.bountifulutah.gov/file/6cd454e9-0b6f-4b8f-87a0-de396564ce4d
+6784,FRENCH BROAD ELEC MEMBER CORP,NC,Net billing,avoided cost,utility program page or tariff,2026-12-28,https://www.frenchbroademc.com/index.php/billing/rates-and-fees/
+7654,GREER COMMISSION OF PUBLIC WKS,SC,Net billing,credit by time of day (Residential Renewables rate),utility program page or tariff,2026-12-28,https://www.greercpw.com/utilities/electricity/
+16195,CITY OF ROCK HILL - (SC),SC,Net billing,net billing through its power agency,utility program page or tariff,2026-12-28,https://www.cityofrockhill.com/departments/planning-and-development/permits-inspections/solar-panel-installation-net-billing
+9187,CITY OF IDAHO FALLS - (ID),ID,Net metering,exports credited at the full energy charge; surplus at a market index,utility program page or tariff,2026-12-28,https://www.idahofallsidaho.gov/DocumentCenter/View/20804/FY2026-27-Fees-Resolution--Fee-Schedule
+10454,KOOTENAI ELECTRIC COOPERATIVE,ID,Net metering,1:1 in kWh; $6 per kW above 5 kW of peak use,utility program page or tariff,2026-12-28,https://www.kec.com/energy-solutions/energy-options/net-metering-program/
+6957,"GARKANE ENERGY COOP, INC",UT,Net metering,"netted monthly; surplus at 3.0¢, expires yearly",utility program page or tariff,2026-12-28,https://pscdocs.utah.gov/electric/25docs/25028T03/343243Trf12-31-2025.pdf
+40165,"DIXIE ESCALANTE R E A, INC",UT,Net billing,export credit moving from retail to wholesale by 2026,utility program page or tariff,2026-12-28,https://www.dixiepower.com/rooftop-solar-calculator/
+18312,SUN PRAIRIE UTILITIES,WI,Net metering,"retail, up to 20 kW (Schedule Pgs-1)",utility program page or tariff,2026-12-28,https://apps.psc.wi.gov/RATES/tariffs/viewfile.aspx?type=electric&id=5810
